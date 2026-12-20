@@ -1,0 +1,56 @@
+{
+  "contract_version": "WP-V2-3-LITERATURE-COMPARATOR-v2.3",
+  "n_rows": 198,
+  "n_conditions": 33,
+  "n_replicates_per_row": 300,
+  "methods": [
+    "C1_naive_cell_level_wilcoxon_t",
+    "C2_cp10k_unmatched_no_k",
+    "C3_log_before_average_pseudo",
+    "C4_frozen_wp4_40gene_scalar",
+    "C5_aitchison_ilr_balance",
+    "C6_celluquence_v2_tripartite_simplex"
+  ],
+  "suites": [
+    "S1_random_40gene_sublinear_beta06",
+    "S2_nonpanel_3x_denominator_dilution",
+    "S3_nonUMI_PCR_duplication",
+    "S4_cryptic_escort_injection",
+    "S5_gene_specific_dissociation_sigma"
+  ],
+  "effect_labels": [
+    "NULL_EFFECT",
+    "ALT_EFFECT"
+  ],
+  "csv_parse_trap_fixed": true,
+  "c4_definition": "Authentic frozen WP4 matched-pair estimator: exact-k summed pseudo-cluster vs intact cluster per patient; two-direction multivariate hypergeometric downsampling to min(L_nat, L_pseudo) with min_keep_frac=0.25 and target depth >=1000; frozen equal-weight 40-gene score mean_g log2(CP10K_endo_g + 1); patient-level paired t-test on S(nat) - S(pseudo).",
+  "c5_definition": "Scale-invariant subcompositional ILR balance on the 40-gene panel closure: CP10K relative frequencies per profile, fixed relative pseudocount tau=0.5 CP10K, standardized ILR balance sqrt(n_A*n_B/(n_A+n_B)) * (mean log CP10K_A - mean log CP10K_B) contrasting the first 10 biological panel genes (n_A=10) with the remaining 30 internal non-diluted reference panel genes (n_B=30); patient-level paired t-test on B_cluster - B_pseudo matched pairs.",
+  "c4_min_keep_frac": 0.25,
+  "c4_min_post_match_depth": 1000,
+  "c5_tau_cp10k": 0.5,
+  "c5_target_panel_genes": 10,
+  "stale_checkpoint_records_dropped": 33,
+  "new_runs": 33,
+  "workers": 4,
+  "checkpoint_file": "results/celluquence_v2_model_hardening/checkpoints/wp_v2_3_literature_comparator_checkpoint.jsonl",
+  "escort_categories": [
+    "CD45- platelet",
+    "CD45- CAF",
+    "CD45- endothelial",
+    "CD45+ WBC"
+  ],
+  "escort_fractions": [
+    0.0,
+    0.05,
+    0.1,
+    0.2
+  ],
+  "sigma_delta_grid": [
+    0.0,
+    0.2,
+    0.5
+  ],
+  "beta_sublinear": 0.6,
+  "denominator_dilution": 3.0,
+  "note": "All synthetic simulation comparator outputs; no biological/clinical validation claim."
+}

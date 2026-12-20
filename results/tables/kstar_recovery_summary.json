@@ -1,0 +1,20 @@
+{
+  "n_rows": 6,
+  "n_replicates": 500,
+  "P_grid": [
+    6,
+    12,
+    20
+  ],
+  "k_grid": [
+    2,
+    3,
+    4,
+    6,
+    8
+  ],
+  "true_step_kstar": 4,
+  "pure_null_kstar": "NONE",
+  "note": "Synthetic step-recovery simulation only; no biological validation claim.",
+  "median_kstar_estimate_note": "median_kstar_estimate codes NONE as 9 for a numeric median; median_estimate_label is the median among non-NONE estimates."
+}

@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.env
+.DS_Store
+*.tmp
+.pytest_cache/
+results/reproduced/
+checkpoints/
+data/external_cohorts/

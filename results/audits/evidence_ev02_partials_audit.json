@@ -1,0 +1,119 @@
+{
+  "utc": "2026-12-20T06:29:01Z",
+  "wp": "WP-V2-6",
+  "engine": "python_fallback",
+  "frozen_wp12_read_only": true,
+  "sources": {
+    "authoritative_register": {
+      "path": "results/celluquence_wp12_source_provenance_audit_finalisation/wp12_authoritative_provenance_register.csv",
+      "sha256": "0ff433c2b33efa913cc996e3a15eccfeaaf294e5f0f6bf696099a548e2ce26c1"
+    },
+    "local_evidence_integrity": {
+      "path": "results/celluquence_wp12_source_provenance_audit_finalisation/wp12_local_evidence_integrity.csv",
+      "sha256": "3f54a62e798c403335314df368c9c561babba9cfa5ab263213ab47e561a71e15"
+    },
+    "finalisation_checks": {
+      "path": "results/celluquence_wp12_source_provenance_audit_finalisation/finalisation_checks.json",
+      "sha256": "9856d34a7074ff0aa895b98bf65e712de6c4fa225fd17fec119dac17cf562045"
+    },
+    "audit_summary": {
+      "path": "results/celluquence_wp12_source_provenance_audit_finalisation/audit_summary.json",
+      "sha256": "e95f1a0172cccd9b06d56bce68b4fb4089dce1adfb11391ef9a355022c06d4e3"
+    }
+  },
+  "register": {
+    "rows": 30,
+    "unique_evidence_ids": 30,
+    "verification_outcome_group_counts": {
+      "EXACT": 19,
+      "PARTIAL": 10,
+      "UNAVAILABLE": 1
+    },
+    "source_verification_classification_counts": {
+      "PARTIALLY_VERIFIED": 10,
+      "VERIFIED_PRIMARY_SOURCE": 9,
+      "VERIFIED_REPOSITORY_RECORD": 6,
+      "VERIFIED_PUBLICATION_SOURCE": 4,
+      "SOURCE_IDENTIFIED_URL_UNAVAILABLE": 1
+    },
+    "partial_ids": [
+      "EV-05",
+      "EV-06",
+      "EV-09",
+      "EV-13",
+      "EV-20",
+      "EV-21",
+      "EV-22",
+      "EV-23",
+      "EV-24",
+      "EV-27"
+    ],
+    "partial_count": 10,
+    "unavailable_ids": [
+      "EV-02"
+    ]
+  },
+  "ev02": {
+    "evidence_id": "EV-02",
+    "source_type": "FAILED_RETRIEVAL_CAPTURE",
+    "http_status": "500",
+    "verification_outcome_group": "UNAVAILABLE",
+    "source_verification_classification": "SOURCE_IDENTIFIED_URL_UNAVAILABLE",
+    "local_file_size": 150,
+    "local_file_actual_size": 150,
+    "local_file_sha256": "ebcc953cfb1376abd640320ee42b3661f14263ddcbebe622f868ea1dabe833cb",
+    "recorded_sha256": "ebcc953cfb1376abd640320ee42b3661f14263ddcbebe622f868ea1dabe833cb",
+    "observed_live_sha256": "3c4f59ab7acdc9a98d16706d11a4d4c6823bf8d7ec702558c9ecf426b2a74b59",
+    "local_file_byte_check": true,
+    "must_not_be_described_as_retrieved_article_full_text": true,
+    "limitation_verbatim": "Source URL is identified but unavailable (HTTP 500). EV-02 must not be described as retrieved article full text. EV-07 is a separate bioRxiv JATS XML record and does not resolve EV-02.",
+    "status": "PRESERVED_HTTP_500_LOCAL_ERROR_JSON"
+  },
+  "evidence_integrity": {
+    "files_checked": 30,
+    "files_intact": 30,
+    "integrity_failures": []
+  },
+  "wp12_post_d10_state": {
+    "register_rows": 10,
+    "register_ids": [
+      "D-01",
+      "D-02",
+      "D-03",
+      "D-04",
+      "D-05",
+      "D-06",
+      "D-07",
+      "D-08",
+      "D-09",
+      "D-10"
+    ],
+    "manifest_entries": 17,
+    "manifest_verification_failures": [],
+    "finalisation_total_checks": 720,
+    "finalisation_checks_passed": 720,
+    "finalisation_checks_failed": 0,
+    "finalisation_exit_code": 0,
+    "audit_summary_total_records": 30,
+    "phrase_live_response_bodies_not_archived_present": true,
+    "phrase_verbatim": "Live response bodies were not archived",
+    "phrase_files": [
+      "independent_audit_report.md"
+    ],
+    "old_erroneous_phrase_hits": [
+      {
+        "file": "results/celluquence_wp12_source_provenance_audit_finalisation/root_cause_and_correction_register.csv",
+        "line": 11,
+        "text": "D-10,Final report review,independent_audit_report.md; audit_scripts/independent_audit.py,\"Report limitations bullet said 'Empty/no live response bodies were archived', contradicting the actual policy that live response bodies were not archived; secti"
+      }
+    ],
+    "old_erroneous_phrase_hit_count": 1
+  },
+  "blocker_preserved": {
+    "id": "B-02",
+    "status": "PRESERVED",
+    "claim": "EV-02 Europe PMC fullTextXML remains HTTP 500; local file is a 150-byte error JSON.",
+    "verified": true
+  },
+  "no_live_network_request_made": true
+}

@@ -1,0 +1,220 @@
+{
+  "utc": "2026-12-20T06:29:01Z",
+  "wp": "WP-V2-6",
+  "engine": "python_fallback",
+  "frozen_panel_read_only": true,
+  "sources": {
+    "panel_csv": {
+      "path": "results/celluquence_methods_manuscript_v1_2_reviewer_response/SUPPLEMENTARY_TABLE_40_GENE_PANEL.csv",
+      "sha256": "a6e96a3325d68f92281d5857e9d442808232e851aefd83cf78548ec9061255dd"
+    },
+    "gene_panel_verification": {
+      "path": "results/celluquence_methods_manuscript_v1_2_reviewer_response/GENE_PANEL_VERIFICATION.json",
+      "sha256": "2b72a107c27e7e87d6e7243cd8504bb50aae24aa16fd9b6b46da04b8df2edc1e"
+    },
+    "gene_panel_reproducibility": {
+      "path": "results/celluquence_methods_manuscript_v1_2_reviewer_response/GENE_PANEL_REPRODUCIBILITY.md",
+      "sha256": "5cc98a254192ad45281c8d60681105a99ebb8ddc546a21d30fe1d153acfb9094"
+    },
+    "frozen_wp4": {
+      "path": "scripts/wp4/v2_1/wp4_v2_1_score_and_matching.py",
+      "sha256": "6bd0e95655b3401f3367fefe75c9fdd6b643c3428bc3c9feaee45f5fb53d7418",
+      "expected": "6bd0e95655b3401f3367fefe75c9fdd6b643c3428bc3c9feaee45f5fb53d7418",
+      "match": true
+    }
+  },
+  "panel": {
+    "rows": 40,
+    "unique_gene_symbols": 40,
+    "all_uppercase_hgnc_symbols": true,
+    "category_counts": {
+      "adhesion_desmosome": 10,
+      "stemness": 10,
+      "hypoxia": 10,
+      "epithelial": 10
+    },
+    "weights_all_one": true,
+    "normalization_unique": [
+      "log2(1 + CP10K_endo)"
+    ],
+    "source_module_unique": [
+      "scripts/wp4/v2_1/wp4_v2_1_score_and_matching.py"
+    ],
+    "csv_columns": [
+      "panel_index",
+      "gene_symbol",
+      "category",
+      "weight",
+      "normalization",
+      "source_module"
+    ],
+    "gene_symbols": [
+      "JUP",
+      "DSP",
+      "DSC2",
+      "DSG2",
+      "PKP1",
+      "PKP2",
+      "PKP3",
+      "CD44",
+      "ICAM1",
+      "ITGB1",
+      "POU5F1",
+      "NANOG",
+      "SOX2",
+      "KLF4",
+      "MYC",
+      "ALDH1A1",
+      "PROM1",
+      "BMI1",
+      "SIN3A",
+      "DPPA3",
+      "HIF1A",
+      "VEGFA",
+      "SLC2A1",
+      "CA9",
+      "LDHA",
+      "PGK1",
+      "BNIP3",
+      "NDRG1",
+      "ENO1",
+      "ALDOA",
+      "EPCAM",
+      "CDH1",
+      "KRT8",
+      "KRT18",
+      "KRT19",
+      "KRT7",
+      "CLDN3",
+      "CLDN4",
+      "CLDN7",
+      "MUC1"
+    ],
+    "category_gene_symbols": {
+      "adhesion_desmosome": [
+        "JUP",
+        "DSP",
+        "DSC2",
+        "DSG2",
+        "PKP1",
+        "PKP2",
+        "PKP3",
+        "CD44",
+        "ICAM1",
+        "ITGB1"
+      ],
+      "stemness": [
+        "POU5F1",
+        "NANOG",
+        "SOX2",
+        "KLF4",
+        "MYC",
+        "ALDH1A1",
+        "PROM1",
+        "BMI1",
+        "SIN3A",
+        "DPPA3"
+      ],
+      "hypoxia": [
+        "HIF1A",
+        "VEGFA",
+        "SLC2A1",
+        "CA9",
+        "LDHA",
+        "PGK1",
+        "BNIP3",
+        "NDRG1",
+        "ENO1",
+        "ALDOA"
+      ],
+      "epithelial": [
+        "EPCAM",
+        "CDH1",
+        "KRT8",
+        "KRT18",
+        "KRT19",
+        "KRT7",
+        "CLDN3",
+        "CLDN4",
+        "CLDN7",
+        "MUC1"
+      ]
+    }
+  },
+  "annotation_release": {
+    "status": "NOT_RECORDED",
+    "panel_has_annotation_release_column": false,
+    "gene_panel_verification_note": "HGNC symbols only; no Ensembl/Entrez IDs or GENCODE release hardcoded in frozen WP4 v2.1",
+    "final_status_note": "NOT_RECORDED",
+    "corroborating_documentation_hits_count": 24,
+    "corroborating_documentation_hits_sample": [
+      {
+        "file": "results/celluquence_methods_manuscript_v1_2_reviewer_response/CELLUQUENCE_V1_2_FINAL_SINGLE_REPORT.md",
+        "line": 194,
+        "text": "- **Annotation/duplicates:** no Ensembl/Entrez IDs or GENCODE release hardcoded (`annotation_version = NOT_RECORDED`); frozen WP4 dict mapping retains last duplicate symbol, while `raw_count_validation.py` retains first after uppercasing; GSE111065 has `33,213"
+      },
+      {
+        "file": "results/celluquence_methods_manuscript_v1_2_reviewer_response/CELLUQUENCE_V1_2_FINAL_SINGLE_REPORT.md",
+        "line": 245,
+        "text": "4. **Annotation metadata** \u2014 panel annotation IDs/GENCODE release `NOT_RECORDED`; duplicate-symbol retention differs across layers with no effect on GSE111065 (`33,213` unique symbols)."
+      },
+      {
+        "file": "results/celluquence_methods_manuscript_v1_2_reviewer_response/CELLUQUENCE_V1_2_REVIEWER_RESPONSE_REPORT.md",
+        "line": 28,
+        "text": "5. **WP5 40-gene panel.** `VERIFY_40_GENE_PANEL.py` verifies frozen WP4 SHA, `40` unique HGNC symbols in four categories \u00d7 `10`, equal weight `+1.0`, endogenous CP10K normalization excluding ERCC, fail-closed `ValueError` on missing `MUC1`, exact upper bound $"
+      },
+      {
+        "file": "results/celluquence_methods_manuscript_v1_2_reviewer_response/FINAL_VERIFICATION_REPORT.md",
+        "line": 43,
+        "text": "4. Panel annotation IDs/GENCODE release are `NOT_RECORDED`; duplicate-symbol retention differs between two layers with no effect on `GSE111065` (`33,213` unique symbols)."
+      },
+      {
+        "file": "results/celluquence_methods_manuscript_v1_2_reviewer_response/GENE_PANEL_REPRODUCIBILITY.md",
+        "line": 18,
+        "text": "- **Gene Identifiers & Annotation:** Official HGNC gene symbols (species: *Homo sapiens*). No separate Ensembl/Entrez ID table or GENCODE release version is hardcoded in `wp4_v2_1_score_and_matching.py`; annotation version is `NOT_RECORDED` in the frozen modul"
+      },
+      {
+        "file": "results/celluquence_methods_manuscript_v1_2_reviewer_response/GENE_PANEL_VERIFICATION.json",
+        "line": 70,
+        "text": "\"annotation_version_note\": \"HGNC symbols only; no Ensembl/Entrez IDs or GENCODE release hardcoded in frozen WP4 v2.1\","
+      },
+      {
+        "file": "results/celluquence_methods_manuscript_v1_2_reviewer_response/MANUSCRIPT.md",
+        "line": 45,
+        "text": "The panel is defined by exact uppercase HGNC gene symbols; no Ensembl/Entrez identifiers or GENCODE release version are hardcoded in the frozen scoring module (`annotation_version = NOT_RECORDED`). Duplicate-symbol handling differs by implementation layer (fro"
+      },
+      {
+        "file": "results/celluquence_methods_manuscript_v1_2_reviewer_response/MANUSCRIPT.md",
+        "line": 163,
+        "text": "4. **Provenance Residual Limitations:** `17/30` WP12 evidence-log rows list a generic placeholder source URL despite locally verified byte size and SHA-256; exact archived query strings were recovered for all main searches, `1,228` exact-sum CTCeek QC-passed s"
+      },
+      {
+        "file": "results/celluquence_methods_manuscript_v1_2_reviewer_response/REVIEWER_RESPONSE_MATRIX.md",
+        "line": 14,
+        "text": "| **4 (WP5)** | **Exact 40-gene panel availability** | High: reproducibility requires exact genes, weights, missing/duplicate rules. | Panel embedded in frozen `wp4_v2_1_score_and_matching.py`. | `VERIFY_40_GENE_PANEL.py` + `GENE_PANEL_REPRODUCIBILITY.md` + `S"
+      },
+      {
+        "file": "results/celluquence_methods_manuscript_v1_2_reviewer_response/REVIEWER_RESPONSE_TRACEABILITY_MATRIX.csv",
+        "line": 5,
+        "text": "4,WP5,Frozen 40-gene panel availability,B,\"VERIFY_40_GENE_PANEL.py; SUPPLEMENTARY_TABLE_40_GENE_PANEL.csv; GENE_PANEL_VERIFICATION.json; GENE_PANEL_REPRODUCIBILITY.md\",\"test_v1_2_reviewer_response.py::test_wp5_frozen_panel_verified\", \"No Ensembl/Entrez IDs or "
+      },
+      {
+        "file": "results/celluquence_methods_manuscript_v1_2_reviewer_response/SUPPLEMENTARY_METHODS.md",
+        "line": 6,
+        "text": "ERCC spike-in features (`ERCC-` prefix; `92` in `GSE111065`) are excluded from the endogenous library size denominator. The 40 genes are `40` unique uppercase HGNC symbols in four categories of `10` (`adhesion_desmosome`, `stemness`, `hypoxia`, `epithelial`), "
+      },
+      {
+        "file": "results/celluquence_methods_manuscript_v1_2_reviewer_response/UNRESOLVED_ISSUES_REGISTER.md",
+        "line": 15,
+        "text": "| R5 | WP5 | Annotation release identifiers/Ensembl/Entrez mappings are `NOT_RECORDED`; duplicate-symbol retention differs between frozen WP4 (last) and `raw_count_validation.py` (first) | Frozen module hardcodes only HGNC symbols; GSE111065 has `33,213` uniqu"
+      }
+    ],
+    "statement": "The frozen 40-gene panel is defined by HGNC symbols only; no annotation release identifier is recorded in the repository and none was fabricated."
+  },
+  "blocker_preserved": {
+    "id": "B-03",
+    "status": "PRESERVED",
+    "claim": "Gene annotation release for the 40-gene panel is not recorded in the repository.",
+    "verified": true
+  }
+}

@@ -1,0 +1,346 @@
+{
+  "utc": "2026-12-20T07:17:56Z",
+  "wp": "WP-V2-3",
+  "engine": "python_fallback",
+  "status": "SIMULATION_COMPARATOR_ONLY",
+  "disclaimer": "Synthetic simulation benchmark; no biological or clinical validation claim.",
+  "ground_truth": {
+    "n_genes": 40,
+    "n_pool_vertices": 12,
+    "n_true_tumor_vertices": 3,
+    "epsilon_true": 0.15,
+    "K_true": 3.0,
+    "true_tumor_mixture": "uniform over first 3 reference vertices",
+    "escort_basis_known": 4,
+    "unmodelled_escort_basis": 2,
+    "dissociation_tilt": "multiplicative exp(delta) with canonical centered delta of scale sigma_dissoc; applied to observed counts only",
+    "profile_geometry": "tumor vertices near the adhesion/stemness block of the empirical 40-gene panel profile; escort reference profiles near hypoxia/epithelial blocks; block separation keeps escort structurally identifiable in simulation"
+  },
+  "methods": {
+    "M1_unsmoothed_poisson_kl": {
+      "smoothing": "none",
+      "projection": "poisson_kl",
+      "escort": true,
+      "null_calibrated": false
+    },
+    "M2_dirichlet_poisson_kl": {
+      "smoothing": "dirichlet_alpha1_eta1e-3",
+      "projection": "poisson_kl",
+      "escort": true,
+      "null_calibrated": false
+    },
+    "M3_l2_simplex_projection": {
+      "smoothing": "dirichlet_alpha1_eta1e-3",
+      "projection": "l2_simplex_slsqp",
+      "escort": true,
+      "null_calibrated": false
+    },
+    "M4_two_component_no_escort": {
+      "smoothing": "dirichlet_alpha1_eta1e-3",
+      "projection": "poisson_kl",
+      "escort": false,
+      "null_calibrated": false
+    },
+    "M5_pseudocount_poisson_kl": {
+      "smoothing": "uniform_pseudocount_1",
+      "projection": "poisson_kl",
+      "escort": true,
+      "null_calibrated": false
+    },
+    "M6_null_calibrated_eps": {
+      "smoothing": "dirichlet_alpha1_eta1e-3",
+      "projection": "poisson_kl",
+      "escort": true,
+      "null_calibrated": true
+    }
+  },
+  "stress_axes": {
+    "A1_depth": {
+      "param": "depth_L_eff",
+      "levels": [
+        2000.0,
+        8000.0,
+        32000.0,
+        128000.0
+      ]
+    },
+    "A2_cluster_size_k": {
+      "param": "k",
+      "levels": [
+        2,
+        4,
+        8,
+        16
+      ],
+      "note": "L_eff=16000*k^0.5 (beta=0.5)"
+    },
+    "A3_dissociation_sigma": {
+      "param": "sigma_dissoc",
+      "levels": [
+        0.05,
+        0.15,
+        0.3,
+        0.5
+      ]
+    },
+    "A4_unmodelled_escort": {
+      "param": "epsilon_unmod",
+      "levels": [
+        0.0,
+        0.05,
+        0.15,
+        0.3
+      ]
+    },
+    "A5_gene_dropout": {
+      "param": "dropout_fraction",
+      "levels": [
+        0.0,
+        0.2,
+        0.4,
+        0.6
+      ]
+    }
+  },
+  "simulation": {
+    "B_replicates": 30,
+    "B_null": 60,
+    "k_ref_leave_out": 4,
+    "baseline": {
+      "depth_L_eff": 32000.0,
+      "k": 4,
+      "beta": 0.5,
+      "sigma_dissoc": 0.15,
+      "epsilon_unmod": 0.0,
+      "dropout_fraction": 0.0
+    },
+    "unique_scenarios": 16,
+    "scorecard_rows": 120,
+    "checkpoint_new_runs": 0,
+    "checkpoint_file": "results/celluquence_v2_model_hardening/checkpoints/wp_v2_3_comparator_checkpoint.jsonl",
+    "calibration_note": "M6 subtracts the mean epsilon leakage from depth-matched pure-tumor null pseudo-clusters drawn from a leave-4-out vertex dictionary (Dirichlet mixture over the remaining 8 smoothed vertices, B_null=60), clips to [0,1]; K_hat for M6 is the shared M2 value.",
+    "rho_perp_note": "rho_perp is reported as a diagnostic; no ground-truth rho_perp error is claimed under model misspecification."
+  },
+  "limitations": [
+    "All comparator data are synthetic and parameterized from the empirical 40-gene panel profile; no patient-level biological claim is made.",
+    "Method M3 (SLSQP Euclidean projection) is used only as a comparator; it does not carry the Poisson-KL certification.",
+    "The null calibration M6 is evaluated with a leave-4-out vertex/depth-matched null on the same 12-vertex pool; finite-pool effects remain visible in the scorecard."
+  ],
+  "summary": [
+    {
+      "method": "M1_unsmoothed_poisson_kl",
+      "n_unique_scenarios": 16,
+      "mean_eps_rmse": 0.046217222390268806,
+      "median_eps_rmse": 0.02162379036060525,
+      "mean_abs_eps_bias": 0.04526636046748428,
+      "baseline_eps_rmse": 0.011141052149440741,
+      "mean_K_rel_rmse": 0.44646387970807766,
+      "median_K_rel_rmse": 0.41501880645486566,
+      "mean_abs_K_bias": 1.2737676242994778,
+      "baseline_K_rel_rmse": 0.8656238677792296,
+      "mean_failure_rate": 0.0,
+      "max_failure_rate": 0.0,
+      "max_poisson_kkt_gap": 9.979750359434547e-11,
+      "total_runtime_sec": 0.04311670403112658,
+      "worst_eps_axis": "A4_unmodelled_escort",
+      "worst_eps_rmse": 0.2978516164375,
+      "worst_K_axis": "A1_depth",
+      "worst_K_rel_rmse": 1.1373803130418658,
+      "eps_rank": 2,
+      "K_rank": 6
+    },
+    {
+      "method": "M2_dirichlet_poisson_kl",
+      "n_unique_scenarios": 16,
+      "mean_eps_rmse": 0.046217929671618446,
+      "median_eps_rmse": 0.02162437286957418,
+      "mean_abs_eps_bias": 0.045267357267008285,
+      "baseline_eps_rmse": 0.011140970240493809,
+      "mean_K_rel_rmse": 0.44621489921476243,
+      "median_K_rel_rmse": 0.4148722380522069,
+      "mean_abs_K_bias": 1.2729842864384473,
+      "baseline_K_rel_rmse": 0.8654585121443746,
+      "mean_failure_rate": 0.0,
+      "max_failure_rate": 0.0,
+      "max_poisson_kkt_gap": 9.933875944057036e-11,
+      "total_runtime_sec": 0.042757141497471216,
+      "worst_eps_axis": "A4_unmodelled_escort",
+      "worst_eps_rmse": 0.2978532054331672,
+      "worst_K_axis": "A1_depth",
+      "worst_K_rel_rmse": 1.1353755014257982,
+      "eps_rank": 3,
+      "K_rank": 4
+    },
+    {
+      "method": "M3_l2_simplex_projection",
+      "n_unique_scenarios": 16,
+      "mean_eps_rmse": 0.05290321757455553,
+      "median_eps_rmse": 0.03165288257766076,
+      "mean_abs_eps_bias": 0.05186898537334441,
+      "baseline_eps_rmse": 0.009775145165301743,
+      "mean_K_rel_rmse": 0.4215964811827883,
+      "median_K_rel_rmse": 0.37720941282715176,
+      "mean_abs_K_bias": 1.2043000241554709,
+      "baseline_K_rel_rmse": 0.8229303599419929,
+      "mean_failure_rate": 0.0,
+      "max_failure_rate": 0.0,
+      "max_poisson_kkt_gap": 2.633262067835887,
+      "total_runtime_sec": 0.046478589832258874,
+      "worst_eps_axis": "A4_unmodelled_escort",
+      "worst_eps_rmse": 0.3164565204416348,
+      "worst_K_axis": "A1_depth",
+      "worst_K_rel_rmse": 1.0024037390916931,
+      "eps_rank": 5,
+      "K_rank": 1
+    },
+    {
+      "method": "M4_two_component_no_escort",
+      "n_unique_scenarios": 16,
+      "mean_eps_rmse": 0.15,
+      "median_eps_rmse": 0.15,
+      "mean_abs_eps_bias": 0.15,
+      "baseline_eps_rmse": 0.15,
+      "mean_K_rel_rmse": 0.4444423856510178,
+      "median_K_rel_rmse": 0.43380884268433695,
+      "mean_abs_K_bias": 1.2403589146766454,
+      "baseline_K_rel_rmse": 0.3745973373625073,
+      "mean_failure_rate": 0.0,
+      "max_failure_rate": 0.0,
+      "max_poisson_kkt_gap": 2.890752970330368e-09,
+      "total_runtime_sec": 0.04736180430578922,
+      "worst_eps_axis": "A1_depth",
+      "worst_eps_rmse": 0.15,
+      "worst_K_axis": "A1_depth",
+      "worst_K_rel_rmse": 0.9213871097739493,
+      "eps_rank": 6,
+      "K_rank": 3
+    },
+    {
+      "method": "M5_pseudocount_poisson_kl",
+      "n_unique_scenarios": 16,
+      "mean_eps_rmse": 0.046948587416242096,
+      "median_eps_rmse": 0.022852904859846132,
+      "mean_abs_eps_bias": 0.04627134442590637,
+      "baseline_eps_rmse": 0.009818116682297897,
+      "mean_K_rel_rmse": 0.42803361064942635,
+      "median_K_rel_rmse": 0.41644520471245583,
+      "mean_abs_K_bias": 1.2137895149483144,
+      "baseline_K_rel_rmse": 0.8588398587023162,
+      "mean_failure_rate": 0.0,
+      "max_failure_rate": 0.0,
+      "max_poisson_kkt_gap": 9.789613564237243e-11,
+      "total_runtime_sec": 0.04271574140245017,
+      "worst_eps_axis": "A4_unmodelled_escort",
+      "worst_eps_rmse": 0.2967337143586649,
+      "worst_K_axis": "A1_depth",
+      "worst_K_rel_rmse": 0.951187485289113,
+      "eps_rank": 4,
+      "K_rank": 2
+    },
+    {
+      "method": "M6_null_calibrated_eps",
+      "n_unique_scenarios": 16,
+      "mean_eps_rmse": 0.045691822775737814,
+      "median_eps_rmse": 0.020209701965504208,
+      "mean_abs_eps_bias": 0.04481721862749139,
+      "baseline_eps_rmse": 0.009809643345396898,
+      "mean_K_rel_rmse": 0.44621489921476243,
+      "median_K_rel_rmse": 0.4148722380522069,
+      "mean_abs_K_bias": 1.2729842864384473,
+      "baseline_K_rel_rmse": 0.8654585121443746,
+      "mean_failure_rate": 0.0,
+      "max_failure_rate": 0.0,
+      "max_poisson_kkt_gap": 9.933875944057036e-11,
+      "total_runtime_sec": 2.14404063046483,
+      "worst_eps_axis": "A4_unmodelled_escort",
+      "worst_eps_rmse": 0.29654734930492227,
+      "worst_K_axis": "A1_depth",
+      "worst_K_rel_rmse": 1.1353755014257982,
+      "eps_rank": 1,
+      "K_rank": 4
+    }
+  ],
+  "legacy_preserved": {
+    "solver_ablation_scorecard.csv": "byte-identical copy of the legacy 120-row solver ablation comparator_scorecard.csv",
+    "comparator_scorecard.csv": "legacy 120-row solver ablation scorecard (preserved unchanged in schema)"
+  },
+  "literature_comparator": {
+    "scorecard_csv": "literature_comparator_scorecard.csv",
+    "summary_json": "literature_comparator_summary.json",
+    "contract_version": "WP-V2-3-LITERATURE-COMPARATOR-v2.3",
+    "n_rows": 198,
+    "n_conditions": 33,
+    "n_replicates_per_row": 300,
+    "methods": [
+      "C1_naive_cell_level_wilcoxon_t",
+      "C2_cp10k_unmatched_no_k",
+      "C3_log_before_average_pseudo",
+      "C4_frozen_wp4_40gene_scalar",
+      "C5_aitchison_ilr_balance",
+      "C6_celluquence_v2_tripartite_simplex"
+    ],
+    "suites": [
+      "S1_random_40gene_sublinear_beta06",
+      "S2_nonpanel_3x_denominator_dilution",
+      "S3_nonUMI_PCR_duplication",
+      "S4_cryptic_escort_injection",
+      "S5_gene_specific_dissociation_sigma"
+    ],
+    "effect_labels": [
+      "NULL_EFFECT",
+      "ALT_EFFECT"
+    ],
+    "csv_parse_trap_fixed": true,
+    "c4_definition": "Authentic frozen WP4 matched-pair estimator: exact-k summed pseudo-cluster vs intact cluster per patient; two-direction multivariate hypergeometric downsampling to min(L_nat, L_pseudo) with min_keep_frac=0.25 and target depth >=1000; frozen equal-weight 40-gene score mean_g log2(CP10K_endo_g + 1); patient-level paired t-test on S(nat) - S(pseudo).",
+    "c5_definition": "Scale-invariant subcompositional ILR balance on the 40-gene panel closure: CP10K relative frequencies per profile, fixed relative pseudocount tau=0.5 CP10K, standardized ILR balance sqrt(n_A*n_B/(n_A+n_B)) * (mean log CP10K_A - mean log CP10K_B) contrasting the first 10 biological panel genes (n_A=10) with the remaining 30 internal non-diluted reference panel genes (n_B=30); patient-level paired t-test on B_cluster - B_pseudo matched pairs.",
+    "c4_min_keep_frac": 0.25,
+    "c4_min_post_match_depth": 1000,
+    "c5_tau_cp10k": 0.5,
+    "c5_target_panel_genes": 10,
+    "stale_checkpoint_records_dropped": 33,
+    "new_runs": 33,
+    "workers": 4,
+    "checkpoint_file": "results/celluquence_v2_model_hardening/checkpoints/wp_v2_3_literature_comparator_checkpoint.jsonl",
+    "escort_categories": [
+      "CD45- platelet",
+      "CD45- CAF",
+      "CD45- endothelial",
+      "CD45+ WBC"
+    ],
+    "escort_fractions": [
+      0.0,
+      0.05,
+      0.1,
+      0.2
+    ],
+    "sigma_delta_grid": [
+      0.0,
+      0.2,
+      0.5
+    ],
+    "beta_sublinear": 0.6,
+    "denominator_dilution": 3.0,
+    "note": "All synthetic simulation comparator outputs; no biological/clinical validation claim."
+  },
+  "kstar_recovery": {
+    "benchmark_csv": "kstar_recovery_benchmark.csv",
+    "summary_json": "kstar_recovery_summary.json",
+    "n_rows": 6,
+    "n_replicates": 500,
+    "P_grid": [
+      6,
+      12,
+      20
+    ],
+    "k_grid": [
+      2,
+      3,
+      4,
+      6,
+      8
+    ],
+    "true_step_kstar": 4,
+    "pure_null_kstar": "NONE",
+    "note": "Synthetic step-recovery simulation only; no biological validation claim."
+  }
+}

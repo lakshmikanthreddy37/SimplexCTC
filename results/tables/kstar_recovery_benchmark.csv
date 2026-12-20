@@ -1,0 +1,7 @@
+scenario,true_kstar,P,n_replicates,k_grid,exact_recovery_rate,median_kstar_estimate,median_kstar_estimate_excluding_none,median_estimate_label,fraction_none,false_kstar_alarm_rate,k2_detection_rate,k3_detection_rate,k4_detection_rate,k6_detection_rate,k8_detection_rate,estimator_rule
+STEP_KSTAR_4,4,6,500,2|3|4|6|8,0.09,8.0,8.0,8,0.456,,0.054,0.044,0.402,0.456,0.544,smallest k such that one-sided alpha=0.05 t-rejects for every k' >= k in k_grid
+STEP_KSTAR_4,4,12,500,2|3|4|6|8,0.414,6.0,4.0,4,0.146,,0.06,0.06,0.632,0.772,0.854,smallest k such that one-sided alpha=0.05 t-rejects for every k' >= k in k_grid
+STEP_KSTAR_4,4,20,500,2|3|4|6|8,0.754,4.0,4.0,4,0.026,,0.038,0.04,0.858,0.936,0.974,smallest k such that one-sided alpha=0.05 t-rejects for every k' >= k in k_grid
+PURE_NULL_KSTAR_NONE,NONE,6,500,2|3|4|6|8,,9.0,8.0,8,0.95,0.05,0.048,0.042,0.048,0.054,0.05,smallest k such that one-sided alpha=0.05 t-rejects for every k' >= k in k_grid
+PURE_NULL_KSTAR_NONE,NONE,12,500,2|3|4|6|8,,9.0,8.0,8,0.944,0.056,0.054,0.066,0.04,0.052,0.056,smallest k such that one-sided alpha=0.05 t-rejects for every k' >= k in k_grid
+PURE_NULL_KSTAR_NONE,NONE,20,500,2|3|4|6|8,,9.0,8.0,8,0.954,0.046,0.048,0.044,0.062,0.056,0.046,smallest k such that one-sided alpha=0.05 t-rejects for every k' >= k in k_grid

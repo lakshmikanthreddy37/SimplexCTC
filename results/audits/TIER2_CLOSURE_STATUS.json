@@ -1,0 +1,675 @@
+{
+  "utc": "2026-12-20T07:27:43Z",
+  "contract_version": "WP-V2-8-SYNTHESIS-v2.3",
+  "mission": "CELLUQUENCE v2 (TIER 2) \u2014 TRIPARTITE BARYCENTRIC EMERGENCE & IDENTIFIABILITY PHASE DIAGRAM",
+  "engine_used": "python_fallback",
+  "programme_status": "BLOCKED_EXTERNAL_EVIDENCE_OR_ACTION",
+  "scientific_status": "COMPUTATIONALLY_VALIDATED_BIOLOGY_NOT_DEMONSTRATED",
+  "track_a_status": "METHODS_MANUSCRIPT_READY_FOR_EXTERNAL_REVIEW",
+  "track_b_status": "CLOSED_DATA_UNAVAILABLE",
+  "arm_b_status": "NOT_EXECUTABLE_DATA_UNAVAILABLE",
+  "closure_token": "CLOSED_LOOP_TIER2_3_LOCKED_COMPLETE",
+  "frozen_wp4_sha256": "6bd0e95655b3401f3367fefe75c9fdd6b643c3428bc3c9feaee45f5fb53d7418",
+  "baseline_manifest": {
+    "pre_entries": 161,
+    "post_entries": 161,
+    "zero_diff": true
+  },
+  "work_packages": [
+    {
+      "id": "WP-V2-0",
+      "ledger_status": "DONE",
+      "verification_status": "PASS",
+      "checks_passed": 15,
+      "checks_total": 15
+    },
+    {
+      "id": "WP-V2-1",
+      "ledger_status": "DONE",
+      "verification_status": "PASS",
+      "checks_passed": 14,
+      "checks_total": 14
+    },
+    {
+      "id": "WP-V2-2",
+      "ledger_status": "DONE",
+      "verification_status": "PASS",
+      "checks_passed": 22,
+      "checks_total": 22
+    },
+    {
+      "id": "WP-V2-3",
+      "ledger_status": "DONE",
+      "verification_status": "PASS",
+      "checks_passed": 24,
+      "checks_total": 24
+    },
+    {
+      "id": "WP-V2-4",
+      "ledger_status": "DONE",
+      "verification_status": "PASS",
+      "checks_passed": 18,
+      "checks_total": 18
+    },
+    {
+      "id": "WP-V2-5",
+      "ledger_status": "BLOCKED_EXTERNAL",
+      "verification_status": "PASS",
+      "checks_passed": 10,
+      "checks_total": 10
+    },
+    {
+      "id": "WP-V2-6",
+      "ledger_status": "DONE",
+      "verification_status": "PASS",
+      "checks_passed": 13,
+      "checks_total": 13
+    },
+    {
+      "id": "WP-V2-7",
+      "ledger_status": "DONE",
+      "verification_status": "PASS",
+      "checks_passed": 6,
+      "checks_total": 6
+    },
+    {
+      "id": "WP-V2-8",
+      "ledger_status": "DONE",
+      "verification_status": "PASS",
+      "checks_passed": 10,
+      "checks_total": 10
+    },
+    {
+      "id": "WP-V2-9",
+      "ledger_status": "DONE",
+      "verification_status": "PASS",
+      "checks_passed": 8,
+      "checks_total": 8
+    }
+  ],
+  "blockers": [
+    {
+      "id": "B-01",
+      "wp": "WP-V2-5",
+      "status": "PROVEN_EXTERNAL_REQUIRED",
+      "summary": "No local real non-CTC physical k-cell pool dataset; calibrator self-test synthetic only (8/8); external dataset/experiment required."
+    },
+    {
+      "id": "B-02",
+      "wp": "WP-V2-6",
+      "status": "PRESERVED",
+      "summary": "EV-02 remains HTTP 500; local 150-byte error JSON hash verified; not described as retrieved full text."
+    },
+    {
+      "id": "B-03",
+      "wp": "WP-V2-6",
+      "status": "PRESERVED",
+      "summary": "40-gene panel annotation release NOT_RECORDED; not fabricated."
+    }
+  ],
+  "global_exit_contract": [
+    {
+      "id": "GEC-1",
+      "condition": "All WP-V2-0..WP-V2-9 executed with post-WP independent verification and complete state ledgers/logs.",
+      "pass": true
+    },
+    {
+      "id": "GEC-2",
+      "condition": "Exact Tier 2.2 mathematics preserved and Tier 2.3 comparator repairs certified: Dirichlet-smoothed Tumor-Only Simplex Mode (A_0=Ptilde), Poisson-KL gap<=1e-8, tripartite residual with rho_perp orthogonal to curated 20-gene U_dissoc (20/20 matched, disjoint from 40-gene panel), separate 4-module projections and r_emerg != rho_perp, K_eff_norm_by_N collinearity diagnostic, leave-k-out vertex/depth-matched calibration, dissociation CGF identity, full-factorial grid/frontier, k* and 7-method small-P benchmark with honest exact_sign_flip CI status; C4 authentic frozen WP4 matched-pair estimator, C5 scale-invariant subcompositional ILR balance, CSV effect labels NULL_EFFECT/ALT_EFFECT, and neutral-baseline/3x stress separation.",
+      "pass": true
+    },
+    {
+      "id": "GEC-3",
+      "condition": "All non-blocked WPs independently verified with zero failing checks; WP-V2-5 external blocker formally proven and B-01/B-02/B-03 preserved.",
+      "pass": true
+    },
+    {
+      "id": "GEC-4",
+      "condition": "Frozen assets unchanged: WP4 SHA-256 6bd0e95655b3401f3367fefe75c9fdd6b643c3428bc3c9feaee45f5fb53d7418 and all 161 pre-baseline entries zero diff.",
+      "pass": true
+    },
+    {
+      "id": "GEC-5",
+      "condition": "No fabricated data/IDs/k/annotations/references; no GSE111065 confirmatory claim; no xenograft-as-human claim; no single-CTC escort claim; no biological/clinical validation claim; E1-E8 and P>=6 never lowered; raw-matrix dedup scope distinguished from gate-status-vector ties; root-cause register has 13 rows (RC-V2-01..RC-V2-13).",
+      "pass": true
+    },
+    {
+      "id": "GEC-6",
+      "condition": "Independent red-team passes with v2.3 anti-tautology checks for C4/C5/C6, CSV parse trap, report nits, fig4-only regeneration and zero-diff frozen baseline + post SHA256SUMS closure; emit CLOSED_LOOP_TIER2_3_LOCKED_COMPLETE.",
+      "pass": true
+    }
+  ],
+  "all_six_conditions_pass": true,
+  "key_results": {
+    "phase_grid_rows": 36450,
+    "phase_grid_phase_counts": {
+      "PHASE_II_STAT_OR_ATTRITION": 13396,
+      "PHASE_III_IDENTIFIABLE": 13334,
+      "PHASE_I_BIAS_WALL": 9720
+    },
+    "phase_grid_empirical_type1_gt_0_075_rows": 8100,
+    "phase_grid_unique_non_P_configurations": 6075,
+    "phase_grid_retention_definition": "min(k ** (beta - 1.0), 1.0)",
+    "phase_grid_L_eff_definition": "L_BASE * k ** beta",
+    "design_frontier_rows": 6075,
+    "design_frontier_counts": {
+      "FRONTIER_PMIN": 3402,
+      "INFEASIBLE_BIAS_WALL": 1620,
+      "STAT_WALL_POWER_LT_0.80_AT_P60": 558,
+      "ATTRITION_WALL_RETENTION_LT_0.50": 495
+    },
+    "design_frontier_P_collapsed_out": true,
+    "design_frontier_min_feasible_p_min": 6,
+    "design_frontier_spec_14580_resolved_as": 6075,
+    "sim_inference_scenarios": 384,
+    "methods_benchmark_rows": 980,
+    "methods_benchmark_replicates": 2000,
+    "methods_benchmark_contract_version": "WP-V2-2-METHODS-v2.2-FIX4-SIGNFLIP-CI-NOT-DERIVED",
+    "exact_sign_flip_ci_status": "NOT_DERIVED: exact sign-flip p-values are used for testing; no sign-flip permutation confidence interval is fabricated or copied from Student-t. ci_coverage_at_0 and median_ci_width are NaN for exact_sign_flip rows.",
+    "cmp_scorecard_rows": 120,
+    "cmp_unique_scenarios": 16,
+    "cmp_best_eps_rank": "M6_null_calibrated_eps",
+    "cmp_best_K_rank": "M3_l2_simplex_projection",
+    "literature_comparator_rows": 198,
+    "literature_comparator_conditions": 33,
+    "literature_comparator_replicates": 300,
+    "literature_comparator_contract_version": "WP-V2-3-LITERATURE-COMPARATOR-v2.3",
+    "literature_effect_labels": [
+      "ALT_EFFECT",
+      "NULL_EFFECT"
+    ],
+    "literature_null_fpr_by_suite_condition": {
+      "S1_random_40gene_sublinear_beta06": {
+        "k2_beta0.6_random40": {
+          "C1_naive_cell_level_wilcoxon_t": 0.0433333333333333,
+          "C2_cp10k_unmatched_no_k": 0.0533333333333333,
+          "C3_log_before_average_pseudo": 0.12,
+          "C4_frozen_wp4_40gene_scalar": 0.0366666666666666,
+          "C5_aitchison_ilr_balance": 0.0433333333333333,
+          "C6_celluquence_v2_tripartite_simplex": 0.05
+        },
+        "k4_beta0.6_random40": {
+          "C1_naive_cell_level_wilcoxon_t": 0.17,
+          "C2_cp10k_unmatched_no_k": 0.0466666666666666,
+          "C3_log_before_average_pseudo": 0.2566666666666666,
+          "C4_frozen_wp4_40gene_scalar": 0.0333333333333333,
+          "C5_aitchison_ilr_balance": 0.05,
+          "C6_celluquence_v2_tripartite_simplex": 0.0766666666666666
+        },
+        "k8_beta0.6_random40": {
+          "C1_naive_cell_level_wilcoxon_t": 0.6133333333333333,
+          "C2_cp10k_unmatched_no_k": 0.0533333333333333,
+          "C3_log_before_average_pseudo": 0.4233333333333333,
+          "C4_frozen_wp4_40gene_scalar": 0.0666666666666666,
+          "C5_aitchison_ilr_balance": 0.04,
+          "C6_celluquence_v2_tripartite_simplex": 0.05
+        }
+      },
+      "S2_nonpanel_3x_denominator_dilution": {
+        "dilution_1x": {
+          "C1_naive_cell_level_wilcoxon_t": 0.0233333333333333,
+          "C2_cp10k_unmatched_no_k": 0.0433333333333333,
+          "C3_log_before_average_pseudo": 0.52,
+          "C4_frozen_wp4_40gene_scalar": 0.05,
+          "C5_aitchison_ilr_balance": 0.04,
+          "C6_celluquence_v2_tripartite_simplex": 0.04
+        },
+        "dilution_3x": {
+          "C1_naive_cell_level_wilcoxon_t": 1.0,
+          "C2_cp10k_unmatched_no_k": 1.0,
+          "C3_log_before_average_pseudo": 0.4766666666666667,
+          "C4_frozen_wp4_40gene_scalar": 1.0,
+          "C5_aitchison_ilr_balance": 0.0733333333333333,
+          "C6_celluquence_v2_tripartite_simplex": 0.9633333333333334
+        }
+      },
+      "S3_nonUMI_PCR_duplication": {
+        "pcr_duplication": {
+          "C1_naive_cell_level_wilcoxon_t": 0.0333333333333333,
+          "C2_cp10k_unmatched_no_k": 0.0266666666666666,
+          "C3_log_before_average_pseudo": 0.79,
+          "C4_frozen_wp4_40gene_scalar": 0.05,
+          "C5_aitchison_ilr_balance": 0.0266666666666666,
+          "C6_celluquence_v2_tripartite_simplex": 0.0733333333333333
+        },
+        "umi_baseline": {
+          "C1_naive_cell_level_wilcoxon_t": 0.0233333333333333,
+          "C2_cp10k_unmatched_no_k": 0.0533333333333333,
+          "C3_log_before_average_pseudo": 0.5333333333333333,
+          "C4_frozen_wp4_40gene_scalar": 0.07,
+          "C5_aitchison_ilr_balance": 0.0466666666666666,
+          "C6_celluquence_v2_tripartite_simplex": 0.08
+        }
+      },
+      "S4_cryptic_escort_injection": {
+        "escort_CD45neg_platelet_CAF_endothelial_0pct": {
+          "C1_naive_cell_level_wilcoxon_t": 0.0233333333333333,
+          "C2_cp10k_unmatched_no_k": 0.0566666666666666,
+          "C3_log_before_average_pseudo": 0.4966666666666666,
+          "C4_frozen_wp4_40gene_scalar": 0.0566666666666666,
+          "C5_aitchison_ilr_balance": 0.05,
+          "C6_celluquence_v2_tripartite_simplex": 0.04
+        },
+        "escort_CD45neg_platelet_CAF_endothelial_10pct": {
+          "C1_naive_cell_level_wilcoxon_t": 0.46,
+          "C2_cp10k_unmatched_no_k": 1.0,
+          "C3_log_before_average_pseudo": 0.45,
+          "C4_frozen_wp4_40gene_scalar": 0.8733333333333333,
+          "C5_aitchison_ilr_balance": 0.06,
+          "C6_celluquence_v2_tripartite_simplex": 0.1
+        },
+        "escort_CD45neg_platelet_CAF_endothelial_20pct": {
+          "C1_naive_cell_level_wilcoxon_t": 0.97,
+          "C2_cp10k_unmatched_no_k": 1.0,
+          "C3_log_before_average_pseudo": 0.45,
+          "C4_frozen_wp4_40gene_scalar": 1.0,
+          "C5_aitchison_ilr_balance": 0.0333333333333333,
+          "C6_celluquence_v2_tripartite_simplex": 0.1433333333333333
+        },
+        "escort_CD45neg_platelet_CAF_endothelial_5pct": {
+          "C1_naive_cell_level_wilcoxon_t": 0.13,
+          "C2_cp10k_unmatched_no_k": 1.0,
+          "C3_log_before_average_pseudo": 0.4433333333333333,
+          "C4_frozen_wp4_40gene_scalar": 0.32,
+          "C5_aitchison_ilr_balance": 0.0433333333333333,
+          "C6_celluquence_v2_tripartite_simplex": 0.1266666666666666
+        },
+        "escort_CD45pos_WBC_0pct": {
+          "C1_naive_cell_level_wilcoxon_t": 0.0266666666666666,
+          "C2_cp10k_unmatched_no_k": 0.0266666666666666,
+          "C3_log_before_average_pseudo": 0.5066666666666667,
+          "C4_frozen_wp4_40gene_scalar": 0.06,
+          "C5_aitchison_ilr_balance": 0.0733333333333333,
+          "C6_celluquence_v2_tripartite_simplex": 0.09
+        },
+        "escort_CD45pos_WBC_10pct": {
+          "C1_naive_cell_level_wilcoxon_t": 0.47,
+          "C2_cp10k_unmatched_no_k": 1.0,
+          "C3_log_before_average_pseudo": 0.4566666666666666,
+          "C4_frozen_wp4_40gene_scalar": 0.8233333333333334,
+          "C5_aitchison_ilr_balance": 0.0266666666666666,
+          "C6_celluquence_v2_tripartite_simplex": 0.04
+        },
+        "escort_CD45pos_WBC_20pct": {
+          "C1_naive_cell_level_wilcoxon_t": 0.9933333333333332,
+          "C2_cp10k_unmatched_no_k": 1.0,
+          "C3_log_before_average_pseudo": 0.4733333333333333,
+          "C4_frozen_wp4_40gene_scalar": 1.0,
+          "C5_aitchison_ilr_balance": 0.04,
+          "C6_celluquence_v2_tripartite_simplex": 0.0766666666666666
+        },
+        "escort_CD45pos_WBC_5pct": {
+          "C1_naive_cell_level_wilcoxon_t": 0.13,
+          "C2_cp10k_unmatched_no_k": 1.0,
+          "C3_log_before_average_pseudo": 0.5366666666666666,
+          "C4_frozen_wp4_40gene_scalar": 0.3066666666666666,
+          "C5_aitchison_ilr_balance": 0.04,
+          "C6_celluquence_v2_tripartite_simplex": 0.0866666666666666
+        }
+      },
+      "S5_gene_specific_dissociation_sigma": {
+        "sigma_delta_0": {
+          "C1_naive_cell_level_wilcoxon_t": 0.0333333333333333,
+          "C2_cp10k_unmatched_no_k": 0.04,
+          "C3_log_before_average_pseudo": 0.5133333333333333,
+          "C4_frozen_wp4_40gene_scalar": 0.0566666666666666,
+          "C5_aitchison_ilr_balance": 0.0633333333333333,
+          "C6_celluquence_v2_tripartite_simplex": 0.05
+        },
+        "sigma_delta_0.2": {
+          "C1_naive_cell_level_wilcoxon_t": 0.48,
+          "C2_cp10k_unmatched_no_k": 0.8133333333333334,
+          "C3_log_before_average_pseudo": 0.5266666666666666,
+          "C4_frozen_wp4_40gene_scalar": 0.6366666666666667,
+          "C5_aitchison_ilr_balance": 0.81,
+          "C6_celluquence_v2_tripartite_simplex": 0.7666666666666667
+        },
+        "sigma_delta_0.5": {
+          "C1_naive_cell_level_wilcoxon_t": 0.77,
+          "C2_cp10k_unmatched_no_k": 0.94,
+          "C3_log_before_average_pseudo": 0.7933333333333333,
+          "C4_frozen_wp4_40gene_scalar": 0.8433333333333334,
+          "C5_aitchison_ilr_balance": 0.91,
+          "C6_celluquence_v2_tripartite_simplex": 1.0
+        }
+      }
+    },
+    "literature_alt_tpr_by_suite": {
+      "S1_random_40gene_sublinear_beta06": {
+        "C1_naive_cell_level_wilcoxon_t": 0.10555555555555551,
+        "C2_cp10k_unmatched_no_k": 0.7322222222222222,
+        "C3_log_before_average_pseudo": 0.6911111111111111,
+        "C4_frozen_wp4_40gene_scalar": 0.7355555555555555,
+        "C5_aitchison_ilr_balance": 0.9933333333333333,
+        "C6_celluquence_v2_tripartite_simplex": 0.5788888888888889
+      },
+      "S2_nonpanel_3x_denominator_dilution": {
+        "C1_naive_cell_level_wilcoxon_t": 0.7483333333333334,
+        "C2_cp10k_unmatched_no_k": 0.9533333333333334,
+        "C3_log_before_average_pseudo": 0.8866666666666667,
+        "C4_frozen_wp4_40gene_scalar": 0.9183333333333333,
+        "C5_aitchison_ilr_balance": 1.0,
+        "C6_celluquence_v2_tripartite_simplex": 0.95
+      },
+      "S3_nonUMI_PCR_duplication": {
+        "C1_naive_cell_level_wilcoxon_t": 0.3483333333333333,
+        "C2_cp10k_unmatched_no_k": 0.5049999999999999,
+        "C3_log_before_average_pseudo": 0.91,
+        "C4_frozen_wp4_40gene_scalar": 0.605,
+        "C5_aitchison_ilr_balance": 1.0,
+        "C6_celluquence_v2_tripartite_simplex": 0.5283333333333333
+      },
+      "S4_cryptic_escort_injection": {
+        "C1_naive_cell_level_wilcoxon_t": 0.28374999999999995,
+        "C2_cp10k_unmatched_no_k": 0.8904166666666666,
+        "C3_log_before_average_pseudo": 0.86875,
+        "C4_frozen_wp4_40gene_scalar": 0.52875,
+        "C5_aitchison_ilr_balance": 1.0,
+        "C6_celluquence_v2_tripartite_simplex": 0.7495833333333333
+      }
+    },
+    "literature_neutral_baseline_max_fpr_c4_c5_c6": 0.09,
+    "literature_s2_dilution_3x_null_fpr": {
+      "C1_naive_cell_level_wilcoxon_t": 1.0,
+      "C2_cp10k_unmatched_no_k": 1.0,
+      "C3_log_before_average_pseudo": 0.4766666666666667,
+      "C4_frozen_wp4_40gene_scalar": 1.0,
+      "C5_aitchison_ilr_balance": 0.0733333333333333,
+      "C6_celluquence_v2_tripartite_simplex": 0.9633333333333334
+    },
+    "literature_s3_pcr_duplication_null_fpr": {
+      "C1_naive_cell_level_wilcoxon_t": 0.0333333333333333,
+      "C2_cp10k_unmatched_no_k": 0.0266666666666666,
+      "C3_log_before_average_pseudo": 0.79,
+      "C4_frozen_wp4_40gene_scalar": 0.05,
+      "C5_aitchison_ilr_balance": 0.0266666666666666,
+      "C6_celluquence_v2_tripartite_simplex": 0.0733333333333333
+    },
+    "literature_s4_escort_20pct_c4_min_fpr": 1.0,
+    "kstar_recovery_rows": 6,
+    "kstar_recovery_replicates": 500,
+    "gse111065_pairs": 45,
+    "pair_pearson_r_all": 0.5329079543104881,
+    "pair_spearman_rho": 0.5889328063241106,
+    "pair_pearson_r_endogenous": 0.5322355581910626,
+    "escort_mode": "BLOCKED_NO_PURIFIED_EXTERNAL_ESCORT_REF_ON_DISK",
+    "escort_reference_profiles_selected": 0,
+    "tumor_only_simplex_mode": true,
+    "single_ctc_used_as_escort_proxy": false,
+    "exploratory_demo_median_K_eff": 12.951363320940997,
+    "exploratory_demo_median_K_eff_norm_by_N": 0.5695126154973114,
+    "exploratory_demo_median_rho_perp": 0.9917793785541643,
+    "exploratory_demo_dissociation_subspace_rank": 20,
+    "exploratory_demo_median_r_emerg": 0.6507727265242411,
+    "lineage_clustered_bootstrap_B": 2000,
+    "lineage_clustered_complexity_corr": {
+      "all_7_lineages": {
+        "n_lineages": 7,
+        "pearson_r": 0.11940810074126061,
+        "pearson_p_descriptive": 0.7987285904122716,
+        "pearson_boot_ci_low": -0.788730150639525,
+        "pearson_boot_ci_high": 0.9942518924602152,
+        "spearman_rho": 0.21428571428571433,
+        "spearman_p_descriptive": 0.6445115810207203,
+        "spearman_boot_ci_low": -0.6862745098039215,
+        "spearman_boot_ci_high": 1.0,
+        "n_bootstrap_requested": 2000,
+        "n_bootstrap_valid_pearson": 2000,
+        "n_bootstrap_valid_spearman": 2000
+      },
+      "human_only_4_lineages": {
+        "n_lineages": 4,
+        "pearson_r": 0.4549122025487542,
+        "pearson_p_descriptive": 0.5450877974512458,
+        "pearson_boot_ci_low": -1.0,
+        "pearson_boot_ci_high": 1.0,
+        "spearman_rho": 0.7999999999999999,
+        "spearman_p_descriptive": 0.2000000000000001,
+        "spearman_boot_ci_low": -1.0,
+        "spearman_boot_ci_high": 1.0,
+        "n_bootstrap_requested": 2000,
+        "n_bootstrap_valid_pearson": 1971,
+        "n_bootstrap_valid_spearman": 1971
+      },
+      "xenograft_only_3_lineages": {
+        "n_lineages": 3,
+        "pearson_r": -0.92660458097004,
+        "pearson_p_descriptive": 0.24542700627158298,
+        "pearson_boot_ci_low": -1.0,
+        "pearson_boot_ci_high": 1.0,
+        "spearman_rho": -0.5,
+        "spearman_p_descriptive": 0.6666666666666666,
+        "spearman_boot_ci_low": -1.0,
+        "spearman_boot_ci_high": 1.0,
+        "n_bootstrap_requested": 2000,
+        "n_bootstrap_valid_pearson": 1770,
+        "n_bootstrap_valid_spearman": 1770
+      }
+    },
+    "retention_threshold_sweep_rows": 32,
+    "retention_threshold_aggregate": [
+      {
+        "min_keep_frac": 0.1,
+        "n_pairs_total": 45,
+        "n_kept": 45,
+        "n_dropped": 0,
+        "kept_fraction": 1.0,
+        "median_keep_frac_observed": 0.43146840580201856
+      },
+      {
+        "min_keep_frac": 0.25,
+        "n_pairs_total": 45,
+        "n_kept": 45,
+        "n_dropped": 0,
+        "kept_fraction": 1.0,
+        "median_keep_frac_observed": 0.43146840580201856
+      },
+      {
+        "min_keep_frac": 0.5,
+        "n_pairs_total": 45,
+        "n_kept": 22,
+        "n_dropped": 23,
+        "kept_fraction": 0.4888888888888889,
+        "median_keep_frac_observed": 0.43146840580201856
+      },
+      {
+        "min_keep_frac": 0.75,
+        "n_pairs_total": 45,
+        "n_kept": 2,
+        "n_dropped": 43,
+        "kept_fraction": 0.044444444444444446,
+        "median_keep_frac_observed": 0.43146840580201856
+      }
+    ],
+    "pair_reconciliation_per_lineage_correlations_m_p_ge_3": [
+      {
+        "donor_or_lineage": "Br16",
+        "origin_class": "Xenograft_Model",
+        "m_p": 29,
+        "pearson_r_wp4_vs_tech_endo": 0.38946687004536495,
+        "pearson_p_descriptive": 0.03676596092567587,
+        "spearman_rho_wp4_vs_tech_endo": 0.5241379310344827,
+        "spearman_p_descriptive": 0.0035173624055992126
+      },
+      {
+        "donor_or_lineage": "Br61",
+        "origin_class": "Human_Source_Lineage",
+        "m_p": 3,
+        "pearson_r_wp4_vs_tech_endo": -0.30690217550085963,
+        "pearson_p_descriptive": 0.801415111065038,
+        "spearman_rho_wp4_vs_tech_endo": -0.5,
+        "spearman_p_descriptive": 0.6666666666666666
+      },
+      {
+        "donor_or_lineage": "LM2",
+        "origin_class": "Xenograft_Model",
+        "m_p": 8,
+        "pearson_r_wp4_vs_tech_endo": 0.857179571450119,
+        "pearson_p_descriptive": 0.006525172987166523,
+        "spearman_rho_wp4_vs_tech_endo": 0.9047619047619048,
+        "spearman_p_descriptive": 0.00200827550542947
+      }
+    ],
+    "pair_reconciliation_lineage_means_correlations": {
+      "wp4_vs_tech_endo_n_det": {
+        "all_7_lineages": {
+          "n_lineages": 7,
+          "pearson_r": 0.11940810074126061,
+          "pearson_p_descriptive": 0.7987285904122716,
+          "pearson_boot_ci_low": -0.788730150639525,
+          "pearson_boot_ci_high": 0.9942518924602152,
+          "spearman_rho": 0.21428571428571433,
+          "spearman_p_descriptive": 0.6445115810207203,
+          "spearman_boot_ci_low": -0.6862745098039215,
+          "spearman_boot_ci_high": 1.0,
+          "n_bootstrap_requested": 2000,
+          "n_bootstrap_valid_pearson": 2000,
+          "n_bootstrap_valid_spearman": 2000
+        },
+        "human_only_4_lineages": {
+          "n_lineages": 4,
+          "pearson_r": 0.4549122025487542,
+          "pearson_p_descriptive": 0.5450877974512458,
+          "pearson_boot_ci_low": -1.0,
+          "pearson_boot_ci_high": 1.0,
+          "spearman_rho": 0.7999999999999999,
+          "spearman_p_descriptive": 0.2000000000000001,
+          "spearman_boot_ci_low": -1.0,
+          "spearman_boot_ci_high": 1.0,
+          "n_bootstrap_requested": 2000,
+          "n_bootstrap_valid_pearson": 1971,
+          "n_bootstrap_valid_spearman": 1971
+        },
+        "xenograft_only_3_lineages": {
+          "n_lineages": 3,
+          "pearson_r": -0.92660458097004,
+          "pearson_p_descriptive": 0.24542700627158298,
+          "pearson_boot_ci_low": -1.0,
+          "pearson_boot_ci_high": 1.0,
+          "spearman_rho": -0.5,
+          "spearman_p_descriptive": 0.6666666666666666,
+          "spearman_boot_ci_low": -1.0,
+          "spearman_boot_ci_high": 1.0,
+          "n_bootstrap_requested": 2000,
+          "n_bootstrap_valid_pearson": 1770,
+          "n_bootstrap_valid_spearman": 1770
+        }
+      },
+      "wp4_vs_tech_n_det_all_features": {
+        "all_7_lineages": {
+          "n_lineages": 7,
+          "pearson_r": 0.11962695351195723,
+          "pearson_p_descriptive": 0.7983649866899794,
+          "pearson_boot_ci_low": -0.7951693205117014,
+          "pearson_boot_ci_high": 0.9930773414139623,
+          "spearman_rho": 0.21428571428571433,
+          "spearman_p_descriptive": 0.6445115810207203,
+          "spearman_boot_ci_low": -0.75,
+          "spearman_boot_ci_high": 1.0,
+          "n_bootstrap_requested": 2000,
+          "n_bootstrap_valid_pearson": 2000,
+          "n_bootstrap_valid_spearman": 2000
+        },
+        "human_only_4_lineages": {
+          "n_lineages": 4,
+          "pearson_r": 0.4527923652017845,
+          "pearson_p_descriptive": 0.5472076347982155,
+          "pearson_boot_ci_low": -1.0,
+          "pearson_boot_ci_high": 1.0,
+          "spearman_rho": 0.7999999999999999,
+          "spearman_p_descriptive": 0.2000000000000001,
+          "spearman_boot_ci_low": -1.0,
+          "spearman_boot_ci_high": 1.0,
+          "n_bootstrap_requested": 2000,
+          "n_bootstrap_valid_pearson": 1982,
+          "n_bootstrap_valid_spearman": 1982
+        },
+        "xenograft_only_3_lineages": {
+          "n_lineages": 3,
+          "pearson_r": -0.9268339304396003,
+          "pearson_p_descriptive": 0.24503843218210067,
+          "pearson_boot_ci_low": -1.0,
+          "pearson_boot_ci_high": 1.0,
+          "spearman_rho": -0.5,
+          "spearman_p_descriptive": 0.6666666666666666,
+          "spearman_boot_ci_low": -1.0,
+          "spearman_boot_ci_high": 1.0,
+          "n_bootstrap_requested": 2000,
+          "n_bootstrap_valid_pearson": 1791,
+          "n_bootstrap_valid_spearman": 1791
+        }
+      }
+    },
+    "exploratory_demo_median_Delta_E_cal_valid": 0.021376725765636435,
+    "exploratory_demo_n_cal_OK": 42,
+    "exploratory_demo_n_cal_INSUFFICIENT_SINGLE_POOL": 3,
+    "kish_P_eff": 2.198697068403909,
+    "kish_sum_m_p_sq": 921,
+    "wp12_gate_rows": 248,
+    "wp12_datasets": 31,
+    "wp12_phase_counts": {
+      "PHASE_I_BIAS_WALL": 31
+    },
+    "wp12_e1_e7_pass_e8_fail_count": 0,
+    "wp12_binary_duplicate_scope": {
+      "n_unique_vectors": 8,
+      "n_vectors_with_duplicates": 5,
+      "identical_unordered_pairs": 114
+    },
+    "wp12_ternary_duplicate_scope": {
+      "n_unique_vectors": 10,
+      "n_vectors_with_duplicates": 5,
+      "identical_unordered_pairs": 105
+    },
+    "wp12_raw_matrix_dedup_pair": [
+      "GSE86978",
+      "GSE51827"
+    ],
+    "wp12_raw_matrix_dedup_rows": 20,
+    "wp12_raw_matrix_audit_entries": 6,
+    "wp12_raw_matrix_audit_accessions": 10,
+    "wp12_raw_matrix_audit_overlap_wp12": 5,
+    "wp12_raw_matrix_dedup_audited_all_31": false,
+    "wp12_partials": 10,
+    "ev02_http_status": "500",
+    "panel_genes": 40,
+    "panel_annotation_release": "NOT_RECORDED",
+    "figures_pairs": 5,
+    "figures_contract_version": "WP-V2-7-FIGURES-v2.3",
+    "fig4_regenerated_only": [
+      "figures/fig4_comparator_scorecard.png",
+      "figures/fig4_comparator_scorecard.svg"
+    ],
+    "fig4_rho_basis_note": "fig4 synthetic literature comparator rho_perp uses legacy rho_basis='modules'; GSE111065 fig5 diagnostics use the curated 20-gene U_dissoc basis.",
+    "root_cause_register_entries": 13,
+    "root_cause_register_bytes": 26152,
+    "redteam_checks_total": 45,
+    "redteam_checks_display": "45/45",
+    "sha256sums_entries": 129,
+    "frozen_wp4_sha256": "6bd0e95655b3401f3367fefe75c9fdd6b643c3428bc3c9feaee45f5fb53d7418",
+    "detailed_report": "HARDENED_V2_3_DETAILED_REPORT.md"
+  },
+  "preserved_wp12_state": {
+    "register_rows": 10,
+    "register_ids": "D-01..D-10",
+    "manifest_entries": 17,
+    "audit_checks": "720/720",
+    "phrase": "Live response bodies were not archived",
+    "ev02_http_status": 500,
+    "partial_verifications": 10
+  },
+  "limitations": [
+    "Computational validation only; biology and clinical utility are not demonstrated.",
+    "WP-V2-5 real physical-pool calibration is blocked on external non-CTC physical k-cell pool data.",
+    "GSE111065 analysis here is exploratory Tumor-Only Simplex Mode and cannot serve as independent confirmatory validation; the source is development data and includes xenograft-model pairs that are never treated as human.",
+    "GSE111065 contains no purified non-malignant escort reference cells on disk; escort mode is BLOCKED_NO_PURIFIED_EXTERNAL_ESCORT_REF_ON_DISK and no single CTC is used as an escort proxy.",
+    "All literature-comparator and k* recovery results are synthetic simulations only; scorecards are reported per-suite and per-condition and never pool NULL/ALT or neutral controls with 3x stress in a headline table.",
+    "C4 and C6 show expected denominator/escort vulnerability under S2 dilution_3x and S4 escort 20%, while C5 remains calibrated and invariant under S2 dilution_3x; under S3 non-UMI PCR overdispersion the paired t-test remains near nominal (C4 FPR 0.050, C6 FPR 0.073) and is reported transparently.",
+    "WP12 evidence gaps (EV-02 HTTP 500, 10 partial verifications) and panel annotation release absence remain preserved and unresolved without fabrication.",
+    "Raw RNA count-matrix exact integer-column deduplication is documented only for GSE86978 vs GSE51827 (20/77 columns); pairwise raw-matrix dedup was not audited across all 31 WP12 accessions. Gate-status-vector ties (PASS/FAIL/BLOCKED failure profiles only) are a distinct concept.",
+    "exact_sign_flip yields calibrated permutation p-values but no sign-flip permutation CI is derived; CI coverage/width are honestly NaN for that method and never copied from Student-t.",
+    "The audited specification's quoted 14,580 unique non-P configurations is arithmetically inconsistent with its listed axes (product = 6,075; grid = 36,450); the enumerated axes are implemented exactly and the discrepancy is documented.",
+    "Raw K_eff is collinear with same-lineage single-CTC pool size (per-lineage median K_eff/N spans ~51%-98%); K_eff_norm_by_N is reported and unconstrained simplex entropy does not identify a biological cluster count on non-clustered single CTCs.",
+    "Synthetic fig4 C6 rho_perp uses legacy rho_basis=\"modules\"; GSE111065 fig5 exploratory diagnostics use the curated 20-gene U_dissoc basis."
+  ]
+}

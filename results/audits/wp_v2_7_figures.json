@@ -1,0 +1,100 @@
+{
+  "utc": "2026-12-20T07:25:55Z",
+  "wp": "WP-V2-7",
+  "contract_version": "WP-V2-7-FIGURES-v2.3",
+  "engine": "python_fallback",
+  "status": "FIGURES_GENERATED",
+  "disclaimer": "Synthetic / exploratory diagnostics only \u2014 no biological or clinical validation claim.",
+  "figures_dir": "figures",
+  "pairs": 5,
+  "regenerated_only": [
+    "figures/fig4_comparator_scorecard.png",
+    "figures/fig4_comparator_scorecard.svg"
+  ],
+  "preserved_unchanged": [
+    "figures/fig1_identifiability_phase_diagram.png",
+    "figures/fig1_identifiability_phase_diagram.svg",
+    "figures/fig2_design_frontier.png",
+    "figures/fig2_design_frontier.svg",
+    "figures/fig3_small_p_inference.png",
+    "figures/fig3_small_p_inference.svg",
+    "figures/fig5_exploratory_diagnostics.png",
+    "figures/fig5_exploratory_diagnostics.svg"
+  ],
+  "fig4_rho_basis_note": "fig4 synthetic literature comparator rho_perp uses legacy rho_basis='modules'; GSE111065 fig5 diagnostics use the curated 20-gene U_dissoc basis.",
+  "files": [
+    {
+      "path": "figures/fig1_identifiability_phase_diagram.png",
+      "bytes": 174047,
+      "sha256": "f231f3d1fc23db627956a92880ebf929cf435be659da3f786dc82f5d6eece5a3"
+    },
+    {
+      "path": "figures/fig1_identifiability_phase_diagram.svg",
+      "bytes": 90313,
+      "sha256": "382a43c2babbd02a199b8bd011d110a3bd14e1e32487defe72a0c8ff08cc2363"
+    },
+    {
+      "path": "figures/fig2_design_frontier.png",
+      "bytes": 233587,
+      "sha256": "964329565e45bae7f80f524a9f6e9a668c4d85d3cc151bc7bcef613e5f07d912"
+    },
+    {
+      "path": "figures/fig2_design_frontier.svg",
+      "bytes": 111529,
+      "sha256": "9754253f2fb3e8b1e1abb9450bc9745da31a500e3fc7922d6715056ea13c262b"
+    },
+    {
+      "path": "figures/fig3_small_p_inference.png",
+      "bytes": 516592,
+      "sha256": "50e4aa3aa443b5bc927cc1866f53df7a5ba90dccc36de27d134c08c4a7f9e8f2"
+    },
+    {
+      "path": "figures/fig3_small_p_inference.svg",
+      "bytes": 181634,
+      "sha256": "5bb47c7e449919132c652e160451c5164f1c313745681639ec84abfd3acbc873"
+    },
+    {
+      "path": "figures/fig4_comparator_scorecard.png",
+      "bytes": 621679,
+      "sha256": "4eda338989fdab9a1318438f3915382ef0435d1503778b13839784fa1d27d8ef"
+    },
+    {
+      "path": "figures/fig4_comparator_scorecard.svg",
+      "bytes": 196898,
+      "sha256": "4a42e2dbd01a295069f0db98715d92e06e685f630cb653d0b36df68a32828d82"
+    },
+    {
+      "path": "figures/fig5_exploratory_diagnostics.png",
+      "bytes": 540589,
+      "sha256": "3c518906182939aa013e7c4278bde4c7adb5be003f49ff1d14d5188873c2ef30"
+    },
+    {
+      "path": "figures/fig5_exploratory_diagnostics.svg",
+      "bytes": 183673,
+      "sha256": "0a8d0d846f70786ba25ec3aeac943511f402fda442cea19778d80a955d69eb96"
+    }
+  ],
+  "png_dpi_parsed": {
+    "fig1_identifiability_phase_diagram.png": [
+      299.9994,
+      299.9994
+    ],
+    "fig2_design_frontier.png": [
+      299.9994,
+      299.9994
+    ],
+    "fig3_small_p_inference.png": [
+      299.9994,
+      299.9994
+    ],
+    "fig4_comparator_scorecard.png": [
+      299.9994,
+      299.9994
+    ],
+    "fig5_exploratory_diagnostics.png": [
+      299.9994,
+      299.9994
+    ]
+  },
+  "checks": "6/6"
+}

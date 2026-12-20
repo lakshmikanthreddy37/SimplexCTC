@@ -1,0 +1,138 @@
+{
+  "schema_version": "celluquence_v2_physical_pool_calibrator/1.0",
+  "utc": "self-test-deterministic",
+  "synthetic_self_test": true,
+  "note": "Synthetic fixture only; not real physical-pool data and no biological/clinical claim.",
+  "disclaimer": "Calibration contract and synthetic self-test only. No real non-CTC physical k-cell pool dataset was available locally; no biological or clinical claim is made.",
+  "checks_passed": 8,
+  "checks_total": 8,
+  "overall_status": "PASS",
+  "checks": [
+    {
+      "name": "schema_and_status",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "shape_counts",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "beta_recovered_synthetic",
+      "pass": true,
+      "detail": {
+        "beta_hat": 0.4987181570152497,
+        "true_beta": 0.5
+      }
+    },
+    {
+      "name": "retention_consistent_with_beta",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "bootstrap_finite",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "retention_positive",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "monotone_depth_in_k",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "invalid_inputs_rejected",
+      "pass": true,
+      "detail": 4
+    }
+  ],
+  "synthetic_fixture": {
+    "seed": 20261219,
+    "true_beta": 0.5,
+    "k_values": [
+      2.0,
+      4.0,
+      8.0
+    ]
+  },
+  "estimate": {
+    "schema_version": "celluquence_v2_physical_pool_calibrator/1.0",
+    "method": "log-depth regression of physical pool total counts against single-cell mean depth and k",
+    "status": "CALIBRATION_COMPUTED",
+    "synthetic_only_claim": false,
+    "disclaimer": "Calibration requires real non-CTC physical k-cell pool data; outputs are only valid for the supplied input.",
+    "L_single_mean": 11999.4,
+    "L_pool_mean": 24893.333333333332,
+    "retention_per_pool": [
+      0.7070353517675884,
+      0.7051185892627965,
+      0.7163274830408187,
+      0.7048269080120673,
+      0.49510808873777024,
+      0.49837908562094774,
+      0.49608730436521825,
+      0.49660816374152045,
+      0.353225994633065,
+      0.3533510008833775,
+      0.35264263213160657,
+      0.35118422587796055
+    ],
+    "beta_per_pool": [
+      0.49985425670278505,
+      0.49593782043036283,
+      0.5186911995096902,
+      0.49534090785358065,
+      0.49290771218569596,
+      0.49765771616741605,
+      0.49433297101871687,
+      0.4950899416429331,
+      0.4995544743080542,
+      0.49972463354093055,
+      0.4987596008263192,
+      0.496766649996512
+    ],
+    "beta_hat": 0.4987181570152497,
+    "retention_at_kref_geomean": 0.49911228312443806,
+    "kref_geomean": 4.0,
+    "retention_deficit_hat": 0.5008877168755619,
+    "mean_kl_pool_vs_expected_mixture": 0.0008497140132206219,
+    "predicted_retention_from_beta": 0.49911228312443806,
+    "n_pools": 12,
+    "n_single_profiles": 30,
+    "n_genes": 40,
+    "k_values": [
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      4.0,
+      4.0,
+      4.0,
+      4.0,
+      8.0,
+      8.0,
+      8.0,
+      8.0
+    ],
+    "bootstrap": {
+      "n_boot": 60,
+      "seed": 12345,
+      "beta_se": 0.0021961479655356582,
+      "beta_ci95": [
+        0.49477507362533985,
+        0.5030319793051002
+      ],
+      "retention_se": 0.04235799056586616,
+      "retention_ci95": [
+        0.41840735170869525,
+        0.5856149360107042
+      ]
+    }
+  }
+}

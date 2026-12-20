@@ -1,0 +1,355 @@
+{
+  "utc": "2026-12-20T06:29:01Z",
+  "wp": "WP-V2-6",
+  "engine": "python_fallback",
+  "frozen_wp12_read_only": true,
+  "sources": {
+    "gate_matrix": {
+      "path": "results/celluquence_wp12_independent_cohort_discovery_20261218/WP12_VALIDATION_GATE_MATRIX.csv",
+      "sha256": "a853076ece6fd8241a97df2f24f7834d989f8011b9507d266c38d2bd71ac01b6"
+    },
+    "admission_manifest": {
+      "path": "results/celluquence_wp12_independent_cohort_discovery_20261218/WP12_INDEPENDENT_COHORT_ADMISSION_MANIFEST.csv",
+      "sha256": "4f20822f32dc07e031a2fc2bc9aafcfd2325c91fb058908811e27332d5bff467"
+    },
+    "wp12_summary": {
+      "path": "results/celluquence_wp12_independent_cohort_discovery_20261218/WP12_SUMMARY.json",
+      "sha256": "93eceb2d82618d6c1e15a68017f058d77e82a18550c5a08d4cf35fbfc0517a6c"
+    }
+  },
+  "matrix": {
+    "rows": 248,
+    "datasets": 31,
+    "gates": [
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E5",
+      "E6",
+      "E7",
+      "E8"
+    ],
+    "full_31x8_grid": true,
+    "overall_status_counts": {
+      "FAIL": 159,
+      "PASS": 67,
+      "BLOCKED": 22
+    },
+    "per_gate_status_counts": {
+      "E1": {
+        "description": "Human patient origin",
+        "PASS": 24,
+        "FAIL": 7,
+        "BLOCKED": 0
+      },
+      "E2": {
+        "description": "Same-patient natural cluster vs single-CTC comparator",
+        "PASS": 5,
+        "FAIL": 26,
+        "BLOCKED": 0
+      },
+      "E3": {
+        "description": "Verified homotypic natural-cluster identity and exact k",
+        "PASS": 3,
+        "FAIL": 27,
+        "BLOCKED": 1
+      },
+      "E4": {
+        "description": "Explicit specimen/blood-draw identifier",
+        "PASS": 0,
+        "FAIL": 31,
+        "BLOCKED": 0
+      },
+      "E5": {
+        "description": "Exact-k matching feasible",
+        "PASS": 1,
+        "FAIL": 29,
+        "BLOCKED": 1
+      },
+      "E6": {
+        "description": "Validated raw count matrix with documented provenance",
+        "PASS": 9,
+        "FAIL": 2,
+        "BLOCKED": 20
+      },
+      "E7": {
+        "description": "Independent from Celluquence development/prior analyses",
+        "PASS": 25,
+        "FAIL": 6,
+        "BLOCKED": 0
+      },
+      "E8": {
+        "description": "At least 6 independent dual-class human patient units",
+        "PASS": 0,
+        "FAIL": 31,
+        "BLOCKED": 0
+      }
+    },
+    "manifest_consistency_mismatches": 0,
+    "manifest_consistency_mismatches_detail": [],
+    "pairwise_exact_integer_vector_duplicate_scope": {
+      "scope_statement": "Pairwise duplicate counts apply only to exact equality of the 8-position integer gate-status vector (E1..E8) between two cohorts \u2014 identical PASS/FAIL/BLOCKED failure profiles only. They do not assert raw RNA count-matrix equality, sample duplication, cohort identity, specimen provenance, patient independence, or biological similarity.",
+      "concept_distinction": "Two separate concepts are audited here and must not be conflated: (1) 8-gate PASS/FAIL/BLOCKED status-vector ties among cohorts (identical failure profiles only, reported in this block); (2) raw RNA count-matrix exact integer-column deduplication for GSE86978 vs GSE51827 (reported separately below under raw_count_matrix_exact_integer_column_deduplication). Status-vector ties are not raw-count duplicates, and raw-matrix column duplicates are not gate-status vectors.",
+      "binary_PASS1_else0": {
+        "encoding": {
+          "PASS": 1,
+          "FAIL": 0,
+          "BLOCKED": 0
+        },
+        "gate_order": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "E8"
+        ],
+        "n_cohorts": 31,
+        "n_unique_vectors": 8,
+        "n_vectors_with_duplicates": 5,
+        "identical_unordered_pairs": 114,
+        "total_unordered_pairs": 465,
+        "duplicate_vectors": [
+          {
+            "integer_vector": "10000010",
+            "cohort_count": 14,
+            "dataset_ids": [
+              "GSE104209",
+              "GSE111842",
+              "GSE115501",
+              "GSE117623",
+              "GSE129474",
+              "GSE144561",
+              "GSE198291",
+              "GSE208448",
+              "GSE41245",
+              "GSE67980",
+              "PRJDB11367",
+              "PRJNA471754",
+              "SRP281893",
+              "SRP335264"
+            ]
+          },
+          {
+            "integer_vector": "00000010",
+            "cohort_count": 6,
+            "dataset_ids": [
+              "GSE114704",
+              "GSE158933",
+              "GSE303483",
+              "GSE303496",
+              "GSE303593",
+              "GSE74639"
+            ]
+          },
+          {
+            "integer_vector": "10000110",
+            "cohort_count": 4,
+            "dataset_ids": [
+              "GSE202650",
+              "GSE210651",
+              "GSE249233",
+              "GSE255889"
+            ]
+          },
+          {
+            "integer_vector": "11000000",
+            "cohort_count": 2,
+            "dataset_ids": [
+              "GSE51827",
+              "GSE86978"
+            ]
+          },
+          {
+            "integer_vector": "11100100",
+            "cohort_count": 2,
+            "dataset_ids": [
+              "GSE109761",
+              "GSE180097"
+            ]
+          }
+        ]
+      },
+      "ternary_BLOCKED0_FAIL1_PASS2": {
+        "encoding": {
+          "BLOCKED": 0,
+          "FAIL": 1,
+          "PASS": 2
+        },
+        "gate_order": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "E8"
+        ],
+        "n_cohorts": 31,
+        "n_unique_vectors": 10,
+        "n_vectors_with_duplicates": 5,
+        "identical_unordered_pairs": 105,
+        "total_unordered_pairs": 465,
+        "duplicate_vectors": [
+          {
+            "integer_vector": "21111021",
+            "cohort_count": 14,
+            "dataset_ids": [
+              "GSE104209",
+              "GSE111842",
+              "GSE115501",
+              "GSE117623",
+              "GSE129474",
+              "GSE144561",
+              "GSE198291",
+              "GSE208448",
+              "GSE41245",
+              "GSE67980",
+              "PRJDB11367",
+              "PRJNA471754",
+              "SRP281893",
+              "SRP335264"
+            ]
+          },
+          {
+            "integer_vector": "11111021",
+            "cohort_count": 4,
+            "dataset_ids": [
+              "GSE114704",
+              "GSE303496",
+              "GSE303593",
+              "GSE74639"
+            ]
+          },
+          {
+            "integer_vector": "21111221",
+            "cohort_count": 4,
+            "dataset_ids": [
+              "GSE202650",
+              "GSE210651",
+              "GSE249233",
+              "GSE255889"
+            ]
+          },
+          {
+            "integer_vector": "11111121",
+            "cohort_count": 2,
+            "dataset_ids": [
+              "GSE158933",
+              "GSE303483"
+            ]
+          },
+          {
+            "integer_vector": "22211211",
+            "cohort_count": 2,
+            "dataset_ids": [
+              "GSE109761",
+              "GSE180097"
+            ]
+          }
+        ]
+      }
+    },
+    "raw_count_matrix_exact_integer_column_deduplication": {
+      "scope_statement": "Raw RNA count-matrix exact integer-column deduplication is documented in frozen WP11 for GSE86978 vs GSE51827: 20 of 77 GSE86978 sample columns are exact integer-vector duplicates of GSE51827 columns, with all 20 GEO same-sample description links matching. This is distinct from the 8-gate status-vector ties above (identical PASS/FAIL/BLOCKED failure profiles only).",
+      "documented_pair": [
+        "GSE86978",
+        "GSE51827"
+      ],
+      "duplicate_crosswalk_csv": "results/celluquence_wp11_human_cohort_recovery_20261218/tables/wp11_gse86978_gse51827_duplicate_crosswalk.csv",
+      "duplicate_crosswalk_sha256": "4c07f2d405c3d20d637f54461012cc815a02b6658b8c54bc45c78534902e7198",
+      "duplicate_crosswalk_rows": 20,
+      "all_rows_exact_integer_vector_identity_true": true,
+      "all_rows_description_matches_exact_match_true": true,
+      "gse86978_duplicate_columns": 20,
+      "gse51827_matched_columns": 20,
+      "documented_ratio": "20/77 GSE86978 sample columns are exact integer-vector duplicates of GSE51827 columns",
+      "source_evidence_md": "results/celluquence_wp11_human_cohort_recovery_20261218/WP11_RAW_DATA_REPROCESSING_REPORT.md",
+      "source_evidence_md_sha256": "d88d68f7692b6c5f7c2538d3dadf906c16300900dcb71ee91655aa29d3c22f79",
+      "wp11_raw_data_audit_csv": "results/celluquence_wp11_human_cohort_recovery_20261218/tables/WP11_RAW_DATA_AUDIT.csv",
+      "wp11_raw_data_audit_sha256": "69bc8744d71fabf50d0e7447b6528a77638dcde40766842e25eef6ebbac0bfa8",
+      "wp11_raw_data_audit_entries": 6,
+      "wp11_audited_accessions_count": 10,
+      "wp11_audited_accessions": [
+        "GSE111065",
+        "GSE202650",
+        "GSE249233",
+        "GSE256445",
+        "GSE280739",
+        "GSE294399",
+        "GSE300584",
+        "GSE51827",
+        "GSE74369",
+        "GSE86978"
+      ],
+      "wp11_audited_accessions_overlap_wp12": [
+        "GSE111065",
+        "GSE202650",
+        "GSE249233",
+        "GSE51827",
+        "GSE86978"
+      ],
+      "wp11_audited_accessions_overlap_wp12_count": 5,
+      "wp12_manifest_accessions_count": 31,
+      "pairwise_raw_matrix_dedup_audited_all_31_wp12_accessions": false,
+      "honest_scope_note": "Pairwise raw count-matrix exact-column deduplication was audited/documented only for GSE86978 vs GSE51827 (20/77 columns). WP11_RAW_DATA_AUDIT.csv contains 6 dataset-audit entries spanning 10 distinct accessions, only 5 of which overlap the 31 WP12 manifest accessions; pairwise raw-matrix deduplication was NOT audited across all 31 WP12 accessions and is not asserted here."
+    },
+    "gate_status_vector_ties_are_not_raw_count_matrix_duplicates": true
+  },
+  "admission_manifest": {
+    "rows": 31,
+    "biological_admission_tier_counts": {
+      "P6_INELIGIBLE": 18,
+      "P4_HETEROTYPIC_OR_NON_TARGET": 5,
+      "P2_SAME_PATIENT_CLUSTER_SINGLE_NO_EXACT_K": 4,
+      "P3_CLUSTER_ONLY_AUXILIARY": 2,
+      "P0_EXACT_K_PSEUDO_CLUSTER_ELIGIBLE": 1,
+      "P5_INSUFFICIENT_METADATA": 1
+    },
+    "independence_status_counts": {
+      "INDEPENDENT_OF_CELLUQUENCE": 25,
+      "PREVIOUSLY_USED_IN_EXPLORATORY_ANALYSIS": 3,
+      "DONOR_OVERLAP_CONFIRMED": 1,
+      "PREVIOUSLY_USED_IN_DEVELOPMENT": 1,
+      "SAMPLE_DUPLICATION_CONFIRMED": 1
+    },
+    "final_admission_decision_counts": {
+      "NOT_ELIGIBLE_FOR_INDEPENDENT_VALIDATION": 31
+    },
+    "eligible_independent_primary_cohorts_expected": 0
+  },
+  "wp12_summary_preserved": {
+    "overall_decision": "NO-GO",
+    "preserved_wp11_classification": "COMPUTATIONALLY_VALIDATED_BIOLOGY_NOT_DEMONSTRATED",
+    "eligible_independent_primary_cohorts": 0,
+    "independent_patient_units_available": 0,
+    "discovery_registry_entries": 31,
+    "evidence_files_archived": 30
+  },
+  "phi_mapping": {
+    "mapping_csv": "audits/cohort_phi_mapping.csv",
+    "definition": "Phi=(E1..E8 gate-status vector). PHASE_I_BIAS_WALL if any structural gate E1-E5 is not PASS (origin/comparator/cluster-identity/k/draw-id/exact-k feasibility); PHASE_II_STAT_OR_ATTRITION if E1-E5 PASS but any E6-E8 (evidence provenance, independence, >=6 patient units) is not PASS; PHASE_III_IDENTIFIABLE only if all E1-E8 PASS.",
+    "n_cohorts": 31,
+    "phase_counts": {
+      "PHASE_I_BIAS_WALL": 31
+    },
+    "phase_III_cohorts": 0,
+    "structural_E4_fail_count": 31,
+    "E8_fail_count": 31,
+    "e1_e7_pass_e8_fail_count": 0,
+    "e1_e7_pass_e8_fail_datasets": [],
+    "e1_e7_pass_e8_fail_reclassification_rule": "Cohorts passing E1-E7 and failing only E8 (>=6 independent dual-class human patient units) are PHASE_II_STAT_OR_ATTRITION; observed count is reported exactly (0 in frozen WP12).",
+    "note": "All 31 local cohorts lie on the Phase I bias wall because explicit specimen/blood-draw identity (E4) fails for every cohort and E8 fails for every cohort.",
+    "mapping_csv_sha256": "11607b6462ec89db50db0d9597dd28aed5825265d2b06db88426381a05dd30b8"
+  },
+  "findings_preserved": [
+    "WP12 remains NO-GO with 0 eligible independent primary cohorts and 0 independent patient units.",
+    "All 31 datasets fail E4 (explicit specimen/blood-draw identifier) and E8 (>=6 independent dual-class human patient units).",
+    "GSE111065 is the only P0 exact-k pseudo-cluster eligible dataset but is development data, not independent validation.",
+    "Raw RNA count-matrix exact integer-column deduplication is documented only for GSE86978 vs GSE51827 (20/77 columns); pairwise raw-matrix deduplication was not audited across all 31 WP12 accessions and is kept distinct from 8-gate PASS/FAIL/BLOCKED status-vector ties."
+  ]
+}

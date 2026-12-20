@@ -1,0 +1,208 @@
+{
+  "mission": "CELLUQUENCE v2 (TIER 2) \u2014 TRIPARTITE BARYCENTRIC EMERGENCE & IDENTIFIABILITY PHASE DIAGRAM",
+  "created_utc": "2026-12-19T17:17:06Z",
+  "updated_utc": "2026-12-20T06:48:32Z",
+  "engine": "python_fallback",
+  "work_packages": [
+    {
+      "id": "WP-V2-0",
+      "status": "DONE",
+      "attempts": 1,
+      "max_attempts": 5,
+      "artifacts": [
+        "wp12_post_d10_note.md",
+        "repo_inventory.json",
+        "baseline_hashes_pre.sha256",
+        "state/task_ledger.json",
+        "state/engine_info.json",
+        "state/execution.log",
+        "state/root_cause_register.jsonl",
+        "state/blocker_register.md"
+      ],
+      "checks_passed": 15,
+      "checks_total": 15,
+      "last_error": null,
+      "updated_utc": "2026-12-20T06:48:26Z"
+    },
+    {
+      "id": "WP-V2-1",
+      "status": "DONE",
+      "attempts": 1,
+      "max_attempts": 5,
+      "artifacts": [
+        "scripts/celluquence_v2/py_bridge/fallback_engine.py",
+        "scripts/celluquence_v2/py_bridge/wp4_parity_test.py",
+        "parity_and_unit_report.json",
+        "wp4_parity_report.json"
+      ],
+      "checks_passed": 14,
+      "checks_total": 14,
+      "last_error": null,
+      "updated_utc": "2026-12-20T06:48:27Z"
+    },
+    {
+      "id": "WP-V2-2",
+      "status": "DONE",
+      "attempts": 1,
+      "max_attempts": 5,
+      "artifacts": [
+        "scripts/celluquence_v2/py_bridge/run_wp_v2_2.py",
+        "scripts/celluquence_v2/py_bridge/sim_methods_benchmark.py",
+        "phase_diagram_grid.csv",
+        "design_frontier_pmin.csv",
+        "sim_phase_mc_validation.csv",
+        "sim_inference_summary.csv",
+        "sim_inference_methods_benchmark.csv",
+        "wp_v2_2_methods.json",
+        "checkpoints/wp_v2_2_sim_checkpoint.jsonl"
+      ],
+      "checks_passed": 22,
+      "checks_total": 22,
+      "last_error": null,
+      "updated_utc": "2026-12-20T06:48:28Z"
+    },
+    {
+      "id": "WP-V2-3",
+      "status": "DONE",
+      "attempts": 1,
+      "max_attempts": 5,
+      "artifacts": [
+        "scripts/celluquence_v2/py_bridge/run_wp_v2_3.py",
+        "scripts/celluquence_v2/py_bridge/literature_comparator.py",
+        "comparator_scorecard.csv",
+        "solver_ablation_scorecard.csv",
+        "comparator_method_summary.csv",
+        "literature_comparator_scorecard.csv",
+        "literature_comparator_summary.json",
+        "kstar_recovery_benchmark.csv",
+        "kstar_recovery_summary.json",
+        "wp_v2_3_methods.json",
+        "checkpoints/wp_v2_3_comparator_checkpoint.jsonl",
+        "checkpoints/wp_v2_3_literature_comparator_checkpoint.jsonl"
+      ],
+      "checks_passed": 24,
+      "checks_total": 24,
+      "last_error": null,
+      "updated_utc": "2026-12-20T06:48:29Z"
+    },
+    {
+      "id": "WP-V2-4",
+      "status": "DONE",
+      "attempts": 1,
+      "max_attempts": 5,
+      "artifacts": [
+        "scripts/celluquence_v2/py_bridge/run_wp_v2_4.py",
+        "diagnostics/gse111065_45pair_reconciliation.csv",
+        "diagnostics/gse111065_45pair_summary.json",
+        "diagnostics/exploratory_tripartite_demo.csv",
+        "diagnostics/exploratory_tripartite_demo_summary.json",
+        "diagnostics/module_decomposition_and_logo.csv",
+        "diagnostics/mp_and_kish_peff.csv",
+        "diagnostics/complexity_lineage_level.csv",
+        "diagnostics/retention_curve_by_k.csv",
+        "diagnostics/retention_threshold_sweep.csv",
+        "diagnostics/technical_mode_audit.json",
+        "diagnostics/wp_v2_4_methods.json"
+      ],
+      "checks_passed": 18,
+      "checks_total": 18,
+      "last_error": null,
+      "updated_utc": "2026-12-20T06:48:30Z"
+    },
+    {
+      "id": "WP-V2-5",
+      "status": "BLOCKED_EXTERNAL",
+      "attempts": 1,
+      "max_attempts": 5,
+      "artifacts": [
+        "scripts/celluquence_v2/py_bridge/physical_pool_calibrator.py",
+        "scripts/celluquence_v2/py_bridge/run_wp_v2_5.py",
+        "calibration/physical_pool_calibration_selftest.json",
+        "calibration/wp_v2_5_blocker_proof.json",
+        "calibration/wp_v2_5_methods.json"
+      ],
+      "checks_passed": 10,
+      "checks_total": 10,
+      "last_error": null,
+      "updated_utc": "2026-12-20T06:48:30Z",
+      "blocker_id": "B-01"
+    },
+    {
+      "id": "WP-V2-6",
+      "status": "DONE",
+      "attempts": 1,
+      "max_attempts": 5,
+      "artifacts": [
+        "scripts/celluquence_v2/py_bridge/run_wp_v2_6.py",
+        "audits/wp12_validation_matrix_audit.json",
+        "audits/cohort_phi_mapping.csv",
+        "audits/evidence_ev02_partials_audit.json",
+        "audits/gene_panel_40_audit.json"
+      ],
+      "checks_passed": 13,
+      "checks_total": 13,
+      "last_error": null,
+      "updated_utc": "2026-12-20T06:48:31Z"
+    },
+    {
+      "id": "WP-V2-7",
+      "status": "DONE",
+      "attempts": 1,
+      "max_attempts": 5,
+      "artifacts": [
+        "scripts/celluquence_v2/py_bridge/run_wp_v2_7.py",
+        "wp_v2_7_figures.json",
+        "figures/fig1_identifiability_phase_diagram.png",
+        "figures/fig1_identifiability_phase_diagram.svg",
+        "figures/fig2_design_frontier.png",
+        "figures/fig2_design_frontier.svg",
+        "figures/fig3_small_p_inference.png",
+        "figures/fig3_small_p_inference.svg",
+        "figures/fig4_comparator_scorecard.png",
+        "figures/fig4_comparator_scorecard.svg",
+        "figures/fig5_exploratory_diagnostics.png",
+        "figures/fig5_exploratory_diagnostics.svg"
+      ],
+      "checks_passed": 6,
+      "checks_total": 6,
+      "last_error": null,
+      "updated_utc": "2026-12-20T06:48:31Z"
+    },
+    {
+      "id": "WP-V2-8",
+      "status": "DONE",
+      "attempts": 1,
+      "max_attempts": 5,
+      "artifacts": [
+        "scripts/celluquence_v2/py_bridge/run_wp_v2_8.py",
+        "report/TIER2_FINAL_SYNTHESIS.md",
+        "report/TIER2_CLOSURE_STATUS.json",
+        "report/TIER2_REPRODUCIBILITY.md",
+        "report/EXECUTIVE_HANDOFF_V2.md"
+      ],
+      "checks_passed": 10,
+      "checks_total": 10,
+      "last_error": null,
+      "updated_utc": "2026-12-20T06:48:31Z"
+    },
+    {
+      "id": "WP-V2-9",
+      "status": "DONE",
+      "attempts": 1,
+      "max_attempts": 5,
+      "artifacts": [
+        "scripts/celluquence_v2/py_bridge/celluquence_v2_redteam.py",
+        "wp_v2_9_redteam_report.json",
+        "baseline_hashes_post.sha256",
+        "SHA256SUMS.txt",
+        "report/TIER2_FINAL_SYNTHESIS.md",
+        "report/TIER2_CLOSURE_STATUS.json",
+        "report/EXECUTIVE_HANDOFF_V2.md"
+      ],
+      "checks_passed": 8,
+      "checks_total": 8,
+      "last_error": null,
+      "updated_utc": "2026-12-20T06:48:32Z"
+    }
+  ]
+}

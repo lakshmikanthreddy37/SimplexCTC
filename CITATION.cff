@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "SimplexCTC: Convex-hull simplex modeling and identifiability phase boundaries for CTC-cluster transcriptomics"
+version: 1.0.0
+date-released: 2026-12-20
+license: MIT
+type: software
+authors:
+  - family-names: Reddy
+    given-names: M. Lakshmi Kanth
+abstract: >-
+  SimplexCTC is a reproducible computational framework for convex-hull simplex
+  modeling of CTC-cluster transcriptomes. It implements Dirichlet-smoothed
+  simplex vertices, a certified Poisson-KL simplex projection, an analytic
+  identifiability phase diagram, a small-P inference benchmark, a comparator
+  scorecard, and exploratory GSE111065 diagnostics. All benchmarks are
+  mathematical/computational or exploratory; biological and clinical validation
+  are not demonstrated. Physical k-cell pool calibration requires external data.
+keywords:
+  - CTC clusters
+  - circulating tumor cells
+  - simplex geometry
+  - Poisson-KL projection
+  - identifiability
+  - reproducibility

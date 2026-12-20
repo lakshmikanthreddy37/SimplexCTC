@@ -1,0 +1,52 @@
+{
+  "utc": "2026-12-20T06:39:04Z",
+  "wp": "WP-V2-1",
+  "test": "WP4 v2.1 exact parity",
+  "engine": "python_fallback",
+  "wp4_path": "scripts/wp4/v2_1/wp4_v2_1_score_and_matching.py",
+  "wp4_sha256_expected": "6bd0e95655b3401f3367fefe75c9fdd6b643c3428bc3c9feaee45f5fb53d7418",
+  "wp4_sha256_actual": "6bd0e95655b3401f3367fefe75c9fdd6b643c3428bc3c9feaee45f5fb53d7418",
+  "wp4_unchanged": true,
+  "checks": {
+    "wp4_sha256_match": true,
+    "score_synthetic": {
+      "n_cells": 25,
+      "max_abs_diff": 0.0,
+      "max_abs_diff_ercc_masked": 0.0,
+      "exact_equal": true,
+      "allclose": true
+    },
+    "score_gse111065": {
+      "n_samples": 171,
+      "n_genes": 33213,
+      "max_abs_diff": 0.0,
+      "pearson_r": 1.0,
+      "exact_equal": true
+    },
+    "downsample": {
+      "n_trials": 30,
+      "exact_equal": true,
+      "max_abs_diff": 0
+    },
+    "matching": {
+      "ab_rows": 24,
+      "bc_rows": 24,
+      "ab_counts_shape": [
+        24,
+        60
+      ],
+      "bc_counts_shape": [
+        24,
+        60
+      ],
+      "frames_equal": true,
+      "counts_equal": true,
+      "audits_equal": true,
+      "matched_ab_pairs": 12,
+      "matched_bc_pairs": 12,
+      "rejected_ab_caliper_or_excessive_thinning": 0,
+      "unmatched_ab_clusters": 0
+    }
+  },
+  "overall_status": "PASS"
+}

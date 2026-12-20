@@ -1,0 +1,523 @@
+{
+  "utc": "2026-12-20T06:44:22Z",
+  "wp": "WP-V2-4",
+  "engine": "python_fallback",
+  "status": "EXPLORATORY_DIAGNOSTICS_ONLY",
+  "disclaimer": "Exploratory diagnostic outputs only; no biological or clinical validation claim and no confirmatory use of GSE111065.",
+  "escort_mode": "BLOCKED_NO_PURIFIED_EXTERNAL_ESCORT_REF_ON_DISK",
+  "tumor_only_simplex_mode": true,
+  "pair_reconciliation": {
+    "artifact_csv": "results/celluquence_v2_model_hardening/diagnostics/gse111065_45pair_reconciliation.csv",
+    "artifact_summary_json": "results/celluquence_v2_model_hardening/diagnostics/gse111065_45pair_summary.json",
+    "n_pairs": 45,
+    "pair_level": {
+      "pearson_r_all_features": 0.5329079543104881,
+      "pearson_p_all_features": 0.00016408460060242052,
+      "pearson_r_endogenous_only": 0.5322355581910626,
+      "pearson_p_endogenous_only": 0.00016783488978902694,
+      "spearman_rho": 0.5889328063241106,
+      "spearman_p": 2.083860163663722e-05
+    },
+    "pair_level_pvalue_role": "DESCRIPTIVE_DIAGNOSTIC_ONLY_NOT_INFERENTIAL",
+    "per_lineage_correlations_m_p_ge_3": [
+      {
+        "donor_or_lineage": "Br16",
+        "origin_class": "Xenograft_Model",
+        "m_p": 29,
+        "pearson_r_wp4_vs_tech_endo": 0.38946687004536495,
+        "pearson_p_descriptive": 0.03676596092567587,
+        "spearman_rho_wp4_vs_tech_endo": 0.5241379310344827,
+        "spearman_p_descriptive": 0.0035173624055992126
+      },
+      {
+        "donor_or_lineage": "Br61",
+        "origin_class": "Human_Source_Lineage",
+        "m_p": 3,
+        "pearson_r_wp4_vs_tech_endo": -0.30690217550085963,
+        "pearson_p_descriptive": 0.801415111065038,
+        "spearman_rho_wp4_vs_tech_endo": -0.5,
+        "spearman_p_descriptive": 0.6666666666666666
+      },
+      {
+        "donor_or_lineage": "LM2",
+        "origin_class": "Xenograft_Model",
+        "m_p": 8,
+        "pearson_r_wp4_vs_tech_endo": 0.857179571450119,
+        "pearson_p_descriptive": 0.006525172987166523,
+        "spearman_rho_wp4_vs_tech_endo": 0.9047619047619048,
+        "spearman_p_descriptive": 0.00200827550542947
+      }
+    ],
+    "lineage_means_correlations": {
+      "wp4_vs_tech_endo_n_det": {
+        "all_7_lineages": {
+          "n_lineages": 7,
+          "pearson_r": 0.11940810074126061,
+          "pearson_p_descriptive": 0.7987285904122716,
+          "pearson_boot_ci_low": -0.788730150639525,
+          "pearson_boot_ci_high": 0.9942518924602152,
+          "spearman_rho": 0.21428571428571433,
+          "spearman_p_descriptive": 0.6445115810207203,
+          "spearman_boot_ci_low": -0.6862745098039215,
+          "spearman_boot_ci_high": 1.0,
+          "n_bootstrap_requested": 2000,
+          "n_bootstrap_valid_pearson": 2000,
+          "n_bootstrap_valid_spearman": 2000
+        },
+        "human_only_4_lineages": {
+          "n_lineages": 4,
+          "pearson_r": 0.4549122025487542,
+          "pearson_p_descriptive": 0.5450877974512458,
+          "pearson_boot_ci_low": -1.0,
+          "pearson_boot_ci_high": 1.0,
+          "spearman_rho": 0.7999999999999999,
+          "spearman_p_descriptive": 0.2000000000000001,
+          "spearman_boot_ci_low": -1.0,
+          "spearman_boot_ci_high": 1.0,
+          "n_bootstrap_requested": 2000,
+          "n_bootstrap_valid_pearson": 1971,
+          "n_bootstrap_valid_spearman": 1971
+        },
+        "xenograft_only_3_lineages": {
+          "n_lineages": 3,
+          "pearson_r": -0.92660458097004,
+          "pearson_p_descriptive": 0.24542700627158298,
+          "pearson_boot_ci_low": -1.0,
+          "pearson_boot_ci_high": 1.0,
+          "spearman_rho": -0.5,
+          "spearman_p_descriptive": 0.6666666666666666,
+          "spearman_boot_ci_low": -1.0,
+          "spearman_boot_ci_high": 1.0,
+          "n_bootstrap_requested": 2000,
+          "n_bootstrap_valid_pearson": 1770,
+          "n_bootstrap_valid_spearman": 1770
+        }
+      },
+      "wp4_vs_tech_n_det_all_features": {
+        "all_7_lineages": {
+          "n_lineages": 7,
+          "pearson_r": 0.11962695351195723,
+          "pearson_p_descriptive": 0.7983649866899794,
+          "pearson_boot_ci_low": -0.7951693205117014,
+          "pearson_boot_ci_high": 0.9930773414139623,
+          "spearman_rho": 0.21428571428571433,
+          "spearman_p_descriptive": 0.6445115810207203,
+          "spearman_boot_ci_low": -0.75,
+          "spearman_boot_ci_high": 1.0,
+          "n_bootstrap_requested": 2000,
+          "n_bootstrap_valid_pearson": 2000,
+          "n_bootstrap_valid_spearman": 2000
+        },
+        "human_only_4_lineages": {
+          "n_lineages": 4,
+          "pearson_r": 0.4527923652017845,
+          "pearson_p_descriptive": 0.5472076347982155,
+          "pearson_boot_ci_low": -1.0,
+          "pearson_boot_ci_high": 1.0,
+          "spearman_rho": 0.7999999999999999,
+          "spearman_p_descriptive": 0.2000000000000001,
+          "spearman_boot_ci_low": -1.0,
+          "spearman_boot_ci_high": 1.0,
+          "n_bootstrap_requested": 2000,
+          "n_bootstrap_valid_pearson": 1982,
+          "n_bootstrap_valid_spearman": 1982
+        },
+        "xenograft_only_3_lineages": {
+          "n_lineages": 3,
+          "pearson_r": -0.9268339304396003,
+          "pearson_p_descriptive": 0.24503843218210067,
+          "pearson_boot_ci_low": -1.0,
+          "pearson_boot_ci_high": 1.0,
+          "spearman_rho": -0.5,
+          "spearman_p_descriptive": 0.6666666666666666,
+          "spearman_boot_ci_low": -1.0,
+          "spearman_boot_ci_high": 1.0,
+          "n_bootstrap_requested": 2000,
+          "n_bootstrap_valid_pearson": 1791,
+          "n_bootstrap_valid_spearman": 1791
+        }
+      }
+    },
+    "lineage_clustered_bootstrap_B": 2000,
+    "lineage_clustered_bootstrap": {
+      "B": 2000,
+      "resampling_unit": "donor_or_lineage (with replacement)",
+      "lineage_means_wp4_vs_tech_endo_n_det": {
+        "variable_pair": [
+          "delta_S_wp4_40gene",
+          "delta_S_tech_endo_n_det"
+        ],
+        "bootstrap_method": "lineage-clustered bootstrap: resample lineages with replacement, recompute correlation of resampled lineage means; degenerate constant resamples omitted and counted",
+        "B": 2000,
+        "groups": {
+          "all_7_lineages": {
+            "n_lineages": 7,
+            "pearson_r": 0.11940810074126061,
+            "pearson_p_descriptive": 0.7987285904122716,
+            "pearson_boot_ci_low": -0.788730150639525,
+            "pearson_boot_ci_high": 0.9942518924602152,
+            "spearman_rho": 0.21428571428571433,
+            "spearman_p_descriptive": 0.6445115810207203,
+            "spearman_boot_ci_low": -0.6862745098039215,
+            "spearman_boot_ci_high": 1.0,
+            "n_bootstrap_requested": 2000,
+            "n_bootstrap_valid_pearson": 2000,
+            "n_bootstrap_valid_spearman": 2000
+          },
+          "human_only_4_lineages": {
+            "n_lineages": 4,
+            "pearson_r": 0.4549122025487542,
+            "pearson_p_descriptive": 0.5450877974512458,
+            "pearson_boot_ci_low": -1.0,
+            "pearson_boot_ci_high": 1.0,
+            "spearman_rho": 0.7999999999999999,
+            "spearman_p_descriptive": 0.2000000000000001,
+            "spearman_boot_ci_low": -1.0,
+            "spearman_boot_ci_high": 1.0,
+            "n_bootstrap_requested": 2000,
+            "n_bootstrap_valid_pearson": 1971,
+            "n_bootstrap_valid_spearman": 1971
+          },
+          "xenograft_only_3_lineages": {
+            "n_lineages": 3,
+            "pearson_r": -0.92660458097004,
+            "pearson_p_descriptive": 0.24542700627158298,
+            "pearson_boot_ci_low": -1.0,
+            "pearson_boot_ci_high": 1.0,
+            "spearman_rho": -0.5,
+            "spearman_p_descriptive": 0.6666666666666666,
+            "spearman_boot_ci_low": -1.0,
+            "spearman_boot_ci_high": 1.0,
+            "n_bootstrap_requested": 2000,
+            "n_bootstrap_valid_pearson": 1770,
+            "n_bootstrap_valid_spearman": 1770
+          }
+        }
+      },
+      "lineage_means_wp4_vs_tech_n_det_all_features": {
+        "variable_pair": [
+          "delta_S_wp4_40gene",
+          "delta_S_tech_n_det"
+        ],
+        "bootstrap_method": "lineage-clustered bootstrap: resample lineages with replacement, recompute correlation of resampled lineage means; degenerate constant resamples omitted and counted",
+        "B": 2000,
+        "groups": {
+          "all_7_lineages": {
+            "n_lineages": 7,
+            "pearson_r": 0.11962695351195723,
+            "pearson_p_descriptive": 0.7983649866899794,
+            "pearson_boot_ci_low": -0.7951693205117014,
+            "pearson_boot_ci_high": 0.9930773414139623,
+            "spearman_rho": 0.21428571428571433,
+            "spearman_p_descriptive": 0.6445115810207203,
+            "spearman_boot_ci_low": -0.75,
+            "spearman_boot_ci_high": 1.0,
+            "n_bootstrap_requested": 2000,
+            "n_bootstrap_valid_pearson": 2000,
+            "n_bootstrap_valid_spearman": 2000
+          },
+          "human_only_4_lineages": {
+            "n_lineages": 4,
+            "pearson_r": 0.4527923652017845,
+            "pearson_p_descriptive": 0.5472076347982155,
+            "pearson_boot_ci_low": -1.0,
+            "pearson_boot_ci_high": 1.0,
+            "spearman_rho": 0.7999999999999999,
+            "spearman_p_descriptive": 0.2000000000000001,
+            "spearman_boot_ci_low": -1.0,
+            "spearman_boot_ci_high": 1.0,
+            "n_bootstrap_requested": 2000,
+            "n_bootstrap_valid_pearson": 1982,
+            "n_bootstrap_valid_spearman": 1982
+          },
+          "xenograft_only_3_lineages": {
+            "n_lineages": 3,
+            "pearson_r": -0.9268339304396003,
+            "pearson_p_descriptive": 0.24503843218210067,
+            "pearson_boot_ci_low": -1.0,
+            "pearson_boot_ci_high": 1.0,
+            "spearman_rho": -0.5,
+            "spearman_p_descriptive": 0.6666666666666666,
+            "spearman_boot_ci_low": -1.0,
+            "spearman_boot_ci_high": 1.0,
+            "n_bootstrap_requested": 2000,
+            "n_bootstrap_valid_pearson": 1791,
+            "n_bootstrap_valid_spearman": 1791
+          }
+        }
+      }
+    },
+    "reconciliation_status": "EXACT_MATCH_TO_FROZEN_DERIVED_TABLES"
+  },
+  "dissociation_stress_subspace": {
+    "name": "U_dissoc",
+    "requested_gene_count": 20,
+    "matched_gene_count": 20,
+    "matched_genes_exact": [
+      "FOS",
+      "JUN",
+      "JUNB",
+      "JUND",
+      "FOSB",
+      "EGR1",
+      "ATF3",
+      "DUSP1",
+      "HSPA1A",
+      "HSPA1B",
+      "HSP90AA1",
+      "HSP90AB1",
+      "HSPB1",
+      "ZFP36",
+      "BTG2",
+      "IER2",
+      "NR4A1",
+      "GADD45B",
+      "DNAJB1",
+      "SOCS3"
+    ],
+    "all_20_matched_in_GSE111065_endogenous": true,
+    "disjoint_from_40_gene_panel": true,
+    "basis": "one indicator dimension per matched U_dissoc gene (20-column orthonormal gene-indicator basis)",
+    "rank": 20,
+    "rho_perp_definition": "fraction of deviance-residual squared norm orthogonal to the curated disjoint 20-gene dissociation-stress indicator subspace U_dissoc; never a cluster-vs-single contrast",
+    "module_projections_separate": true,
+    "biological_modules_never_projected_out_in_rho_perp": true
+  },
+  "k_eff_pool_size_collinearity": {
+    "raw_K_eff_definition": "exp(-sum_i w_i log w_i) over all N_tumor_vertices same-lineage single-CTC simplex vertices; no constraint on vertex weight sparsity",
+    "normalized_column": "K_eff_norm_by_N = K_eff / n_tumor_vertices",
+    "collinearity_statement": "Raw K_eff scales with the number of eligible same-lineage single-CTC vertices N. Per-lineage median K_eff/N spans approximately 0.51 to 0.98 across the 7 lineages, and at k=2 the observed K_eff/N ratio spans approximately 0.27 to 0.99 (median ~0.62). Raw K_eff is therefore collinear with pool size and is not compared across lineages without K_eff_norm_by_N. This is an identifiability limit of unconstrained simplex entropy on non-clustered single CTCs; K_eff does not identify a biological cluster count.",
+    "per_lineage_median_K_eff_norm_by_N": {
+      "Br11": 0.7029194189572339,
+      "Br16": 0.507815441670242,
+      "Br39": 0.8286281989308613,
+      "Br57": 0.5263098437337292,
+      "Br61": 0.9808542079979523,
+      "Brx50": 0.9522564580513269,
+      "LM2": 0.6681919562582013
+    },
+    "per_lineage_median_ratio_min": 0.507815441670242,
+    "per_lineage_median_ratio_max": 0.9808542079979523,
+    "k2_ratio_min": 0.27310734142696586,
+    "k2_ratio_max": 0.993109284099905,
+    "k2_ratio_median": 0.6151359097674997,
+    "spearman_raw_K_eff_vs_n_tumor_vertices": 0.8217640871876701,
+    "identifiability_limit": "unconstrained simplex entropy is collinear with available non-clustered single-CTC pool size; no biological cluster-count interpretation"
+  },
+  "exploratory_tripartite_demo": {
+    "artifact_csv": "results/celluquence_v2_model_hardening/diagnostics/exploratory_tripartite_demo.csv",
+    "artifact_summary_json": "results/celluquence_v2_model_hardening/diagnostics/exploratory_tripartite_demo_summary.json",
+    "status": "EXPLORATORY_DIAGNOSTICS_ONLY",
+    "n_target_samples": 45,
+    "distribution_summary": {
+      "K_eff_median": 12.951363320940997,
+      "K_eff_iqr": [
+        8.466327584235941,
+        16.826887358788444
+      ],
+      "K_eff_ci_low_median": 11.587723220194746,
+      "K_eff_ci_high_median": 20.588857708883825,
+      "exteriority_tumor_only_median": 0.23868416848263105,
+      "rho_perp_median": 0.9917793785541643,
+      "rho_perp_iqr": [
+        0.9873547982361769,
+        0.9952708197152681
+      ],
+      "r_emerg_median": 0.6507727265242411,
+      "r_emerg_l2_norm_median": 728.7785780051901,
+      "Delta_E_cal_median_valid": 0.021376725765636435,
+      "Z_cal_median_valid": 2.69906683033932,
+      "n_cal_OK": 42,
+      "n_cal_INSUFFICIENT_SINGLE_POOL": 3,
+      "max_certified_gap_tumor_only": 4.7764014965423485e-11,
+      "P_eff_kish": 2.198697068403909,
+      "K_eff_norm_by_N_median": 0.5695126154973114,
+      "dissociation_subspace_rank": 20,
+      "dissociation_subspace_genes_matched": [
+        "FOS",
+        "JUN",
+        "JUNB",
+        "JUND",
+        "FOSB",
+        "EGR1",
+        "ATF3",
+        "DUSP1",
+        "HSPA1A",
+        "HSPA1B",
+        "HSP90AA1",
+        "HSP90AB1",
+        "HSPB1",
+        "ZFP36",
+        "BTG2",
+        "IER2",
+        "NR4A1",
+        "GADD45B",
+        "DNAJB1",
+        "SOCS3"
+      ]
+    },
+    "basis_construction": {
+      "mode": "TUMOR_ONLY_SIMPLEX_A0_EQ_PTILDE",
+      "tumor_vertices": "ALL eligible same-lineage single-CTC raw-count profiles (no exclusions, no marker-high escort selection); Dirichlet smoothing alpha0=1.0, eta=1e-3",
+      "escort_reference_profiles": 0,
+      "escort_mode": "BLOCKED_NO_PURIFIED_EXTERNAL_ESCORT_REF_ON_DISK",
+      "calibration": {
+        "method": "vertex-count/depth-matched leave-k-out null calibration",
+        "B_requested": 200,
+        "thinning": "exact multivariate hypergeometric (multivariate_hypergeometric) to shared target depth",
+        "min_keep_frac": 0.25,
+        "shared_basis_size": "N_prime = N - k",
+        "min_pool_requirement": "N >= k + 5",
+        "status_when_insufficient": "INSUFFICIENT_SINGLE_POOL",
+        "Delta_E_cal_definition": "mean over B leave-k-out draws of (exteriority observed target vs leave-k-out basis - exteriority k-vertex pseudo-cluster vs same leave-k-out basis)",
+        "Z_cal_definition": "Delta_E_cal / (sd(Delta_E) / sqrt(n_valid))",
+        "n_pairs_valid": 42,
+        "n_pairs_insufficient_single_pool": 3,
+        "n_pairs_other_invalid": 0,
+        "median_Delta_E_cal_valid": 0.021376725765636435,
+        "median_Z_cal_valid": 2.69906683033932,
+        "single_pool_N_by_lineage": {
+          "Br11": 11,
+          "Br16": 31,
+          "Br39": 4,
+          "Br57": 13,
+          "Br61": 7,
+          "Brx50": 4,
+          "LM2": 13
+        }
+      },
+      "smoothing_sensitivity": {
+        "alpha0_grid": [
+          0.1,
+          1.0,
+          5.0
+        ],
+        "eta": 0.001,
+        "K_eff_median_by_alpha0": {
+          "0_1": 12.951404575242424,
+          "1_0": 12.951363320940997,
+          "5_0": 12.951179873462324
+        }
+      },
+      "vertex_bootstrap": {
+        "B_ent": 200,
+        "method": "resample tumor vertices with replacement, recompute Poisson-KL projection and K_eff; 2.5/97.5 percentiles",
+        "median_ci_width": 7.414149490488544
+      },
+      "curated_modules": {
+        "adhesion_desmosome": [
+          "JUP",
+          "DSP",
+          "DSC2",
+          "DSG2",
+          "PKP1",
+          "PKP2",
+          "PKP3",
+          "CD44",
+          "ICAM1",
+          "ITGB1"
+        ],
+        "stemness": [
+          "POU5F1",
+          "NANOG",
+          "SOX2",
+          "KLF4",
+          "MYC",
+          "ALDH1A1",
+          "PROM1",
+          "BMI1",
+          "SIN3A",
+          "DPPA3"
+        ],
+        "hypoxia": [
+          "HIF1A",
+          "VEGFA",
+          "SLC2A1",
+          "CA9",
+          "LDHA",
+          "PGK1",
+          "BNIP3",
+          "NDRG1",
+          "ENO1",
+          "ALDOA"
+        ],
+        "epithelial": [
+          "EPCAM",
+          "CDH1",
+          "KRT8",
+          "KRT18",
+          "KRT19",
+          "KRT7",
+          "CLDN3",
+          "CLDN4",
+          "CLDN7",
+          "MUC1"
+        ]
+      },
+      "dissociation_stress_subspace": {
+        "name": "U_dissoc",
+        "requested_gene_count": 20,
+        "matched_gene_count": 20,
+        "matched_genes_exact": [
+          "FOS",
+          "JUN",
+          "JUNB",
+          "JUND",
+          "FOSB",
+          "EGR1",
+          "ATF3",
+          "DUSP1",
+          "HSPA1A",
+          "HSPA1B",
+          "HSP90AA1",
+          "HSP90AB1",
+          "HSPB1",
+          "ZFP36",
+          "BTG2",
+          "IER2",
+          "NR4A1",
+          "GADD45B",
+          "DNAJB1",
+          "SOCS3"
+        ],
+        "all_20_matched_in_GSE111065_endogenous": true,
+        "disjoint_from_40_gene_panel": true,
+        "basis": "one indicator dimension per matched U_dissoc gene (20-column orthonormal gene-indicator basis)",
+        "rank": 20,
+        "rho_perp_definition": "fraction of deviance-residual squared norm orthogonal to the curated disjoint 20-gene dissociation-stress indicator subspace U_dissoc; never a cluster-vs-single contrast",
+        "module_projections_separate": true,
+        "biological_modules_never_projected_out_in_rho_perp": true
+      },
+      "canonical_lineage_covariates": {
+        "PTPRC_CD45": [
+          "PTPRC"
+        ],
+        "PPBP_PF4": [
+          "PPBP",
+          "PF4"
+        ],
+        "COL1A1_FAP": [
+          "COL1A1",
+          "FAP"
+        ],
+        "PECAM1_CD31": [
+          "PECAM1"
+        ]
+      }
+    }
+  },
+  "diagnostics_artifacts": {
+    "gse111065_45pair_reconciliation.csv": "45 rows",
+    "gse111065_45pair_summary.json": "45-pair reconciliation plus per-lineage correlations, lineage-mean correlations and lineage-clustered bootstrap CIs (B=2000)",
+    "exploratory_tripartite_demo.csv": "45 rows Tumor-Only Simplex Mode",
+    "exploratory_tripartite_demo_summary.json": "exploratory summary (no biological/clinical validation claim)",
+    "mp_and_kish_peff.csv": "7 lineage rows",
+    "complexity_lineage_level.csv": "7 lineage rows",
+    "module_decomposition_and_logo.csv": "180 rows (45 targets x 4 modules)",
+    "retention_curve_by_k.csv": "49 rows (lineage x k grid)",
+    "retention_threshold_sweep.csv": "32 rows (min_keep_frac x k x origin_class kept/dropped counts and fractions)",
+    "technical_mode_audit.json": "technical mode/escort blocker/U_dissoc/K_eff collinearity audit",
+    "wp_v2_4_methods.json": "methods and matched U_dissoc gene list"
+  },
+  "technical_mode_audit_json": "results/celluquence_v2_model_hardening/diagnostics/technical_mode_audit.json"
+}

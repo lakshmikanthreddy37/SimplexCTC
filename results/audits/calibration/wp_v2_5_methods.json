@@ -1,0 +1,36 @@
+{
+  "utc": "2026-12-19T17:44:51Z",
+  "wp": "WP-V2-5",
+  "engine": "python_fallback",
+  "status": "BLOCKED_EXTERNAL_EVIDENCE_OR_ACTION",
+  "blocker_id": "B-01",
+  "calibrator": {
+    "path": "scripts/celluquence_v2/py_bridge/physical_pool_calibrator.py",
+    "sha256": "f11dccc88f468f29f77da001a957148ef09856f42e7067f3aecc9b9ad80bea50",
+    "schema_version": "celluquence_v2_physical_pool_calibrator/1.0"
+  },
+  "self_test": {
+    "path": "results/celluquence_v2_model_hardening/calibration/physical_pool_calibration_selftest.json",
+    "sha256": "a791d1cffd88d0c5a6d0c563e56ccb327c7cc16f12df592429df9e2aa4da1c8f",
+    "overall_status": "PASS",
+    "checks_passed": 8,
+    "checks_total": 8,
+    "synthetic_self_test": true
+  },
+  "blocker_proof": {
+    "path": "results/celluquence_v2_model_hardening/calibration/wp_v2_5_blocker_proof.json",
+    "sha256": "658456be9c367e71675f70eb893bdfe03afd3088a28b0c3bf51719ae1361b275"
+  },
+  "contract": {
+    "inputs": "raw counts (n_pools x n_genes), matched single-cell raw counts (n_singles x n_genes), physical pool k per pool (k>=2)",
+    "model": "L_eff(k)=L_single*k^beta; retention(k)=L_eff/(k*L_single)=k^(beta-1)",
+    "outputs": [
+      "beta_hat",
+      "retention_at_kref_geomean",
+      "retention_deficit_hat",
+      "prediction and optional bootstrap CI"
+    ]
+  },
+  "why_blocked": "No real non-CTC physical k-cell pool raw-count dataset suitable for calibrating L_eff=k^beta and retention exists in the authorized local repository/data tree. An external physical-pool dataset or new wet-lab calibration experiment is required. Synthetic fixtures and CTC datasets are not substituted.",
+  "no_fabrication_attestation": "No synthetic, pseudo-bulk, CTC, xenograft, or fabricated dataset was used as a real physical pool. The calibrator self-test is explicitly synthetic."
+}

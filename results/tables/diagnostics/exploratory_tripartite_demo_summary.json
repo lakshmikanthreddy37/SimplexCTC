@@ -1,0 +1,253 @@
+{
+  "status": "EXPLORATORY_DIAGNOSTICS_ONLY",
+  "tumor_only_simplex_mode": true,
+  "escort_mode": "BLOCKED_NO_PURIFIED_EXTERNAL_ESCORT_REF_ON_DISK",
+  "disclaimer": "Exploratory Tumor-Only Simplex Mode diagnostics on real GSE111065 counts; no biological/clinical validation claim and no single-CTC escort claim.",
+  "input": {
+    "counts_npz": "data/external_cohorts/GSE111065_raw/derived/GSE111065_counts_and_logcpm.npz",
+    "counts_npz_sha256": "3ad4101da3e67e5f24202a41120095894d17b2d79b822f2a25ec0a4c1e25887e",
+    "sample_manifest": "results/celluquence_dry_lab_closure_20261216/sample_manifest.csv",
+    "sample_manifest_sha256": "e6d10ef8a7c257da25979e589693d727423dc1d079a7ebe7aac147418bfbe6d9",
+    "n_samples": 171,
+    "n_single_labelled": 94,
+    "n_cluster_labelled": 77,
+    "feature_space": "33121 endogenous genes (92 ERCC spike-in columns excluded from the 33213-gene NPZ)"
+  },
+  "n_target_samples": 45,
+  "basis_construction": {
+    "mode": "TUMOR_ONLY_SIMPLEX_A0_EQ_PTILDE",
+    "tumor_vertices": "ALL eligible same-lineage single-CTC raw-count profiles (no exclusions, no marker-high escort selection); Dirichlet smoothing alpha0=1.0, eta=1e-3",
+    "escort_reference_profiles": 0,
+    "escort_mode": "BLOCKED_NO_PURIFIED_EXTERNAL_ESCORT_REF_ON_DISK",
+    "calibration": {
+      "method": "vertex-count/depth-matched leave-k-out null calibration",
+      "B_requested": 200,
+      "thinning": "exact multivariate hypergeometric (multivariate_hypergeometric) to shared target depth",
+      "min_keep_frac": 0.25,
+      "shared_basis_size": "N_prime = N - k",
+      "min_pool_requirement": "N >= k + 5",
+      "status_when_insufficient": "INSUFFICIENT_SINGLE_POOL",
+      "Delta_E_cal_definition": "mean over B leave-k-out draws of (exteriority observed target vs leave-k-out basis - exteriority k-vertex pseudo-cluster vs same leave-k-out basis)",
+      "Z_cal_definition": "Delta_E_cal / (sd(Delta_E) / sqrt(n_valid))",
+      "n_pairs_valid": 42,
+      "n_pairs_insufficient_single_pool": 3,
+      "n_pairs_other_invalid": 0,
+      "median_Delta_E_cal_valid": 0.021376725765636435,
+      "median_Z_cal_valid": 2.69906683033932,
+      "single_pool_N_by_lineage": {
+        "Br11": 11,
+        "Br16": 31,
+        "Br39": 4,
+        "Br57": 13,
+        "Br61": 7,
+        "Brx50": 4,
+        "LM2": 13
+      }
+    },
+    "smoothing_sensitivity": {
+      "alpha0_grid": [
+        0.1,
+        1.0,
+        5.0
+      ],
+      "eta": 0.001,
+      "K_eff_median_by_alpha0": {
+        "0_1": 12.951404575242424,
+        "1_0": 12.951363320940997,
+        "5_0": 12.951179873462324
+      }
+    },
+    "vertex_bootstrap": {
+      "B_ent": 200,
+      "method": "resample tumor vertices with replacement, recompute Poisson-KL projection and K_eff; 2.5/97.5 percentiles",
+      "median_ci_width": 7.414149490488544
+    },
+    "curated_modules": {
+      "adhesion_desmosome": [
+        "JUP",
+        "DSP",
+        "DSC2",
+        "DSG2",
+        "PKP1",
+        "PKP2",
+        "PKP3",
+        "CD44",
+        "ICAM1",
+        "ITGB1"
+      ],
+      "stemness": [
+        "POU5F1",
+        "NANOG",
+        "SOX2",
+        "KLF4",
+        "MYC",
+        "ALDH1A1",
+        "PROM1",
+        "BMI1",
+        "SIN3A",
+        "DPPA3"
+      ],
+      "hypoxia": [
+        "HIF1A",
+        "VEGFA",
+        "SLC2A1",
+        "CA9",
+        "LDHA",
+        "PGK1",
+        "BNIP3",
+        "NDRG1",
+        "ENO1",
+        "ALDOA"
+      ],
+      "epithelial": [
+        "EPCAM",
+        "CDH1",
+        "KRT8",
+        "KRT18",
+        "KRT19",
+        "KRT7",
+        "CLDN3",
+        "CLDN4",
+        "CLDN7",
+        "MUC1"
+      ]
+    },
+    "dissociation_stress_subspace": {
+      "name": "U_dissoc",
+      "requested_gene_count": 20,
+      "matched_gene_count": 20,
+      "matched_genes_exact": [
+        "FOS",
+        "JUN",
+        "JUNB",
+        "JUND",
+        "FOSB",
+        "EGR1",
+        "ATF3",
+        "DUSP1",
+        "HSPA1A",
+        "HSPA1B",
+        "HSP90AA1",
+        "HSP90AB1",
+        "HSPB1",
+        "ZFP36",
+        "BTG2",
+        "IER2",
+        "NR4A1",
+        "GADD45B",
+        "DNAJB1",
+        "SOCS3"
+      ],
+      "all_20_matched_in_GSE111065_endogenous": true,
+      "disjoint_from_40_gene_panel": true,
+      "basis": "one indicator dimension per matched U_dissoc gene (20-column orthonormal gene-indicator basis)",
+      "rank": 20,
+      "rho_perp_definition": "fraction of deviance-residual squared norm orthogonal to the curated disjoint 20-gene dissociation-stress indicator subspace U_dissoc; never a cluster-vs-single contrast",
+      "module_projections_separate": true,
+      "biological_modules_never_projected_out_in_rho_perp": true
+    },
+    "canonical_lineage_covariates": {
+      "PTPRC_CD45": [
+        "PTPRC"
+      ],
+      "PPBP_PF4": [
+        "PPBP",
+        "PF4"
+      ],
+      "COL1A1_FAP": [
+        "COL1A1",
+        "FAP"
+      ],
+      "PECAM1_CD31": [
+        "PECAM1"
+      ]
+    }
+  },
+  "tripartite_outputs": {
+    "K_eff": "exp(-sum_i w_i log w_i) over fitted Tumor-Only simplex vertex weights (49-75 single-CTC vertices per lineage); raw K_eff scales with pool size N, so K_eff_norm_by_N = K_eff/n_tumor_vertices is reported separately",
+    "K_eff_norm_by_N": "K_eff / n_tumor_vertices; raw K_eff is collinear with same-lineage single-CTC pool size and is an unconstrained simplex entropy identifiability limit on non-clustered single CTCs",
+    "rho_perp": "fraction of deviance-residual squared norm orthogonal to the curated disjoint 20-gene dissociation-stress indicator subspace U_dissoc (20/20 matched; separate from the four biological modules; never a cluster-vs-single contrast)",
+    "r_emerg": "separate scaled residual norm L2/sqrt(L_endogenous), never equal to rho_perp",
+    "r_emerg_l2_norm": "L2 norm of deviance residual",
+    "module_projection_*": "separate residual projections onto each curated biological module; each module is projected separately and never projected out inside rho_perp; module fractions do not partition 1-rho_perp",
+    "Delta_E_cal": "vertex-count/depth-matched leave-k-out calibrated exteriority shift (B=200)",
+    "Z_cal": "Delta_E_cal / SE(Delta_E_cal)"
+  },
+  "distribution_summary": {
+    "K_eff_median": 12.951363320940997,
+    "K_eff_iqr": [
+      8.466327584235941,
+      16.826887358788444
+    ],
+    "K_eff_ci_low_median": 11.587723220194746,
+    "K_eff_ci_high_median": 20.588857708883825,
+    "exteriority_tumor_only_median": 0.23868416848263105,
+    "rho_perp_median": 0.9917793785541643,
+    "rho_perp_iqr": [
+      0.9873547982361769,
+      0.9952708197152681
+    ],
+    "r_emerg_median": 0.6507727265242411,
+    "r_emerg_l2_norm_median": 728.7785780051901,
+    "Delta_E_cal_median_valid": 0.021376725765636435,
+    "Z_cal_median_valid": 2.69906683033932,
+    "n_cal_OK": 42,
+    "n_cal_INSUFFICIENT_SINGLE_POOL": 3,
+    "max_certified_gap_tumor_only": 4.7764014965423485e-11,
+    "P_eff_kish": 2.198697068403909,
+    "K_eff_norm_by_N_median": 0.5695126154973114,
+    "dissociation_subspace_rank": 20,
+    "dissociation_subspace_genes_matched": [
+      "FOS",
+      "JUN",
+      "JUNB",
+      "JUND",
+      "FOSB",
+      "EGR1",
+      "ATF3",
+      "DUSP1",
+      "HSPA1A",
+      "HSPA1B",
+      "HSP90AA1",
+      "HSP90AB1",
+      "HSPB1",
+      "ZFP36",
+      "BTG2",
+      "IER2",
+      "NR4A1",
+      "GADD45B",
+      "DNAJB1",
+      "SOCS3"
+    ]
+  },
+  "k_eff_pool_size_collinearity": {
+    "raw_K_eff_definition": "exp(-sum_i w_i log w_i) over all N_tumor_vertices same-lineage single-CTC simplex vertices; no constraint on vertex weight sparsity",
+    "normalized_column": "K_eff_norm_by_N = K_eff / n_tumor_vertices",
+    "collinearity_statement": "Raw K_eff scales with the number of eligible same-lineage single-CTC vertices N. Per-lineage median K_eff/N spans approximately 0.51 to 0.98 across the 7 lineages, and at k=2 the observed K_eff/N ratio spans approximately 0.27 to 0.99 (median ~0.62). Raw K_eff is therefore collinear with pool size and is not compared across lineages without K_eff_norm_by_N. This is an identifiability limit of unconstrained simplex entropy on non-clustered single CTCs; K_eff does not identify a biological cluster count.",
+    "per_lineage_median_K_eff_norm_by_N": {
+      "Br11": 0.7029194189572339,
+      "Br16": 0.507815441670242,
+      "Br39": 0.8286281989308613,
+      "Br57": 0.5263098437337292,
+      "Br61": 0.9808542079979523,
+      "Brx50": 0.9522564580513269,
+      "LM2": 0.6681919562582013
+    },
+    "per_lineage_median_ratio_min": 0.507815441670242,
+    "per_lineage_median_ratio_max": 0.9808542079979523,
+    "k2_ratio_min": 0.27310734142696586,
+    "k2_ratio_max": 0.993109284099905,
+    "k2_ratio_median": 0.6151359097674997,
+    "spearman_raw_K_eff_vs_n_tumor_vertices": 0.8217640871876701,
+    "identifiability_limit": "unconstrained simplex entropy is collinear with available non-clustered single-CTC pool size; no biological cluster-count interpretation"
+  },
+  "runtime_sec": 1328.4239830000006,
+  "limitations": [
+    "All outputs are exploratory computational diagnostics, not biological or clinical validation.",
+    "Escort calibration is blocked because GSE111065 contains no purified non-malignant escort reference cells on disk; no single CTC is used as an escort proxy.",
+    "The 45 pairs span 7 donor/lineage proxies (4 human-source, 3 xenograft-model); xenograft-model pairs are never relabelled as human and GSE111065 is not confirmatory evidence.",
+    "Curated subspace metrics are descriptive only; rho_perp is orthogonal to the curated 20-gene dissociation-stress U_dissoc subspace and is not a cluster-vs-single contrast; the four biological module projections are separate and never projected out inside rho_perp.",
+    "Raw K_eff is collinear with the number of eligible same-lineage single-CTC vertices N; K_eff_norm_by_N is reported and unconstrained simplex entropy does not identify a biological cluster count on non-clustered single CTCs.",
+    "N=45 pair-level p-values and lineage-mean p-values are descriptive diagnostics only; pairs are not independent and lineage-clustered bootstrap CIs are reported with B=2000 instead of treating N=45 as an independent sample."
+  ]
+}

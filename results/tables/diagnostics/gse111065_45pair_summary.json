@@ -1,0 +1,295 @@
+{
+  "status": "EXPLORATORY_RECONCILIATION_ONLY",
+  "n_pairs": 45,
+  "n_lineages": 7,
+  "human_pairs": 7,
+  "human_lineages": 4,
+  "xenograft_pairs": 38,
+  "xenograft_lineages": 3,
+  "n_pseudo_downsampled": 41,
+  "n_natural_downsampled": 4,
+  "depth_equal_all_45": true,
+  "k_distribution": {
+    "2": 27,
+    "3": 13,
+    "4": 4,
+    "6": 1
+  },
+  "pair_level": {
+    "pearson_r_all_features": 0.5329079543104881,
+    "pearson_p_all_features": 0.00016408460060242052,
+    "pearson_r_endogenous_only": 0.5322355581910626,
+    "pearson_p_endogenous_only": 0.00016783488978902694,
+    "spearman_rho": 0.5889328063241106,
+    "spearman_p": 2.083860163663722e-05
+  },
+  "pair_level_pvalue_role": "DESCRIPTIVE_DIAGNOSTIC_ONLY_NOT_INFERENTIAL",
+  "pair_level_pvalue_note": "N=45 pair-level p-values are descriptive diagnostics only: pairs are not independent (multiple targets per lineage, no blood-draw identifier, 38/45 xenograft-model pairs, 4 linear lineages in the same frozen cohort) and are not used for inferential claims.",
+  "lineage_level": {
+    "n_lineages": 7,
+    "pearson_r_all_features": 0.1196269535119571,
+    "pearson_r_endogenous_only": 0.11940810074126047,
+    "human_n_lineages": 4,
+    "human_pearson_r_all_features": 0.45279236520178445,
+    "p_values_descriptive_only": true
+  },
+  "per_lineage_correlations_m_p_ge_3": [
+    {
+      "donor_or_lineage": "Br16",
+      "origin_class": "Xenograft_Model",
+      "m_p": 29,
+      "pearson_r_wp4_vs_tech_endo": 0.38946687004536495,
+      "pearson_p_descriptive": 0.03676596092567587,
+      "spearman_rho_wp4_vs_tech_endo": 0.5241379310344827,
+      "spearman_p_descriptive": 0.0035173624055992126
+    },
+    {
+      "donor_or_lineage": "Br61",
+      "origin_class": "Human_Source_Lineage",
+      "m_p": 3,
+      "pearson_r_wp4_vs_tech_endo": -0.30690217550085963,
+      "pearson_p_descriptive": 0.801415111065038,
+      "spearman_rho_wp4_vs_tech_endo": -0.5,
+      "spearman_p_descriptive": 0.6666666666666666
+    },
+    {
+      "donor_or_lineage": "LM2",
+      "origin_class": "Xenograft_Model",
+      "m_p": 8,
+      "pearson_r_wp4_vs_tech_endo": 0.857179571450119,
+      "pearson_p_descriptive": 0.006525172987166523,
+      "spearman_rho_wp4_vs_tech_endo": 0.9047619047619048,
+      "spearman_p_descriptive": 0.00200827550542947
+    }
+  ],
+  "per_lineage_correlations_excluded_m_p_lt_3": [
+    {
+      "donor_or_lineage": "Br11",
+      "m_p": 2
+    },
+    {
+      "donor_or_lineage": "Br39",
+      "m_p": 1
+    },
+    {
+      "donor_or_lineage": "Br57",
+      "m_p": 1
+    },
+    {
+      "donor_or_lineage": "Brx50",
+      "m_p": 1
+    }
+  ],
+  "lineage_clustered_bootstrap": {
+    "B": 2000,
+    "resampling_unit": "donor_or_lineage (with replacement)",
+    "lineage_means_wp4_vs_tech_endo_n_det": {
+      "variable_pair": [
+        "delta_S_wp4_40gene",
+        "delta_S_tech_endo_n_det"
+      ],
+      "bootstrap_method": "lineage-clustered bootstrap: resample lineages with replacement, recompute correlation of resampled lineage means; degenerate constant resamples omitted and counted",
+      "B": 2000,
+      "groups": {
+        "all_7_lineages": {
+          "n_lineages": 7,
+          "pearson_r": 0.11940810074126061,
+          "pearson_p_descriptive": 0.7987285904122716,
+          "pearson_boot_ci_low": -0.788730150639525,
+          "pearson_boot_ci_high": 0.9942518924602152,
+          "spearman_rho": 0.21428571428571433,
+          "spearman_p_descriptive": 0.6445115810207203,
+          "spearman_boot_ci_low": -0.6862745098039215,
+          "spearman_boot_ci_high": 1.0,
+          "n_bootstrap_requested": 2000,
+          "n_bootstrap_valid_pearson": 2000,
+          "n_bootstrap_valid_spearman": 2000
+        },
+        "human_only_4_lineages": {
+          "n_lineages": 4,
+          "pearson_r": 0.4549122025487542,
+          "pearson_p_descriptive": 0.5450877974512458,
+          "pearson_boot_ci_low": -1.0,
+          "pearson_boot_ci_high": 1.0,
+          "spearman_rho": 0.7999999999999999,
+          "spearman_p_descriptive": 0.2000000000000001,
+          "spearman_boot_ci_low": -1.0,
+          "spearman_boot_ci_high": 1.0,
+          "n_bootstrap_requested": 2000,
+          "n_bootstrap_valid_pearson": 1971,
+          "n_bootstrap_valid_spearman": 1971
+        },
+        "xenograft_only_3_lineages": {
+          "n_lineages": 3,
+          "pearson_r": -0.92660458097004,
+          "pearson_p_descriptive": 0.24542700627158298,
+          "pearson_boot_ci_low": -1.0,
+          "pearson_boot_ci_high": 1.0,
+          "spearman_rho": -0.5,
+          "spearman_p_descriptive": 0.6666666666666666,
+          "spearman_boot_ci_low": -1.0,
+          "spearman_boot_ci_high": 1.0,
+          "n_bootstrap_requested": 2000,
+          "n_bootstrap_valid_pearson": 1770,
+          "n_bootstrap_valid_spearman": 1770
+        }
+      }
+    },
+    "lineage_means_wp4_vs_tech_n_det_all_features": {
+      "variable_pair": [
+        "delta_S_wp4_40gene",
+        "delta_S_tech_n_det"
+      ],
+      "bootstrap_method": "lineage-clustered bootstrap: resample lineages with replacement, recompute correlation of resampled lineage means; degenerate constant resamples omitted and counted",
+      "B": 2000,
+      "groups": {
+        "all_7_lineages": {
+          "n_lineages": 7,
+          "pearson_r": 0.11962695351195723,
+          "pearson_p_descriptive": 0.7983649866899794,
+          "pearson_boot_ci_low": -0.7951693205117014,
+          "pearson_boot_ci_high": 0.9930773414139623,
+          "spearman_rho": 0.21428571428571433,
+          "spearman_p_descriptive": 0.6445115810207203,
+          "spearman_boot_ci_low": -0.75,
+          "spearman_boot_ci_high": 1.0,
+          "n_bootstrap_requested": 2000,
+          "n_bootstrap_valid_pearson": 2000,
+          "n_bootstrap_valid_spearman": 2000
+        },
+        "human_only_4_lineages": {
+          "n_lineages": 4,
+          "pearson_r": 0.4527923652017845,
+          "pearson_p_descriptive": 0.5472076347982155,
+          "pearson_boot_ci_low": -1.0,
+          "pearson_boot_ci_high": 1.0,
+          "spearman_rho": 0.7999999999999999,
+          "spearman_p_descriptive": 0.2000000000000001,
+          "spearman_boot_ci_low": -1.0,
+          "spearman_boot_ci_high": 1.0,
+          "n_bootstrap_requested": 2000,
+          "n_bootstrap_valid_pearson": 1982,
+          "n_bootstrap_valid_spearman": 1982
+        },
+        "xenograft_only_3_lineages": {
+          "n_lineages": 3,
+          "pearson_r": -0.9268339304396003,
+          "pearson_p_descriptive": 0.24503843218210067,
+          "pearson_boot_ci_low": -1.0,
+          "pearson_boot_ci_high": 1.0,
+          "spearman_rho": -0.5,
+          "spearman_p_descriptive": 0.6666666666666666,
+          "spearman_boot_ci_low": -1.0,
+          "spearman_boot_ci_high": 1.0,
+          "n_bootstrap_requested": 2000,
+          "n_bootstrap_valid_pearson": 1791,
+          "n_bootstrap_valid_spearman": 1791
+        }
+      }
+    }
+  },
+  "lineage_means_correlations": {
+    "wp4_vs_tech_endo_n_det": {
+      "all_7_lineages": {
+        "n_lineages": 7,
+        "pearson_r": 0.11940810074126061,
+        "pearson_p_descriptive": 0.7987285904122716,
+        "pearson_boot_ci_low": -0.788730150639525,
+        "pearson_boot_ci_high": 0.9942518924602152,
+        "spearman_rho": 0.21428571428571433,
+        "spearman_p_descriptive": 0.6445115810207203,
+        "spearman_boot_ci_low": -0.6862745098039215,
+        "spearman_boot_ci_high": 1.0,
+        "n_bootstrap_requested": 2000,
+        "n_bootstrap_valid_pearson": 2000,
+        "n_bootstrap_valid_spearman": 2000
+      },
+      "human_only_4_lineages": {
+        "n_lineages": 4,
+        "pearson_r": 0.4549122025487542,
+        "pearson_p_descriptive": 0.5450877974512458,
+        "pearson_boot_ci_low": -1.0,
+        "pearson_boot_ci_high": 1.0,
+        "spearman_rho": 0.7999999999999999,
+        "spearman_p_descriptive": 0.2000000000000001,
+        "spearman_boot_ci_low": -1.0,
+        "spearman_boot_ci_high": 1.0,
+        "n_bootstrap_requested": 2000,
+        "n_bootstrap_valid_pearson": 1971,
+        "n_bootstrap_valid_spearman": 1971
+      },
+      "xenograft_only_3_lineages": {
+        "n_lineages": 3,
+        "pearson_r": -0.92660458097004,
+        "pearson_p_descriptive": 0.24542700627158298,
+        "pearson_boot_ci_low": -1.0,
+        "pearson_boot_ci_high": 1.0,
+        "spearman_rho": -0.5,
+        "spearman_p_descriptive": 0.6666666666666666,
+        "spearman_boot_ci_low": -1.0,
+        "spearman_boot_ci_high": 1.0,
+        "n_bootstrap_requested": 2000,
+        "n_bootstrap_valid_pearson": 1770,
+        "n_bootstrap_valid_spearman": 1770
+      }
+    },
+    "wp4_vs_tech_n_det_all_features": {
+      "all_7_lineages": {
+        "n_lineages": 7,
+        "pearson_r": 0.11962695351195723,
+        "pearson_p_descriptive": 0.7983649866899794,
+        "pearson_boot_ci_low": -0.7951693205117014,
+        "pearson_boot_ci_high": 0.9930773414139623,
+        "spearman_rho": 0.21428571428571433,
+        "spearman_p_descriptive": 0.6445115810207203,
+        "spearman_boot_ci_low": -0.75,
+        "spearman_boot_ci_high": 1.0,
+        "n_bootstrap_requested": 2000,
+        "n_bootstrap_valid_pearson": 2000,
+        "n_bootstrap_valid_spearman": 2000
+      },
+      "human_only_4_lineages": {
+        "n_lineages": 4,
+        "pearson_r": 0.4527923652017845,
+        "pearson_p_descriptive": 0.5472076347982155,
+        "pearson_boot_ci_low": -1.0,
+        "pearson_boot_ci_high": 1.0,
+        "spearman_rho": 0.7999999999999999,
+        "spearman_p_descriptive": 0.2000000000000001,
+        "spearman_boot_ci_low": -1.0,
+        "spearman_boot_ci_high": 1.0,
+        "n_bootstrap_requested": 2000,
+        "n_bootstrap_valid_pearson": 1982,
+        "n_bootstrap_valid_spearman": 1982
+      },
+      "xenograft_only_3_lineages": {
+        "n_lineages": 3,
+        "pearson_r": -0.9268339304396003,
+        "pearson_p_descriptive": 0.24503843218210067,
+        "pearson_boot_ci_low": -1.0,
+        "pearson_boot_ci_high": 1.0,
+        "spearman_rho": -0.5,
+        "spearman_p_descriptive": 0.6666666666666666,
+        "spearman_boot_ci_low": -1.0,
+        "spearman_boot_ci_high": 1.0,
+        "n_bootstrap_requested": 2000,
+        "n_bootstrap_valid_pearson": 1791,
+        "n_bootstrap_valid_spearman": 1791
+      }
+    }
+  },
+  "frozen_sources": {
+    "technical_complexity_results": "results/celluquence_methods_manuscript_v1_2_reviewer_response/TECHNICAL_COMPLEXITY_RESULTS.csv",
+    "technical_complexity_results_sha256": "d51e46740196fdc2effa64e1b947924c28f3d2f8861a6c737d75a10e898c15d0",
+    "technical_complexity_summary": "results/celluquence_methods_manuscript_v1_2_reviewer_response/TECHNICAL_COMPLEXITY_SUMMARY.csv",
+    "technical_complexity_summary_sha256": "5a08b995f4e5ac2e6d37e040ff745c4fce7eef3a5ec10130dfe2f1f08aa0a6ee",
+    "arm_a_cluster_flow": "results/celluquence_methods_manuscript_v1_20261218/tables/ARM_A_CLUSTER_FLOW.csv",
+    "arm_a_cluster_flow_sha256": "97b15e89e7c934ef428dd047d263b0e5848635eb3bfdc999b60e017367d18d03"
+  },
+  "limitations": [
+    "No blood-draw identifier is present in GSE111065; matching is within source-lineage x origin, not verified same-draw.",
+    "4 human lineages / 3 xenograft lineages are too few for reliable covariate adjustment; pair-level correlation is reported unresidualized.",
+    "45 pairs include 38 xenograft-model pairs and only 7 human-patient pairs; not a biological/clinical validation cohort.",
+    "No purified non-malignant escort reference cells exist on disk for GSE111065; escort calibration is BLOCKED_NO_PURIFIED_EXTERNAL_ESCORT_REF_ON_DISK and no single CTC is used as an escort proxy."
+  ]
+}

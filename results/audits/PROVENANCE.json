@@ -1,0 +1,29 @@
+{
+  "release": "SimplexCTC v1.0.0",
+  "release_date_utc": "2026-12-20",
+  "source_workspace": "BioSimForge-Research-2.1.0 (read-only source snapshot)",
+  "source_baseline_manifest": "161 frozen entries",
+  "source_baseline_entries": 161,
+  "source_baseline_zero_diff": true,
+  "frozen_reference_path": "scripts/wp4/v2_1/wp4_v2_1_score_and_matching.py",
+  "frozen_reference_sha256": "6bd0e95655b3401f3367fefe75c9fdd6b643c3428bc3c9feaee45f5fb53d7418",
+  "independent_redteam_report": "results/audits/wp_v2_9_redteam_report.json",
+  "independent_redteam_checks": "45/45",
+  "independent_redteam_failed_checks": 0,
+  "root_cause_register": "results/audits/root_cause_register.jsonl",
+  "root_cause_register_rows": 13,
+  "release_closure": "CLOSED_LOOP_TIER2_3_LOCKED_COMPLETE",
+  "scientific_status": "COMPUTATIONALLY_VALIDATED_BIOLOGY_NOT_DEMONSTRATED",
+  "programme_status": "BLOCKED_EXTERNAL_EVIDENCE_OR_ACTION",
+  "external_blockers": {
+    "B-01": "Physical k-cell pool calibration requires external non-CTC physical pool data.",
+    "B-02": "EV-02 source endpoint returned HTTP 500; no live response body was archived.",
+    "B-03": "40-gene panel annotation release is NOT_RECORDED; symbols only."
+  },
+  "notes": [
+    "All benchmarks are mathematical/computational or exploratory.",
+    "GSE111065 is mixed human/xenograft development data and is not independent confirmation.",
+    "No biological or clinical validation is demonstrated.",
+    "The source workspace was not modified during export."
+  ]
+}

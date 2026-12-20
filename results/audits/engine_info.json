@@ -1,0 +1,13 @@
+{
+  "engine_used": "python_fallback",
+  "rustc_available": false,
+  "reason": "rustc absent; automatic Python fallback per WP-V2 policy",
+  "thread_limits": {
+    "RAYON_NUM_THREADS": 4,
+    "OMP_NUM_THREADS": 4,
+    "OPENBLAS_NUM_THREADS": 4,
+    "MKL_NUM_THREADS": 4,
+    "NUMEXPR_NUM_THREADS": 4
+  },
+  "utc": "2026-12-19T17:17:06Z"
+}

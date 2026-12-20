@@ -1,0 +1,281 @@
+{
+  "utc": "2026-12-20T06:31:08Z",
+  "wp": "WP-V2-2",
+  "engine": "python_fallback",
+  "gene_profile": {
+    "n_genes": 40,
+    "source": "mean CP10K across GSE111065 samples for the 40-gene panel (profile weights only; no biological validation claim)",
+    "panel_csv": "results/celluquence_methods_manuscript_v1_2_reviewer_response/SUPPLEMENTARY_TABLE_40_GENE_PANEL.csv",
+    "p_gene_min": 3.5820557812584684e-07,
+    "p_gene_max": 0.136382158830611
+  },
+  "model": {
+    "tau_bio": 0.05,
+    "L_base": 100000.0,
+    "axes": {
+      "delta_bio": [
+        0.0,
+        0.02,
+        0.05,
+        0.1,
+        0.2
+      ],
+      "sigma_delta": [
+        0.0,
+        0.05,
+        0.15,
+        0.3,
+        0.5
+      ],
+      "pi_delta": [
+        0.1,
+        0.3,
+        1.0
+      ],
+      "k": [
+        2,
+        4,
+        8
+      ],
+      "beta": [
+        0.5,
+        0.75,
+        1.0
+      ],
+      "N_single": [
+        10,
+        20,
+        40
+      ],
+      "gamma_1": [
+        0.0,
+        1.0,
+        2.0
+      ],
+      "P": [
+        6,
+        10,
+        15,
+        20,
+        30,
+        60
+      ]
+    },
+    "full_factorial": {
+      "expected_grid_rows": 36450,
+      "expected_unique_non_P_configurations": 6075,
+      "non_P_axes": [
+        "delta_bio",
+        "sigma_delta",
+        "pi_delta",
+        "k",
+        "beta",
+        "N_single",
+        "gamma_1"
+      ],
+      "arithmetic": "5 delta_bio x 5 sigma_delta x 3 pi_delta x 3 k x 3 beta x 3 N_single x 3 gamma_1 = 6,075 unique non-P configurations; x 6 P values = 36,450 full-factorial grid rows",
+      "spec_count_discrepancy_resolution": "The audit specification quoted 14,580 unique non-P configurations, which is inconsistent with its own enumerated axes (product = 6,075). We implement the enumerated axes exactly, verify 6,075 unique non-P rows (36,450 grid rows), and document the discrepancy here rather than fabricating rows or duplicating configurations."
+    },
+    "retention": "retention = min(k ** (beta - 1.0), 1.0); N_single is not used as a retention proxy",
+    "L_eff": "L_eff = L_base * k ** beta",
+    "finite_hull_sampling_variance": "se_sampling^2 = (G-1)/L_eff * (1 + 1/N_single); N_single enters only through this finite-hull 1/N_single scaling",
+    "CGF_bias": "b(delta)=log sum_g p_g exp(delta_g) - sum_g p_g delta_g, delta=canonical_delta(p,sigma_delta)*sqrt(pi_delta)",
+    "B_half_var": "0.5*pi_delta*sigma_delta^2 (exact required small-shift formula)",
+    "se_sampling_per_patient": "sqrt((G-1)/L_eff * (1 + 1/N_single))",
+    "se_patient": "sqrt(se_sampling^2 + tau_bio^2)",
+    "se_mean": "se_patient/sqrt(P)",
+    "empirical_type1_integration": {
+      "source_csv": "sim_inference_methods_benchmark.csv",
+      "alpha": 0.05,
+      "method": "student_t (primary two-sided)",
+      "shift": 0.0,
+      "gamma1_scenario_map": {
+        "0.0": "gaussian",
+        "1.0": "bounded_skewed_beta",
+        "2.0": "shifted_exp_pos"
+      },
+      "P60_rule": "P=60 is clamped to the largest benchmarked small-P value P=30 and documented; no unbenchmarked P=60 Type I error is fabricated",
+      "threshold": 0.075
+    },
+    "p_min_definition": "smallest P>=2 achieving 80% two-sided power at alpha=0.05 to detect d_eff=delta_bio-bias; -1 if infeasible",
+    "design_frontier_p_min_definition": "P is collapsed out; each unique non-P configuration appears once. p_min is the smallest P in P_GRID with analytic power >= 0.80 and empirical small-P Type I <= 0.075 from sim_inference_methods_benchmark.csv",
+    "phases": {
+      "PHASE_I_BIAS_WALL": "d_eff <= 0",
+      "PHASE_II_STAT_OR_ATTRITION": "d_eff>0 and (P<p_min or retention<0.50 or empirical_type1>0.075)",
+      "PHASE_III_IDENTIFIABLE": "d_eff>0 and P>=p_min and retention>=0.50 and empirical_type1<=0.075"
+    },
+    "design_frontier_statuses": {
+      "FRONTIER_PMIN": "d_eff>0, retention>=0.50, and a grid P satisfies both power>=0.80 and empirical Type I<=0.075",
+      "ATTRITION_WALL_RETENTION_LT_0.50": "d_eff>0 but retention<0.50",
+      "STAT_WALL_EMPIRICAL_TYPE1_GT_0.075": "power>=0.80 is attainable but every such grid P fails the empirical Type I guard",
+      "STAT_WALL_POWER_LT_0.80_AT_P60": "d_eff>0 and retention>=0.50 but even P=60 has analytic power<0.80",
+      "INFEASIBLE_BIAS_WALL": "d_eff<=0"
+    }
+  },
+  "grid_summary": {
+    "n_rows": 36450,
+    "full_factorial_rows": 36450,
+    "n_unique_non_P_configurations": 6075,
+    "axes": {
+      "delta_bio": [
+        0.0,
+        0.02,
+        0.05,
+        0.1,
+        0.2
+      ],
+      "sigma_delta": [
+        0.0,
+        0.05,
+        0.15,
+        0.3,
+        0.5
+      ],
+      "pi_delta": [
+        0.1,
+        0.3,
+        1.0
+      ],
+      "k": [
+        2,
+        4,
+        8
+      ],
+      "beta": [
+        0.5,
+        0.75,
+        1.0
+      ],
+      "N_single": [
+        10,
+        20,
+        40
+      ],
+      "gamma_1": [
+        0.0,
+        1.0,
+        2.0
+      ],
+      "P": [
+        6,
+        10,
+        15,
+        20,
+        30,
+        60
+      ]
+    },
+    "phase_counts": {
+      "PHASE_II_STAT_OR_ATTRITION": 13396,
+      "PHASE_III_IDENTIFIABLE": 13334,
+      "PHASE_I_BIAS_WALL": 9720
+    },
+    "p_min_feasible_rows": 26730,
+    "empirical_type1_gt_0_075_rows": 8100,
+    "phase_III_with_empirical_type1_gt_0_075_rows": 0,
+    "retention_definition": "min(k ** (beta - 1.0), 1.0)",
+    "L_eff_definition": "L_BASE * k ** beta",
+    "finite_hull_sampling_variance_definition": "(G-1)/L_eff * (1 + 1/N_single); N_single appears only here"
+  },
+  "frontier_summary": {
+    "n_rows": 6075,
+    "expected_unique_non_P_configurations": 6075,
+    "n_unique_non_P_configurations": 6075,
+    "P_collapsed_out": true,
+    "non_P_axes": [
+      "delta_bio",
+      "sigma_delta",
+      "pi_delta",
+      "k",
+      "beta",
+      "N_single",
+      "gamma_1"
+    ],
+    "P_grid_scanned_for_minimum": [
+      6,
+      10,
+      15,
+      20,
+      30,
+      60
+    ],
+    "minimum_feasible_p_min_rule": "smallest P in P_GRID with analytic power >= 0.80 and empirical small-P Type I error <= 0.075 from sim_inference_methods_benchmark.csv",
+    "design_status_counts": {
+      "FRONTIER_PMIN": 3402,
+      "INFEASIBLE_BIAS_WALL": 1620,
+      "STAT_WALL_POWER_LT_0.80_AT_P60": 558,
+      "ATTRITION_WALL_RETENTION_LT_0.50": 495
+    },
+    "min_feasible_p_min": 6,
+    "max_feasible_p_min": 60,
+    "n_frontier_pmin": 3402,
+    "n_empirical_guard_raised_p_min": 1107
+  },
+  "sim_phase_mc_validation_summary": {
+    "n_scenarios": 384,
+    "B_per_scenario": 200,
+    "newly_run": 0,
+    "resumed_from_checkpoint": 384,
+    "checkpoint_file": "results/celluquence_v2_model_hardening/checkpoints/wp_v2_2_sim_checkpoint.jsonl",
+    "mc_se_present_on_rates": true,
+    "sim_model": "per-patient centered log-normal dissociation shift with exact CGF bias + normal-approximation sampling noise",
+    "tau_bio": 0.05
+  },
+  "legacy_alias": {
+    "sim_phase_mc_validation.csv": "preserved legacy small-P phase MC validation (384 rows, B=200)",
+    "sim_inference_summary.csv": "byte-identical legacy alias of sim_phase_mc_validation.csv"
+  },
+  "methods_benchmark_summary": {
+    "n_rows": 980,
+    "contract_version": "WP-V2-2-METHODS-v2.2-FIX4-SIGNFLIP-CI-NOT-DERIVED",
+    "n_scenarios": 7,
+    "n_methods": 7,
+    "P_grid": [
+      6,
+      10,
+      15,
+      20,
+      30
+    ],
+    "shift_grid": [
+      0.0,
+      0.5,
+      0.8,
+      1.2
+    ],
+    "n_reps": 2000,
+    "alpha": 0.05,
+    "studentized_boot_n_boot": 999,
+    "sign_flip_exact_max_P": 14,
+    "sign_flip_mc_flips": 2000,
+    "exact_sign_flip_ci_status": "NOT_DERIVED: exact sign-flip p-values are used for testing; no sign-flip permutation confidence interval is fabricated or copied from Student-t. ci_coverage_at_0 and median_ci_width are NaN for exact_sign_flip rows.",
+    "checkpoint_dir": "results/celluquence_v2_model_hardening/checkpoints/wp_v2_2_methods_benchmark",
+    "scenario_location_removed_before_test": {
+      "gaussian": 0.0,
+      "shifted_exp_pos": 2.0,
+      "shifted_exp_neg": -2.0,
+      "bounded_skewed_beta": -3.416357142857143,
+      "heavy_t3": 0.0,
+      "contaminated_outlier": 0.0,
+      "unequal_mp_heteroscedastic": 0.0
+    },
+    "m_p_actual_gse111065": {
+      "Br11": 2,
+      "Br16": 29,
+      "Br39": 1,
+      "Br57": 1,
+      "Br61": 3,
+      "Brx50": 1,
+      "LM2": 8
+    },
+    "ci_coverage_at_0_definition": "fraction of available 95% CIs for the centred mean that contain 0; NaN for exact_sign_flip because no sign-flip CI is derived",
+    "reject_direction_definition": "left if rejected and estimated location < 0, right otherwise",
+    "note": "simulation-only method calibration; no biological/clinical validation claim"
+  },
+  "computational_reductions": [
+    "Full factorial phase grid (5 delta_bio x 5 sigma_delta x 3 pi_delta x 3 k x 3 beta x 3 N_single x 3 gamma_1 x 6 P = 36,450 rows) is evaluated analytically using the exact CGF bias, retention=min(k**(beta-1),1), and finite-hull variance (1+1/N_single).",
+    "Design frontier collapses P out: 6,075 unique non-P configurations (product of the seven non-P axes) each appear once and report the minimum grid P satisfying power>=0.80 and empirical Type I<=0.075. The specification's quoted 14,580 count is arithmetically inconsistent with the listed axes and is resolved/documented as 6,075 without fabricating rows.",
+    "Small-P method calibration uses 7 methods x 7 scenarios x 5 P x 4 shifts = 980 rows with 2,000 replicates per condition and per-scenario checkpoints.",
+    "Legacy phase Monte Carlo validation (384 scenarios, B=200) is preserved under sim_phase_mc_validation.csv."
+  ]
+}

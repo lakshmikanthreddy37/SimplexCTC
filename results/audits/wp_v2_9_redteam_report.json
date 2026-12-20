@@ -1,0 +1,656 @@
+{
+  "utc": "2026-12-20T07:27:48Z",
+  "wp": "WP-V2-9",
+  "engine": "python_fallback",
+  "status": "REDTEAM_PASS",
+  "checks_passed": 45,
+  "checks_total": 45,
+  "overall_status": "PASS",
+  "checks": [
+    {
+      "name": "frozen_wp4_sha256_exact",
+      "pass": true,
+      "detail": "6bd0e95655b3401f3367fefe75c9fdd6b643c3428bc3c9feaee45f5fb53d7418"
+    },
+    {
+      "name": "baseline_pre_161_entries",
+      "pass": true,
+      "detail": {
+        "pre": 161,
+        "post": 161
+      }
+    },
+    {
+      "name": "baseline_post_zero_diff_vs_pre",
+      "pass": true,
+      "detail": {
+        "diff_count": 0
+      }
+    },
+    {
+      "name": "baseline_post_verify_against_disk",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "required_artifacts_present",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "verifications_0_to_8_pass",
+      "pass": true,
+      "detail": {
+        "WP-V2-0": "PASS",
+        "WP-V2-1": "PASS",
+        "WP-V2-2": "PASS",
+        "WP-V2-3": "PASS",
+        "WP-V2-4": "PASS",
+        "WP-V2-5": "PASS",
+        "WP-V2-6": "PASS",
+        "WP-V2-7": "PASS",
+        "WP-V2-8": "PASS",
+        "WP-V2-9": "PASS"
+      }
+    },
+    {
+      "name": "ledger_expected_statuses",
+      "pass": true,
+      "detail": {
+        "WP-V2-0": "DONE",
+        "WP-V2-1": "DONE",
+        "WP-V2-2": "DONE",
+        "WP-V2-3": "DONE",
+        "WP-V2-4": "DONE",
+        "WP-V2-5": "BLOCKED_EXTERNAL",
+        "WP-V2-6": "DONE",
+        "WP-V2-7": "DONE",
+        "WP-V2-8": "DONE",
+        "WP-V2-9": "DONE"
+      }
+    },
+    {
+      "name": "engine_python_fallback_logged",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "unit_tests_8_of_8_and_wp4_parity",
+      "pass": true,
+      "detail": {
+        "unit": 8,
+        "parity": "PASS"
+      }
+    },
+    {
+      "name": "phase_grid_36450_full_factorial_axes_empirical_guard",
+      "pass": true,
+      "detail": {
+        "rows": 36450,
+        "unique_non_P": 6075,
+        "phase_counts": {
+          "PHASE_II_STAT_OR_ATTRITION": 13396,
+          "PHASE_III_IDENTIFIABLE": 13334,
+          "PHASE_I_BIAS_WALL": 9720
+        },
+        "empirical_gt_075": 8100
+      }
+    },
+    {
+      "name": "design_frontier_6075_P_collapsed_status_counts",
+      "pass": true,
+      "detail": {
+        "FRONTIER_PMIN": 3402,
+        "INFEASIBLE_BIAS_WALL": 1620,
+        "STAT_WALL_POWER_LT_0.80_AT_P60": 558,
+        "ATTRITION_WALL_RETENTION_LT_0.50": 495
+      }
+    },
+    {
+      "name": "legacy_sim_384_and_methods_benchmark_980",
+      "pass": true,
+      "detail": {
+        "sim_rows": 384,
+        "bench_rows": 980,
+        "contract": "WP-V2-2-METHODS-v2.2-FIX4-SIGNFLIP-CI-NOT-DERIVED"
+      }
+    },
+    {
+      "name": "fix4_small_p_benchmark_contract_exact_sign_flip_ci_not_derived",
+      "pass": true,
+      "detail": {
+        "exact_rows": 140,
+        "other_rows": 840,
+        "checkpoint_files": 7
+      }
+    },
+    {
+      "name": "small_p_methods_benchmark_calibration_asymmetry",
+      "pass": true,
+      "detail": {
+        "gaussian_max_mc_se": 0.0051195580863976,
+        "shifted_exp_P6": 0.1025,
+        "shifted_exp_P10": 0.113
+      }
+    },
+    {
+      "name": "comparator_legacy_120_preserved_and_kkt",
+      "pass": true,
+      "detail": {
+        "rows": 120,
+        "max_non_m3_gap": 2.890752970330368e-09
+      }
+    },
+    {
+      "name": "literature_csv_effect_level_plain_read_zero_na",
+      "pass": true,
+      "detail": {
+        "na_count": 0,
+        "labels": [
+          "ALT_EFFECT",
+          "NULL_EFFECT"
+        ]
+      }
+    },
+    {
+      "name": "literature_comparator_198_rows_300reps_s5_separation",
+      "pass": true,
+      "detail": {
+        "rows": 198,
+        "conditions": 33,
+        "s5_raw_delta_e": [
+          -0.0097877348366133,
+          0.0070125800415069,
+          0.0986851282893482
+        ],
+        "s5_rho_perp": [
+          0.9473552992109252,
+          0.7669542582415763,
+          0.5359597200312609
+        ]
+      }
+    },
+    {
+      "name": "neutral_baseline_c4_c5_c6_fpr_le_0_10",
+      "pass": true,
+      "detail": {
+        "max_fpr": 0.09,
+        "rows": [
+          {
+            "suite": "S2_nonpanel_3x_denominator_dilution",
+            "condition": "dilution_1x",
+            "escort_fraction": 0.0,
+            "method": "C4_frozen_wp4_40gene_scalar",
+            "false_positive_rate": 0.05
+          },
+          {
+            "suite": "S2_nonpanel_3x_denominator_dilution",
+            "condition": "dilution_1x",
+            "escort_fraction": 0.0,
+            "method": "C5_aitchison_ilr_balance",
+            "false_positive_rate": 0.04
+          },
+          {
+            "suite": "S2_nonpanel_3x_denominator_dilution",
+            "condition": "dilution_1x",
+            "escort_fraction": 0.0,
+            "method": "C6_celluquence_v2_tripartite_simplex",
+            "false_positive_rate": 0.04
+          },
+          {
+            "suite": "S3_nonUMI_PCR_duplication",
+            "condition": "umi_baseline",
+            "escort_fraction": 0.0,
+            "method": "C4_frozen_wp4_40gene_scalar",
+            "false_positive_rate": 0.07
+          },
+          {
+            "suite": "S3_nonUMI_PCR_duplication",
+            "condition": "umi_baseline",
+            "escort_fraction": 0.0,
+            "method": "C5_aitchison_ilr_balance",
+            "false_positive_rate": 0.0466666666666666
+          },
+          {
+            "suite": "S3_nonUMI_PCR_duplication",
+            "condition": "umi_baseline",
+            "escort_fraction": 0.0,
+            "method": "C6_celluquence_v2_tripartite_simplex",
+            "false_positive_rate": 0.08
+          },
+          {
+            "suite": "S4_cryptic_escort_injection",
+            "condition": "escort_CD45neg_platelet_CAF_endothelial_0pct",
+            "escort_fraction": 0.0,
+            "method": "C4_frozen_wp4_40gene_scalar",
+            "false_positive_rate": 0.0566666666666666
+          },
+          {
+            "suite": "S4_cryptic_escort_injection",
+            "condition": "escort_CD45neg_platelet_CAF_endothelial_0pct",
+            "escort_fraction": 0.0,
+            "method": "C5_aitchison_ilr_balance",
+            "false_positive_rate": 0.05
+          },
+          {
+            "suite": "S4_cryptic_escort_injection",
+            "condition": "escort_CD45neg_platelet_CAF_endothelial_0pct",
+            "escort_fraction": 0.0,
+            "method": "C6_celluquence_v2_tripartite_simplex",
+            "false_positive_rate": 0.04
+          },
+          {
+            "suite": "S4_cryptic_escort_injection",
+            "condition": "escort_CD45pos_WBC_0pct",
+            "escort_fraction": 0.0,
+            "method": "C4_frozen_wp4_40gene_scalar",
+            "false_positive_rate": 0.06
+          },
+          {
+            "suite": "S4_cryptic_escort_injection",
+            "condition": "escort_CD45pos_WBC_0pct",
+            "escort_fraction": 0.0,
+            "method": "C5_aitchison_ilr_balance",
+            "false_positive_rate": 0.0733333333333333
+          },
+          {
+            "suite": "S4_cryptic_escort_injection",
+            "condition": "escort_CD45pos_WBC_0pct",
+            "escort_fraction": 0.0,
+            "method": "C6_celluquence_v2_tripartite_simplex",
+            "false_positive_rate": 0.09
+          },
+          {
+            "suite": "S5_gene_specific_dissociation_sigma",
+            "condition": "sigma_delta_0",
+            "escort_fraction": 0.0,
+            "method": "C4_frozen_wp4_40gene_scalar",
+            "false_positive_rate": 0.0566666666666666
+          },
+          {
+            "suite": "S5_gene_specific_dissociation_sigma",
+            "condition": "sigma_delta_0",
+            "escort_fraction": 0.0,
+            "method": "C5_aitchison_ilr_balance",
+            "false_positive_rate": 0.0633333333333333
+          },
+          {
+            "suite": "S5_gene_specific_dissociation_sigma",
+            "condition": "sigma_delta_0",
+            "escort_fraction": 0.0,
+            "method": "C6_celluquence_v2_tripartite_simplex",
+            "false_positive_rate": 0.05
+          }
+        ]
+      }
+    },
+    {
+      "name": "s2_dilution_3x_c5_invariant_c4_c6_sensitive",
+      "pass": true,
+      "detail": {
+        "s2_3x": {
+          "C1_naive_cell_level_wilcoxon_t": 1.0,
+          "C2_cp10k_unmatched_no_k": 1.0,
+          "C3_log_before_average_pseudo": 0.4766666666666667,
+          "C4_frozen_wp4_40gene_scalar": 1.0,
+          "C5_aitchison_ilr_balance": 0.0733333333333333,
+          "C6_celluquence_v2_tripartite_simplex": 0.9633333333333334
+        },
+        "s3_pcr": {
+          "C1_naive_cell_level_wilcoxon_t": 0.0333333333333333,
+          "C2_cp10k_unmatched_no_k": 0.0266666666666666,
+          "C3_log_before_average_pseudo": 0.79,
+          "C4_frozen_wp4_40gene_scalar": 0.05,
+          "C5_aitchison_ilr_balance": 0.0266666666666666,
+          "C6_celluquence_v2_tripartite_simplex": 0.0733333333333333
+        },
+        "s4_escort_20_c4_min": 1.0,
+        "s4_escort_20_c4_max": 1.0
+      }
+    },
+    {
+      "name": "literature_alt_tpr_present_per_suite",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "kstar_recovery_6rows_500reps",
+      "pass": true,
+      "detail": [
+        {
+          "P": 6,
+          "exact_recovery_rate": 0.09
+        },
+        {
+          "P": 12,
+          "exact_recovery_rate": 0.414
+        },
+        {
+          "P": 20,
+          "exact_recovery_rate": 0.754
+        }
+      ]
+    },
+    {
+      "name": "gse111065_45pair_reconciliation_exact",
+      "pass": true,
+      "detail": {
+        "r": 0.5329079543104881,
+        "rho": 0.5889328063241106,
+        "re": 0.5322355581910626
+      }
+    },
+    {
+      "name": "fix2_per_lineage_and_lineage_clustered_bootstrap_B2000",
+      "pass": true,
+      "detail": {
+        "per_lineage": [
+          "Br16",
+          "Br61",
+          "LM2"
+        ],
+        "B": 2000,
+        "groups": {
+          "all_7_lineages": 2000,
+          "human_only_4_lineages": 1971,
+          "xenograft_only_3_lineages": 1770
+        }
+      }
+    },
+    {
+      "name": "fix2_retention_threshold_sweep_32_rows",
+      "pass": true,
+      "detail": {
+        "rows": 32
+      }
+    },
+    {
+      "name": "tumor_only_demo_45_no_single_ctc_escort",
+      "pass": true,
+      "detail": {
+        "escort_mode": "BLOCKED_NO_PURIFIED_EXTERNAL_ESCORT_REF_ON_DISK",
+        "basis_shape": [
+          33121,
+          0
+        ]
+      }
+    },
+    {
+      "name": "fix1_rho_perp_u_dissoc20_and_separate_modules",
+      "pass": true,
+      "detail": {
+        "matched": 20,
+        "rank": 20,
+        "max_abs_module_sum_plus_rho_minus_1": 0.04158159000296935
+      }
+    },
+    {
+      "name": "fix1_K_eff_norm_by_N_identity_and_collinearity",
+      "pass": true,
+      "detail": {
+        "K_eff_norm_by_N_median": 0.5695126154973114,
+        "spearman_K_eff_vs_N": 0.8217640871876701
+      }
+    },
+    {
+      "name": "diagnostics_mp_kish_lineage_retention_complete",
+      "pass": true,
+      "detail": {
+        "n_cal_OK": 42,
+        "n_cal_insufficient_single_pool": 3,
+        "P_eff_kish": 2.198697068403909,
+        "m_p": {
+          "Br11": 2,
+          "Br16": 29,
+          "Br39": 1,
+          "Br57": 1,
+          "Br61": 3,
+          "Brx50": 1,
+          "LM2": 8
+        }
+      }
+    },
+    {
+      "name": "physical_pool_blocker_proven_and_selftest_synthetic",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "blocker_register_b01_b02_b03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "wp12_matrix_248_31_all_phase_I",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "wp12_duplicate_scope_and_e1e7_e8_audit",
+      "pass": true,
+      "detail": {
+        "binary": {
+          "n": 31,
+          "unique": 8,
+          "dup_vectors": 5,
+          "pairs": 114
+        },
+        "ternary": {
+          "n": 31,
+          "unique": 10,
+          "dup_vectors": 5,
+          "pairs": 105
+        },
+        "e1_e7_pass_e8_fail": 0
+      }
+    },
+    {
+      "name": "fix4_wp12_raw_matrix_dedup_vs_gate_vector_scope",
+      "pass": true,
+      "detail": {
+        "pair": [
+          "GSE86978",
+          "GSE51827"
+        ],
+        "crosswalk_rows": 20,
+        "wp11_audit_entries": 6,
+        "audited_all_31": false
+      }
+    },
+    {
+      "name": "ev02_http500_partials10_and_post_d10_state",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "panel40_annotation_not_recorded",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "five_figure_pairs_svg_and_300dpi_png",
+      "pass": true,
+      "detail": {
+        "contract": "WP-V2-7-FIGURES-v2.3",
+        "regenerated_only": [
+          "figures/fig4_comparator_scorecard.png",
+          "figures/fig4_comparator_scorecard.svg"
+        ],
+        "preserved_count": 8
+      }
+    },
+    {
+      "name": "report_four_files_and_handoff",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "wp4_sha256_manifest_matches_frozen_and_64hex",
+      "pass": true,
+      "detail": "6bd0e95655b3401f3367fefe75c9fdd6b643c3428bc3c9feaee45f5fb53d7418"
+    },
+    {
+      "name": "pinned_status_phrases_and_no_overclaim",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "wp12_phrase_and_state_in_report",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "root_cause_register_13_rows_repaired",
+      "pass": true,
+      "detail": {
+        "entries": 13,
+        "bytes": 26152
+      }
+    },
+    {
+      "name": "sha256sums_written_and_verifies",
+      "pass": true,
+      "detail": {
+        "entries": 129
+      }
+    },
+    {
+      "name": "report_nits_retention_table_and_exact_wp4_sha_occurrences",
+      "pass": true,
+      "detail": {
+        "sha_occurrences": {
+          "EXECUTIVE_HANDOFF_V2.md": [
+            "6bd0e95655b3401f3367fefe75c9fdd6b643c3428bc3c9feaee45f5fb53d7418"
+          ],
+          "TIER2_CLOSURE_STATUS.json": [
+            "6bd0e95655b3401f3367fefe75c9fdd6b643c3428bc3c9feaee45f5fb53d7418"
+          ],
+          "TIER2_FINAL_SYNTHESIS.md": [
+            "6bd0e95655b3401f3367fefe75c9fdd6b643c3428bc3c9feaee45f5fb53d7418"
+          ],
+          "TIER2_REPRODUCIBILITY.md": [
+            "6bd0e95655b3401f3367fefe75c9fdd6b643c3428bc3c9feaee45f5fb53d7418"
+          ],
+          "HARDENED_V2_3_DETAILED_REPORT.md": [
+            "6bd0e95655b3401f3367fefe75c9fdd6b643c3428bc3c9feaee45f5fb53d7418"
+          ]
+        },
+        "retention_rows_ok": true,
+        "stale_ok": true,
+        "sha256sums_entries_in_report": 129
+      }
+    },
+    {
+      "name": "environment_thread_vars_4",
+      "pass": true,
+      "detail": {
+        "RAYON_NUM_THREADS": "4",
+        "OMP_NUM_THREADS": "4",
+        "OPENBLAS_NUM_THREADS": "4",
+        "MKL_NUM_THREADS": "4",
+        "NUMEXPR_NUM_THREADS": "4"
+      }
+    },
+    {
+      "name": "reports_print_exact_redteam_check_total",
+      "pass": true,
+      "detail": {
+        "expected_total": 45,
+        "report_closure_display": "45/45"
+      }
+    }
+  ],
+  "verification_status_snapshot": {
+    "WP-V2-0": {
+      "overall_status": "PASS",
+      "checks_passed": 15,
+      "checks_total": 15,
+      "all_checks_pass": true
+    },
+    "WP-V2-1": {
+      "overall_status": "PASS",
+      "checks_passed": 14,
+      "checks_total": 14,
+      "all_checks_pass": true
+    },
+    "WP-V2-2": {
+      "overall_status": "PASS",
+      "checks_passed": 22,
+      "checks_total": 22,
+      "all_checks_pass": true
+    },
+    "WP-V2-3": {
+      "overall_status": "PASS",
+      "checks_passed": 24,
+      "checks_total": 24,
+      "all_checks_pass": true
+    },
+    "WP-V2-4": {
+      "overall_status": "PASS",
+      "checks_passed": 18,
+      "checks_total": 18,
+      "all_checks_pass": true
+    },
+    "WP-V2-5": {
+      "overall_status": "PASS",
+      "checks_passed": 10,
+      "checks_total": 10,
+      "all_checks_pass": true
+    },
+    "WP-V2-6": {
+      "overall_status": "PASS",
+      "checks_passed": 13,
+      "checks_total": 13,
+      "all_checks_pass": true
+    },
+    "WP-V2-7": {
+      "overall_status": "PASS",
+      "checks_passed": 6,
+      "checks_total": 6,
+      "all_checks_pass": true
+    },
+    "WP-V2-8": {
+      "overall_status": "PASS",
+      "checks_passed": 10,
+      "checks_total": 10,
+      "all_checks_pass": true
+    },
+    "WP-V2-9": {
+      "overall_status": "PASS",
+      "checks_passed": 8,
+      "checks_total": 8,
+      "all_checks_pass": true
+    }
+  },
+  "ledger_status_snapshot": {
+    "WP-V2-0": "DONE",
+    "WP-V2-1": "DONE",
+    "WP-V2-2": "DONE",
+    "WP-V2-3": "DONE",
+    "WP-V2-4": "DONE",
+    "WP-V2-5": "BLOCKED_EXTERNAL",
+    "WP-V2-6": "DONE",
+    "WP-V2-7": "DONE",
+    "WP-V2-8": "DONE",
+    "WP-V2-9": "DONE"
+  },
+  "closure_token": "CLOSED_LOOP_TIER2_3_LOCKED_COMPLETE",
+  "baseline": {
+    "pre_entries": 161,
+    "post_entries": 161,
+    "zero_diff": true,
+    "pre_sha256": "79cf04824d18f51317f02cb17bab77f508c018e425d1d2186d4b151365d85f7f",
+    "post_sha256": "79cf04824d18f51317f02cb17bab77f508c018e425d1d2186d4b151365d85f7f"
+  },
+  "sha256sums": {
+    "path": "SHA256SUMS.txt",
+    "entries": 129,
+    "sha256": "7a088a4fe51fd1d2db7ca46c5de071a30bd982ea0d68a40caf9a20139aeb3a2e",
+    "excluded": [
+      "state/",
+      "SHA256SUMS.txt",
+      "wp_v2_9_redteam_report.json"
+    ]
+  },
+  "frozen_wp4_sha256": "6bd0e95655b3401f3367fefe75c9fdd6b643c3428bc3c9feaee45f5fb53d7418"
+}

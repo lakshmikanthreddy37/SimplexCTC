@@ -1,0 +1,698 @@
+{
+  "utc": "2026-12-19T17:44:51Z",
+  "wp": "WP-V2-5",
+  "engine": "python_fallback",
+  "blocker_id": "B-01",
+  "status": "BLOCKED_EXTERNAL_EVIDENCE_OR_ACTION",
+  "blocker_type": "NO_LOCAL_REAL_NON_CTC_PHYSICAL_K_CELL_POOL_DATASET",
+  "claim": "No real non-CTC physical k-cell pool raw-count dataset suitable for calibrating L_eff=k^beta and retention exists in the authorized local repository/data tree. An external physical-pool dataset or new wet-lab calibration experiment is required. Synthetic fixtures and CTC datasets are not substituted.",
+  "method": {
+    "filename_terms": [
+      "pool",
+      "mini-bulk",
+      "minibulk",
+      "mini_bulk",
+      "physical",
+      "k-cell",
+      "kcell",
+      "k_cell",
+      "pseudo-pool",
+      "pseudopool",
+      "spikein",
+      "spike-in",
+      "spike_in"
+    ],
+    "content_patterns": [
+      "physical\\s+pool",
+      "physical\\s+k[-\\s]?cell",
+      "non[-\\s]?ctc",
+      "mini[-\\s]?bulk",
+      "pool\\s+of\\s+k\\b",
+      "pooled\\s+k\\b",
+      "k[-\\s]?cell\\s+pool",
+      "physical\\s+k\\s*=\\s*\\d"
+    ],
+    "text_scan_max_bytes_per_file": 5242880,
+    "skipped_directories": [
+      ".git",
+      ".venv",
+      ".venv-v2",
+      "__pycache__",
+      "build",
+      "node_modules",
+      "target"
+    ],
+    "skipped_prefixes": [
+      "results/celluquence_v2_model_hardening"
+    ],
+    "scope": "entire local repository excluding VCS/cache/build and this mission's outputs"
+  },
+  "scan_results": {
+    "files_scanned": 6453,
+    "total_bytes_scanned": 1004790967,
+    "data_files": 722,
+    "data_bytes": 536987469,
+    "name_terms": [
+      "pool",
+      "mini-bulk",
+      "minibulk",
+      "mini_bulk",
+      "physical",
+      "k-cell",
+      "kcell",
+      "k_cell",
+      "pseudo-pool",
+      "pseudopool",
+      "spikein",
+      "spike-in",
+      "spike_in"
+    ],
+    "name_scan_hits": {
+      "pool": [
+        "results/celluquence_wp3_power_analysis_20261217/closeout_power_by_cell_with_pooled_counts.csv",
+        "scripts/celluquence_v2/py_bridge/physical_pool_calibrator.py"
+      ],
+      "physical": [
+        "scripts/celluquence_v2/py_bridge/physical_pool_calibrator.py"
+      ],
+      "spikein": [
+        "reports/phase4_9_1_4/spikein_detection_curves.csv",
+        "src/biosimforge/studio/spikein_detection_analysis.py"
+      ]
+    },
+    "candidates": [
+      {
+        "path": "reports/phase4_9_1_4/spikein_detection_curves.csv",
+        "bytes": 303,
+        "sha256": "cc0343ae8d6d0afdd71c2fd0ee291580ef7a082ae5408e56b37a993e3d6f9dd6",
+        "format": "csv",
+        "header_columns": [
+          "accession",
+          "spikein_status",
+          "n_spikeins",
+          "n_libraries",
+          "estimated_ec50_molecules",
+          "estimated_ec90_molecules",
+          "notes"
+        ],
+        "row_count": 1,
+        "is_power_analysis_simulation_output": false,
+        "rejection_reason": "not a raw non-CTC physical k-cell pool count table",
+        "eligible_as_non_ctc_physical_pool_dataset": false
+      },
+      {
+        "path": "results/celluquence_wp3_power_analysis_20261217/closeout_power_by_cell_with_pooled_counts.csv",
+        "bytes": 1627079,
+        "sha256": "587cf2fb8a9a9af7cb528dcb85500d39fefa3d72c076cbdccc879e9f9b741c53",
+        "format": "csv",
+        "header_columns": [
+          "cell_id",
+          "grid_type",
+          "mu",
+          "tau",
+          "rho",
+          "rho_is_anchor",
+          "sd_A1",
+          "D",
+          "size_design",
+          "within_multiplier",
+          "base_replicates",
+          "threshold_refine_replicates",
+          "seed",
+          "refine_seed",
+          "R_total",
+          "refined_near_threshold",
+          "power_all",
+          "mc_se",
+          "ci_low_95",
+          "ci_high_95",
+          "power_c1",
+          "power_c2",
+          "power_c3",
+          "power_c4",
+          "sim_mean_diff",
+          "sim_sd_diff",
+          "R_stage1",
+          "all_hits_stage1",
+          "R_stage2",
+          "all_hits_stage2",
+          "R_pooled"
+        ],
+        "row_count": 6912,
+        "is_power_analysis_simulation_output": true,
+        "rejection_reason": "CSV is a WP3 power-analysis simulation scorecard (columns cell_id/grid_type/mu/tau/rho/...); it contains no raw counts, no physical pool size k, and no non-CTC experimental units.",
+        "eligible_as_non_ctc_physical_pool_dataset": false
+      },
+      {
+        "path": "scripts/celluquence_v2/py_bridge/physical_pool_calibrator.py",
+        "bytes": 11180,
+        "sha256": "f11dccc88f468f29f77da001a957148ef09856f42e7067f3aecc9b9ad80bea50",
+        "format": "csv",
+        "header_columns": [
+          "#!/usr/bin/env python3"
+        ],
+        "row_count": 245,
+        "is_power_analysis_simulation_output": false,
+        "rejection_reason": "not a raw non-CTC physical k-cell pool count table",
+        "eligible_as_non_ctc_physical_pool_dataset": false
+      },
+      {
+        "path": "src/biosimforge/studio/spikein_detection_analysis.py",
+        "bytes": 3215,
+        "sha256": "6b62578c73970069d663d8c2f6ab6d50c939f2827c92aae5f6a6008838b459c7",
+        "format": "csv",
+        "header_columns": [
+          "\"Phase 4.9.1.4 Spike-In Detection Curve Analysis (with explicit unavailability handling).\""
+        ],
+        "row_count": 79,
+        "is_power_analysis_simulation_output": false,
+        "rejection_reason": "not a raw non-CTC physical k-cell pool count table",
+        "eligible_as_non_ctc_physical_pool_dataset": false
+      }
+    ],
+    "text_files_scanned": 4360,
+    "text_bytes_scanned": 201570358,
+    "content_patterns": [
+      "physical\\s+pool",
+      "physical\\s+k[-\\s]?cell",
+      "non[-\\s]?ctc",
+      "mini[-\\s]?bulk",
+      "pool\\s+of\\s+k\\b",
+      "pooled\\s+k\\b",
+      "k[-\\s]?cell\\s+pool",
+      "physical\\s+k\\s*=\\s*\\d"
+    ],
+    "content_hits": [
+      {
+        "path": "code/publication_overhaul/build_tables_and_figures.py",
+        "line": 56,
+        "text": "(\"G5\", \"Physical pooling kept as separate comparator\", \"PASS\", \"Dedicated Arm B module; public datasets NOT_EXECUTABLE due to missing k\"),"
+      },
+      {
+        "path": "code/publication_overhaul/build_tables_and_figures.py",
+        "line": 89,
+        "text": "(0.36, 0.25, 0.28, 0.55, \"Layer 2: Three-Arm Engine\\n- Arm A: Exact-k raw sum\\n- Arm B: Physical pool\\n- Arm C: Disjoint pseudo-null\\n- Depth & matched controls\", \"#eef7ee\"),"
+      },
+      {
+        "path": "code/publication_overhaul/run_overhaul_experiments.py",
+        "line": 3,
+        "text": "- Arm B physical pool (NOT_EXECUTABLE in public data)."
+      },
+      {
+        "path": "docs/VALIDATION_SPLIT_AND_COHORT_LEAKAGE_POLICY.md",
+        "line": 33,
+        "text": "| **Negative / Contamination Control Only** | Non-CTC blood/immune/platelet cells (`GSE210651`, `GSE135992`, `GSE109761` `REF.*`); used for leukocyte/platelet specificity checks only. |"
+      },
+      {
+        "path": "docs/wp4/v2/WP4_CONFIRMATORY_PROTOCOL.md",
+        "line": 11,
+        "text": "- **Stage A (Feasibility, Assay Validation & Threshold Calibration):** Measures accrual, CTC recovery, natural cluster frequency, $k$ and $m_p$ distributions, same-draw matching rate, depth-matching pass rate, orthogonal tumour-origin confirmation rate, physical pooled-single-cell control feasibilit"
+      },
+      {
+        "path": "docs/wp4/v2/WP4_DECISION_LOG.md",
+        "line": 17,
+        "text": "- **Evidence Not Available:** No prospective patient-matched scRNA-seq cohort or physical pooled-single-cell control dataset exists in the repository; `CELLUQUENCE_WP3_FINAL_REPORT_v3_CORRECTED.md` and `WP3_v3_exact_recruitment_quantiles.csv` remain unavailable."
+      },
+      {
+        "path": "docs/wp4/v2/WP4_NULL_COMPARISON_DESIGN.md",
+        "line": 14,
+        "text": "- **Physical Pooled-Single-Cell Control (Stage A Feasibility Target):** Where single-cell micromanipulation/sorting permits, physically pool $k$ independently isolated single CTCs from the same draw into **one** reaction tube **prior to lysis and library preparation**, and compare against Arm A and "
+      },
+      {
+        "path": "docs/wp4/v2/WP4_NULL_COMPARISON_DESIGN.md",
+        "line": 15,
+        "text": "- **If Physical Pooling Is Infeasible:** Explicitly restrict WP4 claims to *\"incremental transcriptomic information beyond the digital additive aggregation null (Arm B) and single-cell sampling variability (Arm C)\"* \u2014 never claiming biological mechanism over unmatched laboratory processing."
+      },
+      {
+        "path": "docs/wp4/v2/WP4_RISK_REGISTER.md",
+        "line": 5,
+        "text": "| **R1** | Physical sample-processing confounding between intact clusters and single cells | High | Added physical pooled-single-cell control feasibility assessment in Stage A; otherwise restrict claim to digital aggregation null (`WP4_NULL_COMPARISON_DESIGN.md`). |"
+      },
+      {
+        "path": "docs/wp4/v2.1/WP4_ESTIMAND_REVIEW.md",
+        "line": 14,
+        "text": "- **What it does NOT mean:** It does **not** prove clinical utility, metastatic causality, that every cell in a cluster expresses the signature, or that physical library-prep differences are zero (unless the physical pooled-single-cell control is also passed)."
+      },
+      {
+        "path": "docs/wp4/v2.2/WP4_TECHNICAL_CONFOUNDING_AUDIT.md",
+        "line": 61,
+        "text": "- **Physical pooled-single-cell control (if available):** Separates biological cluster state from physical multi-cell lysis/cDNA efficiency."
+      },
+      {
+        "path": "docs/wp4/v2.2/WP4_V2_2_CONSOLIDATED_AUDIT.md",
+        "line": 218,
+        "text": "- **Physical pooled-single-cell control (if available):** Separates biological cluster state from physical multi-cell lysis/cDNA efficiency."
+      },
+      {
+        "path": "docs/wp5/WP5_FINAL_ELIGIBILITY_DECISION.md",
+        "line": 11,
+        "text": "- **Tier X (Ineligible):** **`165`** cohorts (prior Celluquence use, missing cluster/single arms, non-CTC tissues, or screening-only)."
+      },
+      {
+        "path": "evidence/wp12/ctceek/README.md",
+        "line": 79,
+        "text": "- pbmcScactcSeurat.rds, our atlas dataset comprising CTCs, PBMCs, and non-CTC contaminants;"
+      },
+      {
+        "path": "evidence/wp12/ctceek/ctceek_suppl_dc1_text.txt",
+        "line": 134,
+        "text": "*The number of non-CTC cells in the contaminant clusters #25 and #34, essentially CD45-negative, KRT-"
+      },
+      {
+        "path": "reports/ctc_exposure_order/CTC_EXPOSURE_ORDER_MASTER_REPORT.md",
+        "line": 139,
+        "text": "| **GSE215822 / GSE186288 / GSE109761 / GSE51827** | No | No (or non-CTC) | No | No | No | No | **NO** \u2014 no paired shear + hypoxia order |"
+      },
+      {
+        "path": "reports/ctc_exposure_order/PUBLIC_DATASET_COMPATIBILITY_REPORT.md",
+        "line": 12,
+        "text": "| **GSE215822 / GSE186288 / GSE109761 / GSE51827** | No | No (or non-CTC) | No | No | No | No | **NO** \u2014 no paired shear + hypoxia order |"
+      },
+      {
+        "path": "reports/phase4_9/PHASE4_9_REPORT.md",
+        "line": 13,
+        "text": "- **Tier 3 / Excluded:** `24` cohorts (`10` confirmed donor/sample overlap or same-cohort reuse, `4` strong relatedness companion cohorts, `3` unresolved provenance/raw-only, `7` non-CTC / mouse / cell-line / healthy-blood / endothelial-cluster / single-patient pooled)."
+      },
+      {
+        "path": "results/CELLUQUENCE_V1_3_ALL_KEY_DELIVERABLES.md",
+        "line": 116,
+        "text": "- **Arm B (Physical Pool Comparator):** `NOT_EXECUTABLE_DATA_UNAVAILABLE`"
+      },
+      {
+        "path": "results/benchmark_upgrade/dataset_eligibility.csv",
+        "line": 27,
+        "text": "GSE75790,LOCAL_VERIFIED,583,0,Excluded,False,False,False,None,\"Non-human, non-CTC technical scRNA-seq benchmark.\""
+      },
+      {
+        "path": "results/benchmark_upgrade/dataset_eligibility.csv",
+        "line": 28,
+        "text": "GSE75823,LOCAL_VERIFIED,10,0,Excluded,False,False,False,None,\"Technical reference RNA only (0 patients, non-CTC).\""
+      },
+      {
+        "path": "results/benchmark_upgrade/01_dataset_discovery/dataset_catalog.csv",
+        "line": 3,
+        "text": "GSE255299,LOCAL_VERIFIED,data/phase4_9_candidate_cohorts/raw/GSE255299_raw_counts.tsv.gz,6085276,c08483147e301b816ca781756eb4cc80181c79bc2b29350aa44e3e999d8dfc52,Homo sapiens,Melanoma CTCs + PBMCs + A375,scRNA-seq featureCounts GRCh38.103,96,7,Single/mini-bulk CTCs + PBMC controls,60607,raw_integer_"
+      },
+      {
+        "path": "results/benchmark_upgrade/01_dataset_discovery/dataset_catalog.csv",
+        "line": 27,
+        "text": "GSE75790,LOCAL_VERIFIED,data/phase4_9_1_4_reference/raw/GSE75790_ziegenhain_complete_data.txt.gz,5245935,f967ec219805f7dfa80d45a6ae7783520abc5d71d3ab46acd1f0aa7e8e62ae08,Mus musculus,mESC scRNA-seq technical protocol benchmark,Multiple scRNA-seq,583,0,Mouse embryonic stem cells,39016,raw_integer_cou"
+      },
+      {
+        "path": "results/benchmark_upgrade/01_dataset_discovery/dataset_catalog.csv",
+        "line": 28,
+        "text": "GSE75823,LOCAL_VERIFIED,data/phase4_9_1_4_reference/raw/GSE75823__uhrr_smartseq_read_counts.txt.gz,433702,9f3d7ddf31d1e4c13006bb3e31d2252d5491181040882625181ba5f33461db18,Homo sapiens,Universal Human Reference RNA (UHRR),Smart-seq2 / UMI-seq,10,0,Technical RNA replicates,57865,raw_integer_counts,Tru"
+      },
+      {
+        "path": "results/benchmark_upgrade/01_dataset_discovery/excluded_datasets.csv",
+        "line": 5,
+        "text": "GSE75790,LOCAL_VERIFIED,Excluded,\"Non-human, non-CTC technical scRNA-seq benchmark.\",None"
+      },
+      {
+        "path": "results/benchmark_upgrade/01_dataset_discovery/excluded_datasets.csv",
+        "line": 6,
+        "text": "GSE75823,LOCAL_VERIFIED,Excluded,\"Technical reference RNA only (0 patients, non-CTC).\",None"
+      },
+      {
+        "path": "results/benchmark_upgrade/01_dataset_discovery/generate_workstream_a.py",
+        "line": 259,
+        "text": "96, 7, \"Single/mini-bulk CTCs + PBMC controls\", \"raw_integer_counts\", \"Longitudinal treatment days (0-190)\","
+      },
+      {
+        "path": "results/benchmark_upgrade/01_dataset_discovery/generate_workstream_a.py",
+        "line": 357,
+        "text": "EXCLUDED, \"Non-human, non-CTC technical scRNA-seq benchmark.\"),"
+      },
+      {
+        "path": "results/benchmark_upgrade/01_dataset_discovery/generate_workstream_a.py",
+        "line": 361,
+        "text": "EXCLUDED, \"Technical reference RNA only (0 patients, non-CTC).\"),"
+      },
+      {
+        "path": "results/celluquence_antigravity_continuation/02_DATASET_CATALOG.csv",
+        "line": 4,
+        "text": "GSE255299,LOCAL_VERIFIED,data/phase4_9_candidate_cohorts/raw/GSE255299_raw_counts.tsv.gz,6085276,c08483147e301b816ca781756eb4cc80181c79bc2b29350aa44e3e999d8dfc52,Homo sapiens,Melanoma CTCs + PBMCs + A375,scRNA-seq featureCounts GRCh38.103,96,7 patients (+ A375 + PBMC + Mini_Bulk),Single/mini-bulk CT"
+      },
+      {
+        "path": "results/celluquence_antigravity_continuation/02_DATASET_CATALOG.csv",
+        "line": 25,
+        "text": "GSE75790,LOCAL_VERIFIED,data/phase4_9_1_4_reference/raw/GSE75790_ziegenhain_complete_data.txt.gz,5245935,f967ec219805f7dfa80d45a6ae7783520abc5d71d3ab46acd1f0aa7e8e62ae08,Mus musculus / Reference,mESC scRNA-seq method comparison,Multiple scRNA-seq protocols,583,0,Single cells (technical benchmark),39"
+      },
+      {
+        "path": "results/celluquence_antigravity_continuation/CELLUQUENCE_ANTIGRAVITY_MASTER_EXECUTED_REPORT.md",
+        "line": 866,
+        "text": "1. Time-resolved bulk/mini-bulk RNA-seq at $t \\in \\{0, T_1, T_1+T_2, T_1+T_2+6\\text{ h}\\}$ covering all **32/32 GIV mechanistic-panel genes** (`CCDC88A`, `ITGB1`, `PTK2`, `RHOA`, `LMNA`, `PIEZO1`, `YAP1`, `BCL2L1`, `SOD2`, etc.)."
+      },
+      {
+        "path": "results/celluquence_antigravity_continuation/CELLUQUENCE_ANTIGRAVITY_MASTER_EXECUTED_REPORT.md",
+        "line": 936,
+        "text": "4. **Transcriptomics:** Illumina NovaSeq / NextSeq bulk/mini-bulk RNA-seq (SMART-Seq v4 / low-input library prep for ex vivo CTCs) to capture all 32/32 GIV panel genes."
+      },
+      {
+        "path": "results/celluquence_antigravity_continuation/LONGITUDINAL_VALIDATION_PROTOCOL.md",
+        "line": 47,
+        "text": "1. Time-resolved bulk/mini-bulk RNA-seq at $t \\in \\{0, T_1, T_1+T_2, T_1+T_2+6\\text{ h}\\}$ covering all **32/32 GIV mechanistic-panel genes** (`CCDC88A`, `ITGB1`, `PTK2`, `RHOA`, `LMNA`, `PIEZO1`, `YAP1`, `BCL2L1`, `SOD2`, etc.)."
+      },
+      {
+        "path": "results/celluquence_antigravity_continuation/WETLAB_REQUIREMENTS_AND_COSTS.md",
+        "line": 15,
+        "text": "4. **Transcriptomics:** Illumina NovaSeq / NextSeq bulk/mini-bulk RNA-seq (SMART-Seq v4 / low-input library prep for ex vivo CTCs) to capture all 32/32 GIV panel genes."
+      },
+      {
+        "path": "results/celluquence_methods_manuscript_v1_2_reviewer_response/UNRESOLVED_ISSUES_REGISTER.md",
+        "line": 12,
+        "text": "| R2 | WP8 | Arm B `EXACT_K_EXPERIMENTAL_POOL` has `0/31` eligible comparators | No dataset documents exact experimental pool size alongside intact homotypic human clusters and required provenance | Arm B `NOT_EXECUTABLE_DATA_UNAVAILABLE`; no empirical Arm B estimates | Dataset with documented exact"
+      },
+      {
+        "path": "results/celluquence_methods_manuscript_v1_3_autonomous_audit/FINAL_REVIEW_READINESS_REPORT.md",
+        "line": 8,
+        "text": "- **Arm B (Physical Pool Comparator):** `NOT_EXECUTABLE_DATA_UNAVAILABLE`"
+      },
+      {
+        "path": "results/celluquence_methods_manuscript_v1_3_autonomous_audit/V1_3_COMPENDIUM.md",
+        "line": 101,
+        "text": "- **Arm B (Physical Pool Comparator):** `NOT_EXECUTABLE_DATA_UNAVAILABLE`"
+      },
+      {
+        "path": "results/celluquence_publication_overhaul_20261218/CELLUQUENCE_AGGREGATION_NULL_VALIDATION.md",
+        "line": 9,
+        "text": "2. **Arm B Physical Pool:** `NOT_EXECUTABLE_MISSING_EXACT_POOL_K_OR_SINGLE_ARM` across `GSE51827`, `GSE86978`, and `GSE249233`."
+      },
+      {
+        "path": "results/celluquence_publication_overhaul_20261218/CELLUQUENCE_FULL_SCIENTIFIC_AUDIT.md",
+        "line": 27,
+        "text": "| **Arm B Physical Pool** | Not previously modularized separately | Physical pool of $k$ singles matches lysis | `GSE51827`/`GSE86978` lack per-sample $k$ | **Category A Fixed** (dedicated `physical_pool` module) |"
+      },
+      {
+        "path": "results/celluquence_publication_overhaul_20261218/CELLUQUENCE_PUBLICATION_FINAL_CONSOLIDATED.md",
+        "line": 19,
+        "text": "| G5 | Physical pooling kept as separate comparator | PASS | validate_arm_b_physical_pool + NOT_EXECUTABLE disclosed |"
+      },
+      {
+        "path": "results/celluquence_publication_overhaul_20261218/CELLUQUENCE_PUBLICATION_FINAL_CONSOLIDATED.md",
+        "line": 131,
+        "text": "2. **Arm B Physical Pool:** `NOT_EXECUTABLE_MISSING_EXACT_POOL_K_OR_SINGLE_ARM` across `GSE51827`, `GSE86978`, and `GSE249233`."
+      },
+      {
+        "path": "results/celluquence_publication_overhaul_20261218/CELLUQUENCE_PUBLICATION_OVERHAUL_CONSOLIDATED.md",
+        "line": 191,
+        "text": "| **Arm B Physical Pool** | Not previously modularized separately | Physical pool of $k$ singles matches lysis | `GSE51827`/`GSE86978` lack per-sample $k$ | **Category A Fixed** (dedicated `physical_pool` module) |"
+      },
+      {
+        "path": "results/celluquence_publication_overhaul_20261218/CELLUQUENCE_PUBLICATION_OVERHAUL_CONSOLIDATED.md",
+        "line": 225,
+        "text": "- **Arm B (Physical Pooling Comparator):** Compares natural homotypic clusters against experimentally assembled pools of $k$ single CTCs. Never mixed with Arm A; excludes any sample lacking per-sample pool size $k$ or draw ID (`NOT_EXECUTABLE` in current public cohorts)."
+      },
+      {
+        "path": "results/celluquence_publication_overhaul_20261218/CELLUQUENCE_PUBLICATION_OVERHAUL_CONSOLIDATED.md",
+        "line": 239,
+        "text": "2. **Arm B Physical Pool:** `NOT_EXECUTABLE_MISSING_EXACT_POOL_K_OR_SINGLE_ARM` across `GSE51827`, `GSE86978`, and `GSE249233`."
+      },
+      {
+        "path": "results/celluquence_publication_overhaul_20261218/CELLUQUENCE_PUBLICATION_OVERHAUL_CONSOLIDATED.md",
+        "line": 411,
+        "text": "Single-cell and cluster RNA-sequencing studies of circulating tumour cells (CTCs) frequently compare multicellular clusters against single CTCs without accounting for additive RNA aggregation, technical detection depth, heterotypic leukocyte contamination, or cross-cohort donor overlap. In this work"
+      },
+      {
+        "path": "results/celluquence_publication_overhaul_20261218/CELLUQUENCE_THREE_ARM_METHODS.md",
+        "line": 6,
+        "text": "- **Arm B (Physical Pooling Comparator):** Compares natural homotypic clusters against experimentally assembled pools of $k$ single CTCs. Never mixed with Arm A; excludes any sample lacking per-sample pool size $k$ or draw ID (`NOT_EXECUTABLE` in current public cohorts)."
+      },
+      {
+        "path": "results/celluquence_publication_overhaul_20261218/PUBLICATION_FINAL_GATE_MATRIX.csv",
+        "line": 6,
+        "text": "G5,Physical pooling kept as separate comparator,PASS,validate_arm_b_physical_pool + NOT_EXECUTABLE disclosed"
+      },
+      {
+        "path": "results/celluquence_publication_overhaul_20261218/manuscript/CELLUQUENCE_COVER_LETTER.md",
+        "line": 7,
+        "text": "Single-cell and cluster RNA-sequencing studies of circulating tumour cells (CTCs) frequently compare multicellular clusters against single CTCs without accounting for additive RNA aggregation, technical detection depth, heterotypic leukocyte contamination, or cross-cohort donor overlap. In this work"
+      },
+      {
+        "path": "results/celluquence_publication_overhaul_20261218/tables/MODEL_COMPONENT_AUDIT.csv",
+        "line": 8,
+        "text": "Arm_B_Physical_Pool,code/publication_overhaul/physical_pool.py,Compares natural clusters vs documented exact-k physical pools,Exact per-sample pool size k documented,NO_IN_PUBLIC_DATA,GSE51827/GSE86978 blocked (no k),YES,YES,YES,Primary_Layer2,HIGH,Category_B_Data_Recovery"
+      },
+      {
+        "path": "results/celluquence_publication_overhaul_20261218/tables/VALIDATION_GATE_MATRIX.csv",
+        "line": 6,
+        "text": "G5,Physical pooling kept as separate comparator,PASS,Dedicated Arm B module; public datasets NOT_EXECUTABLE due to missing k"
+      },
+      {
+        "path": "results/celluquence_scientific_model_completion_20261217/COHORT_OVERLAP_AUDIT.md",
+        "line": 28,
+        "text": "| GSE200204 / GSE215822 / GSE158933 / GSE202650 / GSE249233 / GSE294399 | cell-line or non-CTC / cluster-only or single-donor endpoints | INELIGIBLE |"
+      },
+      {
+        "path": "results/celluquence_scientific_model_completion_20261217/code/build_stage1_datasets.py",
+        "line": 354,
+        "text": "| GSE200204 / GSE215822 / GSE158933 / GSE202650 / GSE249233 / GSE294399 | cell-line or non-CTC / cluster-only or single-donor endpoints | INELIGIBLE |"
+      },
+      {
+        "path": "results/data_acquisition_mission/00_EXISTING_DATA_INVENTORY.csv",
+        "line": 3,
+        "text": "GSE255299,LOCAL_VERIFIED,data/phase4_9_candidate_cohorts/raw/GSE255299_raw_counts.tsv.gz,6085276.0,c08483147e301b816ca781756eb4cc80181c79bc2b29350aa44e3e999d8dfc52,Homo sapiens,Melanoma CTCs + PBMCs + A375,scRNA-seq featureCounts GRCh38.103,96.0,7.0,Single/mini-bulk CTCs + PBMC controls,60607.0,raw_"
+      },
+      {
+        "path": "results/data_acquisition_mission/00_EXISTING_DATA_INVENTORY.csv",
+        "line": 27,
+        "text": "GSE75790,LOCAL_VERIFIED,data/phase4_9_1_4_reference/raw/GSE75790_ziegenhain_complete_data.txt.gz,5245935.0,f967ec219805f7dfa80d45a6ae7783520abc5d71d3ab46acd1f0aa7e8e62ae08,Mus musculus,mESC scRNA-seq technical protocol benchmark,Multiple scRNA-seq,583.0,0.0,Mouse embryonic stem cells,39016.0,raw_int"
+      },
+      {
+        "path": "results/data_acquisition_mission/00_EXISTING_DATA_INVENTORY.csv",
+        "line": 28,
+        "text": "GSE75823,LOCAL_VERIFIED,data/phase4_9_1_4_reference/raw/GSE75823__uhrr_smartseq_read_counts.txt.gz,433702.0,9f3d7ddf31d1e4c13006bb3e31d2252d5491181040882625181ba5f33461db18,Homo sapiens,Universal Human Reference RNA (UHRR),Smart-seq2 / UMI-seq,10.0,0.0,Technical RNA replicates,57865.0,raw_integer_co"
+      },
+      {
+        "path": "results/final_validation/DATASET_ACQUISITION_MANIFEST.csv",
+        "line": 13,
+        "text": "GSE255299,local_phase4_9_candidate,GPL18573,Homo sapiens (melanoma),96,7 melanoma patients + 1 healthy PBMC donor + A375 line + 3 mini bulk preps,CTC=78; melanoma line=11; healthy PBMC=7,CTC_vs_PBMC (yes); cluster_vs_single (no); survival (no),data/phase4_9_candidate_cohorts/raw/GSE255299_raw_counts"
+      },
+      {
+        "path": "results/final_validation/INDEPENDENT_COHORT_DISCOVERY.md",
+        "line": 53,
+        "text": "- `data/external_discovered/` \u2014 `GSE86978`, `GSE111842`, `GSE268201`, `GSE134138`, plus non-CTC datasets."
+      },
+      {
+        "path": "results/final_validation/INDEPENDENT_COHORT_DISCOVERY.md",
+        "line": 54,
+        "text": "- `data/external/` \u2014 `GSE109761`, `GSE75367`, `GSE210651`, plus non-CTC datasets."
+      },
+      {
+        "path": "results/final_validation/biology/build_biology_validation_artifacts.py",
+        "line": 109,
+        "text": "\"unit_of_observation\": \"single/mini-bulk CTCs\","
+      },
+      {
+        "path": "results/final_validation/biology/evidence_inventory.csv",
+        "line": 7,
+        "text": "GSE255299,data/phase4_9_candidate_cohorts/raw/GSE255299_raw_counts.tsv.gz,a_cross_sectional_transcriptomic; e_patient_derived; longitudinal_treatment_days,Homo sapiens / melanoma CTCs + PBMCs + A375,single/mini-bulk CTCs,96,cross-cancer melanoma CTC vs PBMC; longitudinal treatment days 0-190 (per in"
+      },
+      {
+        "path": "results/final_validation/cohort/DATASET_ACQUISITION_MANIFEST_prior_canonical.csv",
+        "line": 18,
+        "text": "GSE255299,Single-Cell Identification of Melanoma Biomarkers in Circulating Tumor Cells,local_phase4_9_candidate,Homo sapiens (melanoma),96,7 melanoma patients + 1 healthy PBMC donor + A375 line + 3 mini bulk preps,expression matrix + metadata,CTC_vs_PBMC (yes); cluster_vs_single (no); survival (no),"
+      },
+      {
+        "path": "results/final_validation/cohort/build_required_manifest.py",
+        "line": 20,
+        "text": "add('GSE255299','local_phase4_9_candidate','GPL18573','Homo sapiens (melanoma)','96','7 melanoma patients + 1 healthy PBMC donor + A375 line + 3 mini bulk preps','CTC=78; melanoma line=11; healthy PBMC=7','CTC_vs_PBMC (yes); cluster_vs_single (no); survival (no)','data/phase4_9_candidate_cohorts/raw"
+      },
+      {
+        "path": "results/final_validation/cohort/cohort_evidence_derived.csv",
+        "line": 13,
+        "text": "GSE255299,local_phase4_9_candidate,GPL18573,Homo sapiens (melanoma),96,7 melanoma patients + 1 healthy PBMC donor + A375 line + 3 mini bulk preps,CTC=78; melanoma line=11; healthy PBMC=7,CTC_vs_PBMC (yes); cluster_vs_single (no); survival (no),data/phase4_9_candidate_cohorts/raw/GSE255299_raw_counts"
+      },
+      {
+        "path": "results/wp5/geo_search_evidence.json",
+        "line": 6553,
+        "text": "\"project_description\": \"Background: Current therapeutic options in the course of metastatic castration-resistant prostate cancers (mCRPC) reinforce the need for reliable tools to characterize the tumor in a dynamic way. Circulating tumor cells (CTCs) have emerged as a viable solution to the problem,"
+      },
+      {
+        "path": "scripts/celluquence_v2/py_bridge/physical_pool_calibrator.py",
+        "line": 2,
+        "text": "\"\"\"Physical k-cell pool calibrator for the Celluquence v2 phase model."
+      },
+      {
+        "path": "scripts/celluquence_v2/py_bridge/physical_pool_calibrator.py",
+        "line": 5,
+        "text": "non-CTC physical k-cell pool experiment (raw counts from pools of k sorted"
+      },
+      {
+        "path": "scripts/celluquence_v2/py_bridge/physical_pool_calibrator.py",
+        "line": 13,
+        "text": "non-CTC physical pool dataset was present locally when this package was"
+      },
+      {
+        "path": "scripts/celluquence_v2/py_bridge/physical_pool_calibrator.py",
+        "line": 30,
+        "text": "\"Calibration contract and synthetic self-test only. No real non-CTC \""
+      },
+      {
+        "path": "scripts/celluquence_v2/py_bridge/physical_pool_calibrator.py",
+        "line": 31,
+        "text": "\"physical k-cell pool dataset was available locally; no biological or \""
+      },
+      {
+        "path": "scripts/celluquence_v2/py_bridge/physical_pool_calibrator.py",
+        "line": 57,
+        "text": "raise ValueError(\"physical pools require k >= 2 cells\")"
+      },
+      {
+        "path": "scripts/celluquence_v2/py_bridge/physical_pool_calibrator.py",
+        "line": 112,
+        "text": "\"\"\"Calibrate beta and retention from physical k-cell pool count matrices."
+      },
+      {
+        "path": "scripts/celluquence_v2/py_bridge/physical_pool_calibrator.py",
+        "line": 117,
+        "text": "Raw counts observed from physical pools of k cells."
+      },
+      {
+        "path": "scripts/celluquence_v2/py_bridge/physical_pool_calibrator.py",
+        "line": 131,
+        "text": "\"method\": \"log-depth regression of physical pool total counts against single-cell mean depth and k\","
+      },
+      {
+        "path": "scripts/celluquence_v2/py_bridge/physical_pool_calibrator.py",
+        "line": 134,
+        "text": "\"disclaimer\": \"Calibration requires real non-CTC physical k-cell pool data; outputs are only valid for the supplied input.\","
+      },
+      {
+        "path": "scripts/celluquence_v2/py_bridge/run_wp_v2_5.py",
+        "line": 5,
+        "text": "and documents that no real non-CTC physical k-cell pool dataset suitable for"
+      },
+      {
+        "path": "scripts/celluquence_v2/py_bridge/run_wp_v2_5.py",
+        "line": 33,
+        "text": "\"pool\", \"mini-bulk\", \"minibulk\", \"mini_bulk\", \"physical\", \"k-cell\", \"kcell\","
+      },
+      {
+        "path": "scripts/celluquence_v2/py_bridge/run_wp_v2_5.py",
+        "line": 139,
+        "text": "\"it contains no raw counts, no physical pool size k, and no non-CTC experimental units.\""
+      },
+      {
+        "path": "scripts/celluquence_v2/py_bridge/run_wp_v2_5.py",
+        "line": 142,
+        "text": "info[\"rejection_reason\"] = \"not a raw non-CTC physical k-cell pool count table\""
+      },
+      {
+        "path": "scripts/celluquence_v2/py_bridge/run_wp_v2_5.py",
+        "line": 203,
+        "text": "\"No real non-CTC physical k-cell pool raw-count dataset suitable for calibrating \""
+      },
+      {
+        "path": "scripts/celluquence_v2/py_bridge/run_wp_v2_5.py",
+        "line": 235,
+        "text": "\"No synthetic, pseudo-bulk, CTC, xenograft, or fabricated dataset was used as a real physical pool. \""
+      },
+      {
+        "path": "scripts/celluquence_v2/py_bridge/run_wp_v2_5.py",
+        "line": 252,
+        "text": "\"inputs\": \"raw counts (n_pools x n_genes), matched single-cell raw counts (n_singles x n_genes), physical pool k per pool (k>=2)\","
+      },
+      {
+        "path": "scripts/celluquence_v2/py_bridge/run_wp_v2_5.py",
+        "line": 268,
+        "text": "line = (\"| B-01 | WP-V2-5 | No real non-CTC physical k-cell pool dataset found locally \""
+      },
+      {
+        "path": "scripts/celluquence_v2/py_bridge/wp_v2_0_inventory.py",
+        "line": 268,
+        "text": "for pattern in [\"*pool*\", \"*mini*bulk*\", \"*minibulk*\", \"*physical*k*\", \"*pseudo*pool*\"]:"
+      },
+      {
+        "path": "scripts/celluquence_v2/py_bridge/wp_v2_0_inventory.py",
+        "line": 272,
+        "text": "if p.is_file() and any(k in p.name.lower() for k in [\"pool\", \"minibulk\", \"mini_bulk\"]):"
+      },
+      {
+        "path": "scripts/celluquence_v2/py_bridge/wp_v2_0_inventory.py",
+        "line": 312,
+        "text": "\"No non-CTC physical pool dataset was found by filename scan; WP-V2-5 will verify and mark BLOCKED_EXTERNAL if absent.\","
+      },
+      {
+        "path": "scripts/celluquence_v2/py_bridge/wp_v2_0_inventory.py",
+        "line": 337,
+        "text": "\"| B-01 | WP-V2-5 | No real non-CTC physical k-cell pool dataset found locally by filename scan. | `repo_inventory.json: physical_pool_candidates` | PENDING_VERIFICATION |\\n\""
+      },
+      {
+        "path": "scripts/wp5/build_wp5_deliverables.py",
+        "line": 77,
+        "text": "elig_reason = f\"Excluded after SOFT/QC audit: {qc.get('qualifies_reason', 'Missing cluster-vs-single CTC endpoint or non-CTC tissue')}\""
+      }
+    ],
+    "content_hits_total_capped_at": 88,
+    "accession_ids_in_data_paths": [
+      "GSE109761",
+      "GSE111065",
+      "GSE111842",
+      "GSE126669",
+      "GSE134138",
+      "GSE144494",
+      "GSE144495",
+      "GSE158933",
+      "GSE176081",
+      "GSE180097",
+      "GSE186288",
+      "GSE200204",
+      "GSE202650",
+      "GSE210651",
+      "GSE215822",
+      "GSE215886",
+      "GSE240127",
+      "GSE241546",
+      "GSE249233",
+      "GSE255299",
+      "GSE255889",
+      "GSE256445",
+      "GSE268201",
+      "GSE269984",
+      "GSE270295",
+      "GSE280739",
+      "GSE294399",
+      "GSE295441",
+      "GSE300584",
+      "GSE302200",
+      "GSE303593",
+      "GSE304274",
+      "GSE337264",
+      "GSE337705",
+      "GSE337706",
+      "GSE51827",
+      "GSE67939",
+      "GSE70805",
+      "GSE73284",
+      "GSE74369",
+      "GSE75367",
+      "GSE75790",
+      "GSE75823",
+      "GSE86978",
+      "PRJNA1048069",
+      "PRJNA431985",
+      "SRP032343",
+      "SRP089966"
+    ],
+    "n_accession_ids_in_data_paths": 48
+  },
+  "candidate_count": 4,
+  "eligible_local_dataset_count": 0,
+  "local_absence_proven": true,
+  "selftest": {
+    "path": "results/celluquence_v2_model_hardening/calibration/physical_pool_calibration_selftest.json",
+    "sha256": "a791d1cffd88d0c5a6d0c563e56ccb327c7cc16f12df592429df9e2aa4da1c8f",
+    "overall_status": "PASS",
+    "checks_passed": 8,
+    "checks_total": 8,
+    "synthetic_self_test": true
+  },
+  "calibrator_module": {
+    "path": "scripts/celluquence_v2/py_bridge/physical_pool_calibrator.py",
+    "sha256": "f11dccc88f468f29f77da001a957148ef09856f42e7067f3aecc9b9ad80bea50",
+    "schema_version": "celluquence_v2_physical_pool_calibrator/1.0"
+  },
+  "preserved_programme_status_phrase": "BLOCKED_EXTERNAL_EVIDENCE_OR_ACTION",
+  "no_substitution_statement": "No synthetic, pseudo-bulk, CTC, xenograft, or fabricated dataset was used as a real physical pool. The calibrator self-test is explicitly synthetic."
+}

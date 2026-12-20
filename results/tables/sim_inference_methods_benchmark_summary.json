@@ -1,0 +1,47 @@
+{
+  "n_rows": 980,
+  "contract_version": "WP-V2-2-METHODS-v2.2-FIX4-SIGNFLIP-CI-NOT-DERIVED",
+  "n_scenarios": 7,
+  "n_methods": 7,
+  "P_grid": [
+    6,
+    10,
+    15,
+    20,
+    30
+  ],
+  "shift_grid": [
+    0.0,
+    0.5,
+    0.8,
+    1.2
+  ],
+  "n_reps": 2000,
+  "alpha": 0.05,
+  "studentized_boot_n_boot": 999,
+  "sign_flip_exact_max_P": 14,
+  "sign_flip_mc_flips": 2000,
+  "exact_sign_flip_ci_status": "NOT_DERIVED: exact sign-flip p-values are used for testing; no sign-flip permutation confidence interval is fabricated or copied from Student-t. ci_coverage_at_0 and median_ci_width are NaN for exact_sign_flip rows.",
+  "checkpoint_dir": "results/celluquence_v2_model_hardening/checkpoints/wp_v2_2_methods_benchmark",
+  "scenario_location_removed_before_test": {
+    "gaussian": 0.0,
+    "shifted_exp_pos": 2.0,
+    "shifted_exp_neg": -2.0,
+    "bounded_skewed_beta": -3.416357142857143,
+    "heavy_t3": 0.0,
+    "contaminated_outlier": 0.0,
+    "unequal_mp_heteroscedastic": 0.0
+  },
+  "m_p_actual_gse111065": {
+    "Br11": 2,
+    "Br16": 29,
+    "Br39": 1,
+    "Br57": 1,
+    "Br61": 3,
+    "Brx50": 1,
+    "LM2": 8
+  },
+  "ci_coverage_at_0_definition": "fraction of available 95% CIs for the centred mean that contain 0; NaN for exact_sign_flip because no sign-flip CI is derived",
+  "reject_direction_definition": "left if rejected and estimated location < 0, right otherwise",
+  "note": "simulation-only method calibration; no biological/clinical validation claim"
+}
