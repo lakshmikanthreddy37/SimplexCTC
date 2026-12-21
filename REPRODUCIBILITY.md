@@ -1,4 +1,4 @@
-# Reproducibility Guide — SimplexCTC v1.0.0
+# Reproducibility Guide — SimplexCTC v1.0.1-review
 
 This document describes exactly what is included in the release, what can be
 verified offline, what requires external data, and how the frozen audit trail

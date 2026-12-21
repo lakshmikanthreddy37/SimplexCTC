@@ -1,13 +1,17 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 title: "SimplexCTC: Convex-hull simplex modeling and identifiability phase boundaries for CTC-cluster transcriptomics"
-version: 1.0.0
-date-released: 2026-12-20
+version: "1.0.1-review"
+date-released: "2026-12-21"
 license: MIT
 type: software
 authors:
   - family-names: Reddy
     given-names: M. Lakshmi Kanth
+    affiliation: "Dr. Buddolla's Research & Educational Society (Dr. Buddolla's Institute of Life Sciences), Tirupati, Andhra Pradesh, India"
+  - family-names: Buddolla
+    given-names: Viswanath
+    affiliation: "Dr. Buddolla's Research & Educational Society (Dr. Buddolla's Institute of Life Sciences), Tirupati, Andhra Pradesh, India"
 abstract: >-
   SimplexCTC is a reproducible computational framework for convex-hull simplex
   modeling of CTC-cluster transcriptomes. It implements Dirichlet-smoothed
