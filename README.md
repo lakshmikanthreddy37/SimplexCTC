@@ -37,11 +37,7 @@ comparator scorecard, and exploratory CTC-cluster diagnostics.
   simplex exteriority is therefore bounded above by the exact
   cumulant-generating identity
   $\mathcal{E}(p_{\mathrm{agg}}; \operatorname{Conv}(q_1,\dots,q_N)) \le B_{\mathrm{dissoc}}(p_{\mathrm{agg}}, \delta) = \ln Z_{\mathrm{agg}}(\delta) - \mathbb{E}_{p_{\mathrm{agg}}}[\delta] = \tfrac{1}{2}\operatorname{Var}_p(\delta) + \mathcal{O}(\|\delta\|_\infty^3)$.
-  Exact equality holds when single cells share a common composition or equal
-  partition functions $Z_j(\delta)$ (and more generally when
-  $Z_j(\delta) \ge Z_{\mathrm{agg}}(\delta)$ for all vertices $j$; verified
-  in unit test `U5`), making the Phase I boundary a conservative safety
-  guarantee for Phase III identifiability. Uniform global scaling
+  Writing the tilted weights as $\tilde{w}_j = w_j Z_j(\delta) / Z_{\mathrm{agg}}(\delta)$, the KKT gradient coordinate at $q_{\mathrm{agg}}$ is $g_j(\tilde{w}) = \frac{Z_{\mathrm{agg}}(\delta)}{Z_j(\delta)} \sum_{g:\, p_{\mathrm{agg},g} > 0} p_{gj}$. Exact equality holds if and only if $g_j(\tilde{w}) = 1$ for every active cluster cell ($w_j > 0$, forcing all cluster cells to share one partition function $Z_j(\delta) = Z_{\mathrm{agg}}(\delta)$; shared composition is a special case, as in unit test `U5`) and $g_j(\tilde{w}) \le 1$ for every other vertex ($w_j = 0$, which reduces to $Z_j(\delta) \ge Z_{\mathrm{agg}}(\delta)$ when supports match $\operatorname{supp}(p_{\mathrm{agg}})$, as after Dirichlet smoothing). Because $\mathcal{E} \le B_{\mathrm{dissoc}}$ holds unconditionally, the Phase I boundary is a conservative safety guarantee for Phase III identifiability. Uniform global scaling
   ($\delta_g \equiv c$) yields zero bias identically.
 
 ### Propositions
@@ -75,7 +71,7 @@ count. Unit test `U2` checks the gap on repeated random projections.
 
 The analytic grid spans `36,450` cells over `P`, biological effect, dissociation
 stress, mixing proportion, cluster size, sublinear depth exponent, single-cell
-count, and gamma shape. Phase counts are `9,720` bias-wall, `13,396`
+count, and patient skewness (`gamma_1`). Phase counts are `9,720` bias-wall, `13,396`
 statistical/attrition-wall, and `13,334` identifiable cells. The design frontier
 collapses `P` out to `6,075` unique non-`P` configurations.
 
